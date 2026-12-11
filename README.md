@@ -1,27 +1,43 @@
-# Ата Заң in Lean
+<p align="center"><a href="https://atazan.aidxhxr.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.gif"><img src="docs/hero-light.gif" alt="Every word of Kazakhstan's Constitution as a coloured mark, replayed from 1995 to 2026. Off-white words date from 1995, each other colour is a later law, and sky blue is new in 2026." width="100%"></picture></a></p>
 
-Kazakhstan's Constitution, written in Lean 4 so a computer can check it. This covers the 1995 Constitution in all nine of its redactions and the 2026 Constitution that replaced it on 1 July 2026, both in Russian and Kazakh.
+<h1 align="center">Ата Заң in Lean</h1>
 
-It starts from the official texts on [adilet.zan.kz](https://adilet.zan.kz). Every amendment is replayed letter by letter from the 1995 original, and every change is looked up in the act that made it. Quotations, rules and claims about the text only compile if the quoted words stand in that article on that day.
+<p align="center"><b>Kazakhstan's Constitution, and every law that amended it, as code a computer can check.</b><br>
+The 1995 text in all nine of its redactions and the 2026 text that replaced it, in Russian and Kazakh, written in Lean 4.</p>
 
-Inspired by [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), which did this for the Constitution of India. Kazakhstan's case is different: it has two official languages, an amendment history that rewrote the text in place nine times, and a brand new constitution in 2026. So the design here is its own.
+<p align="center">
+<a href="https://atazan.aidxhxr.com"><img alt="Site" src="https://img.shields.io/badge/site-atazan.aidxhxr.com-22a9dc?style=flat-square"></a>
+<img alt="Lean 4.36" src="https://img.shields.io/badge/Lean-4.36-6869cd?style=flat-square">
+<img alt="1,134 theorems, 0 sorry" src="https://img.shields.io/badge/theorems-1%2C134%2C%200%20sorry-208b67?style=flat-square">
+<img alt="3,463 of 3,463 broken edits rejected" src="https://img.shields.io/badge/broken%20edits%20rejected-3%2C463%20of%203%2C463-c39308?style=flat-square">
+<a href="https://github.com/aidxhxr/atazanlean/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/aidxhxr/atazanlean?style=flat-square&color=cf4a2a"></a>
+</p>
 
-<img src="docs/site-home.jpg" alt="The site's home page" width="100%">
+<p align="center">
+<a href="https://atazan.aidxhxr.com">Play it from 1995 to 2026</a> ·
+<a href="https://atazan.aidxhxr.com/#findings">Read the findings</a> ·
+<a href="https://atazan.aidxhxr.com/#write">Write an amendment</a> ·
+<a href="https://atazan.aidxhxr.com/#articles">Read any article on any day</a> ·
+<a href="#build">Use the Lean</a>
+</p>
 
-## In numbers
+---
 
-| | |
-|---|---|
-| Articles | 198 (102 in the 1995 text, 96 in 2026) |
-| Redactions of the 1995 text | 9, from 30 Aug 1995 to 1 Jan 2023 |
-| Edits replayed | 445 in Russian, 446 in Kazakh |
-| Theorems | 1,134, all using only Lean's standard axioms |
-| Quotations of inserted words proved in both article and act | 817 |
-| Rules read and checked against the text | 1,392 |
-| Tests of the 2026 text | 48 |
-| Broken edits the checker must reject | 3,463 of 3,463 rejected |
+*The picture above is the whole Constitution, one mark per word, in reading order. Each word has the colour of the law that wrote it. Click it to open the site, where you can play it, point at any word to read it, and click through to the article.*
 
-No `sorry`, no `native_decide`, no axioms of our own. `Audit.lean` walks every theorem in the library and checks its axioms.
+The texts come from [adilet.zan.kz](https://adilet.zan.kz), the state register of legal acts. Every amendment is replayed letter by letter from the 1995 original, and every change is looked up in the act that made it. Quotations, rules and claims about the text compile only if the quoted words stand in that article on that day.
+
+Inspired by [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), which did this for the Constitution of India. Kazakhstan's case is different. It has two official languages, a text that was rewritten in place nine times, and a brand new constitution in 2026. So the design here is its own.
+
+## Contents
+
+- [What the checks found](#what-the-checks-found)
+- [The text in four charts](#the-text-in-four-charts)
+- [In numbers](#in-numbers)
+- [How it works](#how-it-works)
+- [The site](#the-site)
+- [Build](#build)
+- [Limits](#limits)
 
 ## What the checks found
 
@@ -39,7 +55,7 @@ No `sorry`, no `native_decide`, no axioms of our own. `Audit.lean` walks every t
 
 **Some changes have no act behind them.** 28 of the 445 Russian edits are not found in any amending act. 17 of those change only punctuation, spacing or case. The rest change words. For example, article 91's "выносится" became "вносится" in 1998 and changed back in 2011.
 
-## Charts
+## The text in four charts
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/words-dark.svg">
@@ -79,6 +95,21 @@ The 2026 text gives the President 78 powers by the same count. The 2026 text was
 | 1 Jul 2026 | 7 years | once, "in accordance with the Constitution" | 40 and up | |
 
 `rule95_fits` proves that on every day from 30 August 1995 to 30 June 2026 the text of articles 41 and 42 states that day's row. `rule95_fitsKk` proves the same for the Kazakh text.
+
+## In numbers
+
+| | |
+|---|---|
+| Articles | 198 (102 in the 1995 text, 96 in 2026) |
+| Redactions of the 1995 text | 9, from 30 Aug 1995 to 1 Jan 2023 |
+| Edits replayed | 445 in Russian, 446 in Kazakh |
+| Theorems | 1,134, all using only Lean's standard axioms |
+| Quotations of inserted words proved in both article and act | 817 |
+| Rules read and checked against the text | 1,392 |
+| Tests of the 2026 text | 48 |
+| Broken edits the checker must reject | 3,463 of 3,463 rejected |
+
+No `sorry`, no `native_decide`, no axioms of our own. `Audit.lean` walks every theorem in the library and checks its axioms.
 
 ## How it works
 
@@ -124,13 +155,14 @@ bill TwoTerms "The President may be elected twice" on StrikeFive where
 
 ## The site
 
-`site/` builds a static site from the data: findings with their quotations, every amendment with its status, any article on any day in Russian, Kazakh or English (English is adilet's unofficial translation), the 1995 to 2026 comparison, who holds which powers, and an editor where you change a 2026 article and watch the tests and the Lean bill update.
+The site is at [atazan.aidxhxr.com](https://atazan.aidxhxr.com). `site/` builds it as static files from the data: findings with their quotations, every amendment with its status, any article on any day in Russian, Kazakh or English (English is adilet's unofficial translation), the 1995 to 2026 comparison, who holds which powers, and an editor where you change a 2026 article and watch the tests and the Lean bill update.
 
-<img src="docs/site-article.jpg" alt="Article 42 as amended by the June 2022 referendum" width="49%"> <img src="docs/site-amend.jpg" alt="Editing article 43 in the amendment editor" width="49%">
+<a href="https://atazan.aidxhxr.com/#article-k95-42"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/site-article-dark.png"><img src="docs/site-article-light.png" alt="Article 42 of the 1995 Constitution, with a button for each redaction day" width="49%"></picture></a> <a href="https://atazan.aidxhxr.com/#write"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/site-write-dark.png"><img src="docs/site-write-light.png" alt="Editing article 43 of the 2026 Constitution, with its tests beside it" width="49%"></picture></a>
 
 ```sh
-python3 site/build.py
-python3 -m http.server -d site/dist
+python3 site/build.py                 # writes site/dist
+python3 -m http.server -d site/dist   # serves it on localhost:8000
+python3 tools/shots.py                # redraws the pictures in this file from the built site
 ```
 
 ## Build
