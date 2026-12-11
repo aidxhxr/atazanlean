@@ -1,0 +1,9570 @@
+{
+ "notes": "Days are yyyymmdd. A span's \"to\" is its last day; null means still in force. Character offsets count Unicode code points in the canonical article texts of data/history.json: the 2026 text, and the 1995 text as it stood on 30 June 2026.",
+ "kept": {
+  "summary": "Of the 9431 words of the Russian text of the 2026 Constitution, 5677 (60.2%) stand in runs of five or more words found letter for letter in the 1995 Constitution as it read on its last day, 30 June 2026. In Kazakh the share is 29.5% (2685 of 9099 words): the Kazakh text was reworded much more than the Russian. By section the Russian share runs from 5.8% (section VI, Қазақстан Халық Кеңесі) to 86.6% (section IX, Местное государственное управление и самоуправление). Articles with no run in either language: 70, 86. Articles with no run in Kazakh only: 10, 11, 12, 17, 18, 26, 31, 39, 45. 1995 articles that left no run in the Russian text: preamble, 93, 94-1, 94-2, 96, 97, 98. Paragraph numbers are not counted as words. Runs must match exactly, so a new dash or one changed word ends a run.",
+  "rus": {
+   "words": 9431,
+   "kept": 5677,
+   "share": 0.602,
+   "runs": 541,
+   "sections": [
+    {
+     "section": "preamble",
+     "words": 91,
+     "kept": 6,
+     "share": 0.0659
+    },
+    {
+     "section": "I",
+     "words": 791,
+     "kept": 366,
+     "share": 0.4627
+    },
+    {
+     "section": "II",
+     "words": 1722,
+     "kept": 969,
+     "share": 0.5627
+    },
+    {
+     "section": "III",
+     "words": 1905,
+     "kept": 994,
+     "share": 0.5218
+    },
+    {
+     "section": "IV",
+     "words": 1738,
+     "kept": 1121,
+     "share": 0.645
+    },
+    {
+     "section": "V",
+     "words": 497,
+     "kept": 415,
+     "share": 0.835
+    },
+    {
+     "section": "VI",
+     "words": 86,
+     "kept": 5,
+     "share": 0.0581
+    },
+    {
+     "section": "VII",
+     "words": 635,
+     "kept": 405,
+     "share": 0.6378
+    },
+    {
+     "section": "VIII",
+     "words": 877,
+     "kept": 661,
+     "share": 0.7537
+    },
+    {
+     "section": "IX",
+     "words": 625,
+     "kept": 541,
+     "share": 0.8656
+    },
+    {
+     "section": "X",
+     "words": 113,
+     "kept": 73,
+     "share": 0.646
+    },
+    {
+     "section": "XI",
+     "words": 351,
+     "kept": 121,
+     "share": 0.3447
+    }
+   ],
+   "whollyNew": [
+    "70",
+    "86"
+   ],
+   "noRunFrom1995": [
+    "preamble",
+    "93",
+    "94-1",
+    "94-2",
+    "96",
+    "97",
+    "98"
+   ],
+   "wordsFrom1995": {
+    "12": 83,
+    "1": 6,
+    "2": 32,
+    "3": 78,
+    "4": 42,
+    "77": 166,
+    "5": 89,
+    "44": 343,
+    "6": 52,
+    "7": 25,
+    "8": 9,
+    "9": 10,
+    "13": 36,
+    "10": 53,
+    "11": 25,
+    "14": 30,
+    "15": 7,
+    "16": 8,
+    "17": 15,
+    "18": 51,
+    "25": 49,
+    "19": 6,
+    "20": 14,
+    "34": 26,
+    "21": 27,
+    "23": 66,
+    "22": 17,
+    "24": 74,
+    "26": 51,
+    "27": 25,
+    "28": 16,
+    "29": 29,
+    "30": 35,
+    "32": 7,
+    "33": 70,
+    "38": 11,
+    "31": 29,
+    "35": 9,
+    "36": 14,
+    "37": 11,
+    "39": 48,
+    "40": 38,
+    "41": 104,
+    "71": 157,
+    "86": 170,
+    "51": 100,
+    "42": 100,
+    "94": 13,
+    "48": 82,
+    "43": 30,
+    "87": 238,
+    "55": 28,
+    "58": 59,
+    "45": 33,
+    "46": 29,
+    "47": 190,
+    "62": 79,
+    "49": 33,
+    "50": 17,
+    "52": 233,
+    "54": 34,
+    "53": 132,
+    "56": 15,
+    "57": 87,
+    "59": 110,
+    "60": 9,
+    "61": 265,
+    "69": 40,
+    "63": 19,
+    "64": 25,
+    "65": 32,
+    "66": 101,
+    "67": 30,
+    "68": 87,
+    "70": 106,
+    "79": 93,
+    "72": 141,
+    "73": 52,
+    "74": 74,
+    "78": 71,
+    "75": 49,
+    "76": 53,
+    "80": 20,
+    "81": 27,
+    "82": 58,
+    "83": 65,
+    "83-1": 64,
+    "85": 17,
+    "88": 77,
+    "89": 70,
+    "91": 73,
+    "90": 28,
+    "92": 8,
+    "99": 18
+   },
+   "articles": {
+    "preamble": {
+     "section": "preamble",
+     "words": 91,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 352,
+       "end": 387,
+       "from": "12",
+       "fromStart": 611,
+       "fromEnd": 646
+      }
+     ]
+    },
+    "1": {
+     "section": "I",
+     "words": 17,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 115,
+       "end": 150,
+       "from": "1",
+       "fromStart": 140,
+       "fromEnd": 175
+      }
+     ]
+    },
+    "2": {
+     "section": "I",
+     "words": 71,
+     "kept": 22,
+     "runs": [
+      {
+       "start": 129,
+       "end": 224,
+       "from": "2",
+       "fromStart": 116,
+       "fromEnd": 211
+      },
+      {
+       "start": 226,
+       "end": 316,
+       "from": "2",
+       "fromStart": 214,
+       "fromEnd": 304
+      },
+      {
+       "start": 469,
+       "end": 526,
+       "from": "2",
+       "fromStart": 527,
+       "fromEnd": 584
+      }
+     ]
+    },
+    "3": {
+     "section": "I",
+     "words": 66,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 112,
+       "end": 147,
+       "from": "12",
+       "fromStart": 611,
+       "fromEnd": 646
+      }
+     ]
+    },
+    "4": {
+     "section": "I",
+     "words": 104,
+     "kept": 78,
+     "runs": [
+      {
+       "start": 95,
+       "end": 142,
+       "from": "3",
+       "fromStart": 69,
+       "fromEnd": 116
+      },
+      {
+       "start": 155,
+       "end": 428,
+       "from": "3",
+       "fromStart": 133,
+       "fromEnd": 406
+      },
+      {
+       "start": 489,
+       "end": 556,
+       "from": "3",
+       "fromStart": 438,
+       "fromEnd": 505
+      },
+      {
+       "start": 567,
+       "end": 707,
+       "from": "3",
+       "fromStart": 506,
+       "fromEnd": 646
+      },
+      {
+       "start": 726,
+       "end": 848,
+       "from": "3",
+       "fromStart": 654,
+       "fromEnd": 776
+      }
+     ]
+    },
+    "5": {
+     "section": "I",
+     "words": 156,
+     "kept": 60,
+     "runs": [
+      {
+       "start": 44,
+       "end": 89,
+       "from": "4",
+       "fromStart": 54,
+       "fromEnd": 99
+      },
+      {
+       "start": 200,
+       "end": 257,
+       "from": "4",
+       "fromStart": 101,
+       "fromEnd": 158
+      },
+      {
+       "start": 296,
+       "end": 385,
+       "from": "4",
+       "fromStart": 280,
+       "fromEnd": 369
+      },
+      {
+       "start": 408,
+       "end": 475,
+       "from": "4",
+       "fromStart": 481,
+       "fromEnd": 548
+      },
+      {
+       "start": 577,
+       "end": 690,
+       "from": "4",
+       "fromStart": 711,
+       "fromEnd": 824
+      },
+      {
+       "start": 741,
+       "end": 833,
+       "from": "77",
+       "fromStart": 795,
+       "fromEnd": 887
+      },
+      {
+       "start": 1201,
+       "end": 1234,
+       "from": "2",
+       "fromStart": 448,
+       "fromEnd": 481
+      }
+     ]
+    },
+    "6": {
+     "section": "I",
+     "words": 164,
+     "kept": 89,
+     "runs": [
+      {
+       "start": 84,
+       "end": 132,
+       "from": "5",
+       "fromStart": 167,
+       "fromEnd": 215
+      },
+      {
+       "start": 145,
+       "end": 259,
+       "from": "5",
+       "fromStart": 228,
+       "fromEnd": 342
+      },
+      {
+       "start": 269,
+       "end": 339,
+       "from": "5",
+       "fromStart": 344,
+       "fromEnd": 414
+      },
+      {
+       "start": 341,
+       "end": 422,
+       "from": "5",
+       "fromStart": 81,
+       "fromEnd": 162
+      },
+      {
+       "start": 436,
+       "end": 541,
+       "from": "5",
+       "fromStart": 440,
+       "fromEnd": 545
+      },
+      {
+       "start": 548,
+       "end": 604,
+       "from": "5",
+       "fromStart": 546,
+       "fromEnd": 602
+      },
+      {
+       "start": 738,
+       "end": 827,
+       "from": "5",
+       "fromStart": 716,
+       "fromEnd": 805
+      },
+      {
+       "start": 857,
+       "end": 933,
+       "from": "5",
+       "fromStart": 838,
+       "fromEnd": 914
+      },
+      {
+       "start": 948,
+       "end": 1079,
+       "from": "5",
+       "fromStart": 916,
+       "fromEnd": 1047
+      },
+      {
+       "start": 1175,
+       "end": 1232,
+       "from": "5",
+       "fromStart": 1062,
+       "fromEnd": 1119
+      }
+     ]
+    },
+    "7": {
+     "section": "I",
+     "words": 42,
+     "kept": 9,
+     "runs": [
+      {
+       "start": 210,
+       "end": 284,
+       "from": "44",
+       "fromStart": 2166,
+       "fromEnd": 2240
+      }
+     ]
+    },
+    "8": {
+     "section": "I",
+     "words": 93,
+     "kept": 52,
+     "runs": [
+      {
+       "start": 342,
+       "end": 749,
+       "from": "6",
+       "fromStart": 198,
+       "fromEnd": 605
+      }
+     ]
+    },
+    "9": {
+     "section": "I",
+     "words": 33,
+     "kept": 25,
+     "runs": [
+      {
+       "start": 47,
+       "end": 130,
+       "from": "7",
+       "fromStart": 51,
+       "fromEnd": 134
+      },
+      {
+       "start": 138,
+       "end": 263,
+       "from": "7",
+       "fromStart": 143,
+       "fromEnd": 268
+      }
+     ]
+    },
+    "10": {
+     "section": "I",
+     "words": 26,
+     "kept": 9,
+     "runs": [
+      {
+       "start": 0,
+       "end": 76,
+       "from": "8",
+       "fromStart": 0,
+       "fromEnd": 76
+      }
+     ]
+    },
+    "11": {
+     "section": "I",
+     "words": 19,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 0,
+       "end": 50,
+       "from": "9",
+       "fromStart": 0,
+       "fromEnd": 50
+      },
+      {
+       "start": 113,
+       "end": 140,
+       "from": "9",
+       "fromStart": 66,
+       "fromEnd": 93
+      }
+     ]
+    },
+    "12": {
+     "section": "II",
+     "words": 49,
+     "kept": 36,
+     "runs": [
+      {
+       "start": 18,
+       "end": 64,
+       "from": "13",
+       "fromStart": 10,
+       "fromEnd": 56
+      },
+      {
+       "start": 81,
+       "end": 199,
+       "from": "13",
+       "fromStart": 59,
+       "fromEnd": 177
+      },
+      {
+       "start": 208,
+       "end": 258,
+       "from": "13",
+       "fromStart": 178,
+       "fromEnd": 228
+      },
+      {
+       "start": 297,
+       "end": 352,
+       "from": "13",
+       "fromStart": 246,
+       "fromEnd": 301
+      }
+     ]
+    },
+    "13": {
+     "section": "II",
+     "words": 97,
+     "kept": 62,
+     "runs": [
+      {
+       "start": 3,
+       "end": 181,
+       "from": "10",
+       "fromStart": 3,
+       "fromEnd": 181
+      },
+      {
+       "start": 182,
+       "end": 205,
+       "from": "11",
+       "fromStart": 24,
+       "fromEnd": 47
+      },
+      {
+       "start": 206,
+       "end": 341,
+       "from": "10",
+       "fromStart": 196,
+       "fromEnd": 331
+      },
+      {
+       "start": 349,
+       "end": 451,
+       "from": "10",
+       "fromStart": 337,
+       "fromEnd": 439
+      },
+      {
+       "start": 500,
+       "end": 539,
+       "from": "11",
+       "fromStart": 3,
+       "fromEnd": 42
+      }
+     ]
+    },
+    "14": {
+     "section": "II",
+     "words": 30,
+     "kept": 16,
+     "runs": [
+      {
+       "start": 3,
+       "end": 141,
+       "from": "11",
+       "fromStart": 3,
+       "fromEnd": 141
+      }
+     ]
+    },
+    "15": {
+     "section": "II",
+     "words": 118,
+     "kept": 61,
+     "runs": [
+      {
+       "start": 3,
+       "end": 180,
+       "from": "12",
+       "fromStart": 3,
+       "fromEnd": 180
+      },
+      {
+       "start": 195,
+       "end": 247,
+       "from": "12",
+       "fromStart": 193,
+       "fromEnd": 245
+      },
+      {
+       "start": 323,
+       "end": 354,
+       "from": "12",
+       "fromStart": 346,
+       "fromEnd": 377
+      },
+      {
+       "start": 406,
+       "end": 439,
+       "from": "12",
+       "fromStart": 393,
+       "fromEnd": 426
+      },
+      {
+       "start": 440,
+       "end": 513,
+       "from": "12",
+       "fromStart": 440,
+       "fromEnd": 513
+      },
+      {
+       "start": 563,
+       "end": 613,
+       "from": "12",
+       "fromStart": 542,
+       "fromEnd": 592
+      },
+      {
+       "start": 629,
+       "end": 667,
+       "from": "12",
+       "fromStart": 611,
+       "fromEnd": 649
+      }
+     ]
+    },
+    "16": {
+     "section": "II",
+     "words": 50,
+     "kept": 30,
+     "runs": [
+      {
+       "start": 3,
+       "end": 34,
+       "from": "14",
+       "fromStart": 3,
+       "fromEnd": 34
+      },
+      {
+       "start": 210,
+       "end": 421,
+       "from": "14",
+       "fromStart": 78,
+       "fromEnd": 289
+      }
+     ]
+    },
+    "17": {
+     "section": "II",
+     "words": 19,
+     "kept": 7,
+     "runs": [
+      {
+       "start": 76,
+       "end": 125,
+       "from": "15",
+       "fromStart": 35,
+       "fromEnd": 84
+      }
+     ]
+    },
+    "18": {
+     "section": "II",
+     "words": 67,
+     "kept": 8,
+     "runs": [
+      {
+       "start": 429,
+       "end": 492,
+       "from": "16",
+       "fromStart": 371,
+       "fromEnd": 434
+      }
+     ]
+    },
+    "19": {
+     "section": "II",
+     "words": 60,
+     "kept": 47,
+     "runs": [
+      {
+       "start": 72,
+       "end": 152,
+       "from": "77",
+       "fromStart": 387,
+       "fromEnd": 467
+      },
+      {
+       "start": 163,
+       "end": 286,
+       "from": "77",
+       "fromStart": 1069,
+       "fromEnd": 1192
+      },
+      {
+       "start": 288,
+       "end": 369,
+       "from": "77",
+       "fromStart": 1194,
+       "fromEnd": 1275
+      },
+      {
+       "start": 407,
+       "end": 484,
+       "from": "77",
+       "fromStart": 512,
+       "fromEnd": 589
+      }
+     ]
+    },
+    "20": {
+     "section": "II",
+     "words": 23,
+     "kept": 15,
+     "runs": [
+      {
+       "start": 73,
+       "end": 200,
+       "from": "17",
+       "fromStart": 44,
+       "fromEnd": 171
+      }
+     ]
+    },
+    "21": {
+     "section": "II",
+     "words": 94,
+     "kept": 51,
+     "runs": [
+      {
+       "start": 9,
+       "end": 77,
+       "from": "18",
+       "fromStart": 22,
+       "fromEnd": 90
+      },
+      {
+       "start": 260,
+       "end": 332,
+       "from": "18",
+       "fromStart": 149,
+       "fromEnd": 221
+      },
+      {
+       "start": 485,
+       "end": 513,
+       "from": "18",
+       "fromStart": 289,
+       "fromEnd": 317
+      },
+      {
+       "start": 515,
+       "end": 536,
+       "from": "25",
+       "fromStart": 183,
+       "fromEnd": 204
+      },
+      {
+       "start": 541,
+       "end": 665,
+       "from": "18",
+       "fromStart": 351,
+       "fromEnd": 475
+      },
+      {
+       "start": 675,
+       "end": 785,
+       "from": "18",
+       "fromStart": 487,
+       "fromEnd": 597
+      }
+     ]
+    },
+    "22": {
+     "section": "II",
+     "words": 27,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 37,
+       "end": 81,
+       "from": "19",
+       "fromStart": 30,
+       "fromEnd": 74
+      }
+     ]
+    },
+    "23": {
+     "section": "II",
+     "words": 106,
+     "kept": 19,
+     "runs": [
+      {
+       "start": 147,
+       "end": 192,
+       "from": "20",
+       "fromStart": 88,
+       "fromEnd": 133
+      },
+      {
+       "start": 289,
+       "end": 387,
+       "from": "20",
+       "fromStart": 174,
+       "fromEnd": 272
+      },
+      {
+       "start": 465,
+       "end": 495,
+       "from": "34",
+       "fromStart": 104,
+       "fromEnd": 134
+      }
+     ]
+    },
+    "24": {
+     "section": "II",
+     "words": 55,
+     "kept": 39,
+     "runs": [
+      {
+       "start": 21,
+       "end": 157,
+       "from": "21",
+       "fromStart": 12,
+       "fromEnd": 148
+      },
+      {
+       "start": 232,
+       "end": 274,
+       "from": "21",
+       "fromStart": 212,
+       "fromEnd": 254
+      },
+      {
+       "start": 322,
+       "end": 366,
+       "from": "25",
+       "fromStart": 160,
+       "fromEnd": 204
+      },
+      {
+       "start": 368,
+       "end": 409,
+       "from": "23",
+       "fromStart": 3,
+       "fromEnd": 44
+      },
+      {
+       "start": 410,
+       "end": 453,
+       "from": "21",
+       "fromStart": 288,
+       "fromEnd": 331
+      }
+     ]
+    },
+    "25": {
+     "section": "II",
+     "words": 22,
+     "kept": 17,
+     "runs": [
+      {
+       "start": 18,
+       "end": 101,
+       "from": "22",
+       "fromStart": 10,
+       "fromEnd": 93
+      },
+      {
+       "start": 102,
+       "end": 151,
+       "from": "22",
+       "fromStart": 112,
+       "fromEnd": 161
+      }
+     ]
+    },
+    "26": {
+     "section": "II",
+     "words": 65,
+     "kept": 33,
+     "runs": [
+      {
+       "start": 3,
+       "end": 299,
+       "from": "23",
+       "fromStart": 3,
+       "fromEnd": 299
+      }
+     ]
+    },
+    "27": {
+     "section": "II",
+     "words": 94,
+     "kept": 74,
+     "runs": [
+      {
+       "start": 39,
+       "end": 117,
+       "from": "24",
+       "fromStart": 40,
+       "fromEnd": 118
+      },
+      {
+       "start": 118,
+       "end": 157,
+       "from": "24",
+       "fromStart": 126,
+       "fromEnd": 165
+      },
+      {
+       "start": 167,
+       "end": 289,
+       "from": "24",
+       "fromStart": 166,
+       "fromEnd": 288
+      },
+      {
+       "start": 327,
+       "end": 482,
+       "from": "24",
+       "fromStart": 306,
+       "fromEnd": 461
+      },
+      {
+       "start": 512,
+       "end": 638,
+       "from": "24",
+       "fromStart": 481,
+       "fromEnd": 607
+      },
+      {
+       "start": 659,
+       "end": 735,
+       "from": "24",
+       "fromStart": 739,
+       "fromEnd": 815
+      }
+     ]
+    },
+    "28": {
+     "section": "II",
+     "words": 57,
+     "kept": 40,
+     "runs": [
+      {
+       "start": 78,
+       "end": 127,
+       "from": "25",
+       "fromStart": 58,
+       "fromEnd": 107
+      },
+      {
+       "start": 143,
+       "end": 175,
+       "from": "25",
+       "fromStart": 122,
+       "fromEnd": 154
+      },
+      {
+       "start": 176,
+       "end": 281,
+       "from": "25",
+       "fromStart": 160,
+       "fromEnd": 265
+      },
+      {
+       "start": 285,
+       "end": 338,
+       "from": "25",
+       "fromStart": 266,
+       "fromEnd": 319
+      },
+      {
+       "start": 381,
+       "end": 428,
+       "from": "25",
+       "fromStart": 416,
+       "fromEnd": 463
+      }
+     ]
+    },
+    "29": {
+     "section": "II",
+     "words": 73,
+     "kept": 56,
+     "runs": [
+      {
+       "start": 3,
+       "end": 44,
+       "from": "23",
+       "fromStart": 3,
+       "fromEnd": 44
+      },
+      {
+       "start": 70,
+       "end": 125,
+       "from": "26",
+       "fromStart": 69,
+       "fromEnd": 124
+      },
+      {
+       "start": 161,
+       "end": 304,
+       "from": "26",
+       "fromStart": 172,
+       "fromEnd": 315
+      },
+      {
+       "start": 317,
+       "end": 366,
+       "from": "26",
+       "fromStart": 316,
+       "fromEnd": 365
+      },
+      {
+       "start": 368,
+       "end": 407,
+       "from": "26",
+       "fromStart": 390,
+       "fromEnd": 429
+      },
+      {
+       "start": 445,
+       "end": 633,
+       "from": "26",
+       "fromStart": 447,
+       "fromEnd": 635
+      }
+     ]
+    },
+    "30": {
+     "section": "II",
+     "words": 44,
+     "kept": 25,
+     "runs": [
+      {
+       "start": 3,
+       "end": 83,
+       "from": "27",
+       "fromStart": 3,
+       "fromEnd": 83
+      },
+      {
+       "start": 208,
+       "end": 238,
+       "from": "27",
+       "fromStart": 88,
+       "fromEnd": 118
+      },
+      {
+       "start": 288,
+       "end": 372,
+       "from": "27",
+       "fromStart": 177,
+       "fromEnd": 261
+      }
+     ]
+    },
+    "31": {
+     "section": "II",
+     "words": 39,
+     "kept": 16,
+     "runs": [
+      {
+       "start": 49,
+       "end": 129,
+       "from": "28",
+       "fromStart": 49,
+       "fromEnd": 129
+      },
+      {
+       "start": 161,
+       "end": 200,
+       "from": "28",
+       "fromStart": 170,
+       "fromEnd": 209
+      }
+     ]
+    },
+    "32": {
+     "section": "II",
+     "words": 46,
+     "kept": 37,
+     "runs": [
+      {
+       "start": 3,
+       "end": 87,
+       "from": "29",
+       "fromStart": 3,
+       "fromEnd": 87
+      },
+      {
+       "start": 168,
+       "end": 324,
+       "from": "29",
+       "fromStart": 170,
+       "fromEnd": 326
+      },
+      {
+       "start": 326,
+       "end": 389,
+       "from": "30",
+       "fromStart": 327,
+       "fromEnd": 390
+      }
+     ]
+    },
+    "33": {
+     "section": "II",
+     "words": 85,
+     "kept": 27,
+     "runs": [
+      {
+       "start": 328,
+       "end": 534,
+       "from": "30",
+       "fromStart": 267,
+       "fromEnd": 473
+      },
+      {
+       "start": 540,
+       "end": 596,
+       "from": "30",
+       "fromStart": 480,
+       "fromEnd": 536
+      }
+     ]
+    },
+    "34": {
+     "section": "II",
+     "words": 37,
+     "kept": 22,
+     "runs": [
+      {
+       "start": 0,
+       "end": 44,
+       "from": "23",
+       "fromStart": 3,
+       "fromEnd": 47
+      },
+      {
+       "start": 62,
+       "end": 116,
+       "from": "32",
+       "fromStart": 137,
+       "fromEnd": 191
+      },
+      {
+       "start": 160,
+       "end": 234,
+       "from": "44",
+       "fromStart": 2166,
+       "fromEnd": 2240
+      }
+     ]
+    },
+    "35": {
+     "section": "II",
+     "words": 160,
+     "kept": 73,
+     "runs": [
+      {
+       "start": 3,
+       "end": 293,
+       "from": "33",
+       "fromStart": 3,
+       "fromEnd": 293
+      },
+      {
+       "start": 294,
+       "end": 315,
+       "from": "23",
+       "fromStart": 23,
+       "fromEnd": 44
+      },
+      {
+       "start": 316,
+       "end": 421,
+       "from": "33",
+       "fromStart": 306,
+       "fromEnd": 411
+      },
+      {
+       "start": 647,
+       "end": 702,
+       "from": "33",
+       "fromStart": 583,
+       "fromEnd": 638
+      },
+      {
+       "start": 1188,
+       "end": 1253,
+       "from": "33",
+       "fromStart": 663,
+       "fromEnd": 728
+      },
+      {
+       "start": 1254,
+       "end": 1305,
+       "from": "33",
+       "fromStart": 744,
+       "fromEnd": 795
+      }
+     ]
+    },
+    "36": {
+     "section": "II",
+     "words": 25,
+     "kept": 21,
+     "runs": [
+      {
+       "start": 18,
+       "end": 153,
+       "from": "34",
+       "fromStart": 10,
+       "fromEnd": 145
+      },
+      {
+       "start": 162,
+       "end": 211,
+       "from": "34",
+       "fromStart": 146,
+       "fromEnd": 195
+      }
+     ]
+    },
+    "37": {
+     "section": "II",
+     "words": 42,
+     "kept": 40,
+     "runs": [
+      {
+       "start": 3,
+       "end": 58,
+       "from": "38",
+       "fromStart": 0,
+       "fromEnd": 55
+      },
+      {
+       "start": 60,
+       "end": 101,
+       "from": "38",
+       "fromStart": 58,
+       "fromEnd": 99
+      },
+      {
+       "start": 106,
+       "end": 199,
+       "from": "31",
+       "fromStart": 3,
+       "fromEnd": 96
+      },
+      {
+       "start": 204,
+       "end": 290,
+       "from": "31",
+       "fromStart": 101,
+       "fromEnd": 187
+      },
+      {
+       "start": 310,
+       "end": 357,
+       "from": "31",
+       "fromStart": 189,
+       "fromEnd": 236
+      }
+     ]
+    },
+    "38": {
+     "section": "II",
+     "words": 14,
+     "kept": 9,
+     "runs": [
+      {
+       "start": 0,
+       "end": 73,
+       "from": "35",
+       "fromStart": 0,
+       "fromEnd": 73
+      }
+     ]
+    },
+    "39": {
+     "section": "II",
+     "words": 22,
+     "kept": 14,
+     "runs": [
+      {
+       "start": 62,
+       "end": 107,
+       "from": "36",
+       "fromStart": 72,
+       "fromEnd": 117
+      },
+      {
+       "start": 118,
+       "end": 180,
+       "from": "36",
+       "fromStart": 118,
+       "fromEnd": 180
+      }
+     ]
+    },
+    "40": {
+     "section": "II",
+     "words": 18,
+     "kept": 11,
+     "runs": [
+      {
+       "start": 0,
+       "end": 98,
+       "from": "37",
+       "fromStart": 0,
+       "fromEnd": 98
+      }
+     ]
+    },
+    "41": {
+     "section": "II",
+     "words": 84,
+     "kept": 57,
+     "runs": [
+      {
+       "start": 3,
+       "end": 135,
+       "from": "39",
+       "fromStart": 3,
+       "fromEnd": 135
+      },
+      {
+       "start": 166,
+       "end": 240,
+       "from": "44",
+       "fromStart": 2166,
+       "fromEnd": 2240
+      },
+      {
+       "start": 392,
+       "end": 441,
+       "from": "39",
+       "fromStart": 335,
+       "fromEnd": 384
+      },
+      {
+       "start": 442,
+       "end": 585,
+       "from": "39",
+       "fromStart": 402,
+       "fromEnd": 545
+      }
+     ]
+    },
+    "42": {
+     "section": "III",
+     "words": 66,
+     "kept": 38,
+     "runs": [
+      {
+       "start": 97,
+       "end": 161,
+       "from": "40",
+       "fromStart": 106,
+       "fromEnd": 170
+      },
+      {
+       "start": 177,
+       "end": 254,
+       "from": "40",
+       "fromStart": 186,
+       "fromEnd": 263
+      },
+      {
+       "start": 267,
+       "end": 386,
+       "from": "40",
+       "fromStart": 266,
+       "fromEnd": 385
+      },
+      {
+       "start": 490,
+       "end": 541,
+       "from": "40",
+       "fromStart": 438,
+       "fromEnd": 489
+      }
+     ]
+    },
+    "43": {
+     "section": "III",
+     "words": 171,
+     "kept": 118,
+     "runs": [
+      {
+       "start": 3,
+       "end": 125,
+       "from": "41",
+       "fromStart": 3,
+       "fromEnd": 125
+      },
+      {
+       "start": 136,
+       "end": 237,
+       "from": "41",
+       "fromStart": 126,
+       "fromEnd": 227
+      },
+      {
+       "start": 239,
+       "end": 270,
+       "from": "71",
+       "fromStart": 134,
+       "fromEnd": 165
+      },
+      {
+       "start": 364,
+       "end": 435,
+       "from": "41",
+       "fromStart": 232,
+       "fromEnd": 303
+      },
+      {
+       "start": 436,
+       "end": 445,
+       "from": "86",
+       "fromStart": 445,
+       "fromEnd": 454
+      },
+      {
+       "start": 446,
+       "end": 573,
+       "from": "41",
+       "fromStart": 304,
+       "fromEnd": 431
+      },
+      {
+       "start": 608,
+       "end": 632,
+       "from": "51",
+       "fromStart": 985,
+       "fromEnd": 1009
+      },
+      {
+       "start": 824,
+       "end": 880,
+       "from": "41",
+       "fromStart": 654,
+       "fromEnd": 710
+      },
+      {
+       "start": 915,
+       "end": 1035,
+       "from": "41",
+       "fromStart": 890,
+       "fromEnd": 1010
+      },
+      {
+       "start": 1042,
+       "end": 1073,
+       "from": "41",
+       "fromStart": 1027,
+       "fromEnd": 1058
+      },
+      {
+       "start": 1101,
+       "end": 1177,
+       "from": "41",
+       "fromStart": 1076,
+       "fromEnd": 1152
+      },
+      {
+       "start": 1189,
+       "end": 1318,
+       "from": "41",
+       "fromStart": 1164,
+       "fromEnd": 1293
+      }
+     ]
+    },
+    "44": {
+     "section": "III",
+     "words": 192,
+     "kept": 96,
+     "runs": [
+      {
+       "start": 3,
+       "end": 255,
+       "from": "42",
+       "fromStart": 3,
+       "fromEnd": 255
+      },
+      {
+       "start": 278,
+       "end": 397,
+       "from": "42",
+       "fromStart": 257,
+       "fromEnd": 376
+      },
+      {
+       "start": 398,
+       "end": 428,
+       "from": "42",
+       "fromStart": 683,
+       "fromEnd": 713
+      },
+      {
+       "start": 429,
+       "end": 457,
+       "from": "94",
+       "fromStart": 816,
+       "fromEnd": 844
+      },
+      {
+       "start": 492,
+       "end": 536,
+       "from": "42",
+       "fromStart": 463,
+       "fromEnd": 507
+      },
+      {
+       "start": 687,
+       "end": 797,
+       "from": "42",
+       "fromStart": 582,
+       "fromEnd": 692
+      },
+      {
+       "start": 1103,
+       "end": 1187,
+       "from": "42",
+       "fromStart": 793,
+       "fromEnd": 877
+      },
+      {
+       "start": 1188,
+       "end": 1206,
+       "from": "48",
+       "fromStart": 85,
+       "fromEnd": 103
+      },
+      {
+       "start": 1207,
+       "end": 1239,
+       "from": "42",
+       "fromStart": 887,
+       "fromEnd": 919
+      },
+      {
+       "start": 1504,
+       "end": 1583,
+       "from": "42",
+       "fromStart": 1010,
+       "fromEnd": 1089
+      }
+     ]
+    },
+    "45": {
+     "section": "III",
+     "words": 43,
+     "kept": 23,
+     "runs": [
+      {
+       "start": 95,
+       "end": 167,
+       "from": "43",
+       "fromStart": 49,
+       "fromEnd": 121
+      },
+      {
+       "start": 259,
+       "end": 433,
+       "from": "43",
+       "fromStart": 291,
+       "fromEnd": 465
+      }
+     ]
+    },
+    "46": {
+     "section": "III",
+     "words": 658,
+     "kept": 362,
+     "runs": [
+      {
+       "start": 0,
+       "end": 47,
+       "from": "44",
+       "fromStart": 0,
+       "fromEnd": 47
+      },
+      {
+       "start": 59,
+       "end": 164,
+       "from": "44",
+       "fromStart": 68,
+       "fromEnd": 173
+      },
+      {
+       "start": 212,
+       "end": 262,
+       "from": "87",
+       "fromStart": 1944,
+       "fromEnd": 1994
+      },
+      {
+       "start": 615,
+       "end": 658,
+       "from": "44",
+       "fromStart": 178,
+       "fromEnd": 221
+      },
+      {
+       "start": 722,
+       "end": 803,
+       "from": "44",
+       "fromStart": 291,
+       "fromEnd": 372
+      },
+      {
+       "start": 851,
+       "end": 985,
+       "from": "44",
+       "fromStart": 424,
+       "fromEnd": 558
+      },
+      {
+       "start": 990,
+       "end": 1058,
+       "from": "44",
+       "fromStart": 563,
+       "fromEnd": 631
+      },
+      {
+       "start": 1101,
+       "end": 1158,
+       "from": "44",
+       "fromStart": 685,
+       "fromEnd": 742
+      },
+      {
+       "start": 1203,
+       "end": 1253,
+       "from": "87",
+       "fromStart": 1944,
+       "fromEnd": 1994
+      },
+      {
+       "start": 1255,
+       "end": 1294,
+       "from": "44",
+       "fromStart": 775,
+       "fromEnd": 814
+      },
+      {
+       "start": 1296,
+       "end": 1337,
+       "from": "44",
+       "fromStart": 827,
+       "fromEnd": 868
+      },
+      {
+       "start": 1339,
+       "end": 1475,
+       "from": "44",
+       "fromStart": 881,
+       "fromEnd": 1017
+      },
+      {
+       "start": 1487,
+       "end": 1708,
+       "from": "44",
+       "fromStart": 1040,
+       "fromEnd": 1261
+      },
+      {
+       "start": 1710,
+       "end": 1781,
+       "from": "44",
+       "fromStart": 1281,
+       "fromEnd": 1352
+      },
+      {
+       "start": 2005,
+       "end": 2055,
+       "from": "44",
+       "fromStart": 1771,
+       "fromEnd": 1821
+      },
+      {
+       "start": 2156,
+       "end": 2227,
+       "from": "55",
+       "fromStart": 564,
+       "fromEnd": 635
+      },
+      {
+       "start": 2420,
+       "end": 2477,
+       "from": "55",
+       "fromStart": 342,
+       "fromEnd": 399
+      },
+      {
+       "start": 2482,
+       "end": 2605,
+       "from": "44",
+       "fromStart": 1646,
+       "fromEnd": 1769
+      },
+      {
+       "start": 2617,
+       "end": 2684,
+       "from": "44",
+       "fromStart": 1771,
+       "fromEnd": 1838
+      },
+      {
+       "start": 2689,
+       "end": 2758,
+       "from": "44",
+       "fromStart": 1843,
+       "fromEnd": 1912
+      },
+      {
+       "start": 2806,
+       "end": 2856,
+       "from": "87",
+       "fromStart": 1944,
+       "fromEnd": 1994
+      },
+      {
+       "start": 3211,
+       "end": 3321,
+       "from": "58",
+       "fromStart": 1021,
+       "fromEnd": 1131
+      },
+      {
+       "start": 3399,
+       "end": 3466,
+       "from": "44",
+       "fromStart": 2766,
+       "fromEnd": 2833
+      },
+      {
+       "start": 3478,
+       "end": 3528,
+       "from": "44",
+       "fromStart": 1771,
+       "fromEnd": 1821
+      },
+      {
+       "start": 3631,
+       "end": 3685,
+       "from": "44",
+       "fromStart": 2147,
+       "fromEnd": 2201
+      },
+      {
+       "start": 3760,
+       "end": 3922,
+       "from": "44",
+       "fromStart": 2255,
+       "fromEnd": 2417
+      },
+      {
+       "start": 3924,
+       "end": 3967,
+       "from": "44",
+       "fromStart": 2430,
+       "fromEnd": 2473
+      },
+      {
+       "start": 3996,
+       "end": 4049,
+       "from": "44",
+       "fromStart": 2532,
+       "fromEnd": 2585
+      },
+      {
+       "start": 4081,
+       "end": 4158,
+       "from": "44",
+       "fromStart": 2598,
+       "fromEnd": 2675
+      },
+      {
+       "start": 4428,
+       "end": 4520,
+       "from": "44",
+       "fromStart": 2998,
+       "fromEnd": 3090
+      },
+      {
+       "start": 4751,
+       "end": 4788,
+       "from": "44",
+       "fromStart": 3341,
+       "fromEnd": 3378
+      },
+      {
+       "start": 4886,
+       "end": 4938,
+       "from": "44",
+       "fromStart": 3492,
+       "fromEnd": 3544
+      },
+      {
+       "start": 5014,
+       "end": 5078,
+       "from": "44",
+       "fromStart": 3614,
+       "fromEnd": 3678
+      },
+      {
+       "start": 5100,
+       "end": 5129,
+       "from": "44",
+       "fromStart": 3979,
+       "fromEnd": 4008
+      },
+      {
+       "start": 5130,
+       "end": 5192,
+       "from": "44",
+       "fromStart": 3719,
+       "fromEnd": 3781
+      },
+      {
+       "start": 5208,
+       "end": 5243,
+       "from": "44",
+       "fromStart": 3853,
+       "fromEnd": 3888
+      },
+      {
+       "start": 5254,
+       "end": 5343,
+       "from": "44",
+       "fromStart": 3889,
+       "fromEnd": 3978
+      },
+      {
+       "start": 5354,
+       "end": 5444,
+       "from": "44",
+       "fromStart": 3979,
+       "fromEnd": 4069
+      },
+      {
+       "start": 5517,
+       "end": 5572,
+       "from": "44",
+       "fromStart": 4134,
+       "fromEnd": 4189
+      },
+      {
+       "start": 5668,
+       "end": 5717,
+       "from": "44",
+       "fromStart": 4411,
+       "fromEnd": 4460
+      },
+      {
+       "start": 5745,
+       "end": 5827,
+       "from": "44",
+       "fromStart": 4518,
+       "fromEnd": 4600
+      }
+     ]
+    },
+    "47": {
+     "section": "III",
+     "words": 94,
+     "kept": 38,
+     "runs": [
+      {
+       "start": 3,
+       "end": 166,
+       "from": "45",
+       "fromStart": 3,
+       "fromEnd": 166
+      },
+      {
+       "start": 253,
+       "end": 301,
+       "from": "55",
+       "fromStart": 941,
+       "fromEnd": 989
+      },
+      {
+       "start": 509,
+       "end": 549,
+       "from": "45",
+       "fromStart": 387,
+       "fromEnd": 427
+      },
+      {
+       "start": 646,
+       "end": 712,
+       "from": "45",
+       "fromStart": 251,
+       "fromEnd": 317
+      }
+     ]
+    },
+    "48": {
+     "section": "III",
+     "words": 53,
+     "kept": 34,
+     "runs": [
+      {
+       "start": 3,
+       "end": 74,
+       "from": "46",
+       "fromStart": 3,
+       "fromEnd": 74
+      },
+      {
+       "start": 161,
+       "end": 200,
+       "from": "47",
+       "fromStart": 630,
+       "fromEnd": 669
+      },
+      {
+       "start": 280,
+       "end": 336,
+       "from": "46",
+       "fromStart": 79,
+       "fromEnd": 135
+      },
+      {
+       "start": 347,
+       "end": 471,
+       "from": "46",
+       "fromStart": 136,
+       "fromEnd": 260
+      }
+     ]
+    },
+    "49": {
+     "section": "III",
+     "words": 74,
+     "kept": 14,
+     "runs": [
+      {
+       "start": 151,
+       "end": 201,
+       "from": "87",
+       "fromStart": 1944,
+       "fromEnd": 1994
+      },
+      {
+       "start": 282,
+       "end": 354,
+       "from": "43",
+       "fromStart": 49,
+       "fromEnd": 121
+      }
+     ]
+    },
+    "50": {
+     "section": "III",
+     "words": 300,
+     "kept": 175,
+     "runs": [
+      {
+       "start": 415,
+       "end": 551,
+       "from": "47",
+       "fromStart": 3,
+       "fromEnd": 139
+      },
+      {
+       "start": 627,
+       "end": 736,
+       "from": "47",
+       "fromStart": 236,
+       "fromEnd": 345
+      },
+      {
+       "start": 756,
+       "end": 826,
+       "from": "62",
+       "fromStart": 328,
+       "fromEnd": 398
+      },
+      {
+       "start": 827,
+       "end": 946,
+       "from": "47",
+       "fromStart": 463,
+       "fromEnd": 582
+      },
+      {
+       "start": 982,
+       "end": 1049,
+       "from": "47",
+       "fromStart": 608,
+       "fromEnd": 675
+      },
+      {
+       "start": 1062,
+       "end": 1113,
+       "from": "47",
+       "fromStart": 690,
+       "fromEnd": 741
+      },
+      {
+       "start": 1390,
+       "end": 1436,
+       "from": "47",
+       "fromStart": 1018,
+       "fromEnd": 1064
+      },
+      {
+       "start": 1494,
+       "end": 1557,
+       "from": "47",
+       "fromStart": 1001,
+       "fromEnd": 1064
+      },
+      {
+       "start": 1613,
+       "end": 1668,
+       "from": "47",
+       "fromStart": 1139,
+       "fromEnd": 1194
+      },
+      {
+       "start": 1688,
+       "end": 1758,
+       "from": "62",
+       "fromStart": 328,
+       "fromEnd": 398
+      },
+      {
+       "start": 1759,
+       "end": 2068,
+       "from": "47",
+       "fromStart": 1320,
+       "fromEnd": 1629
+      },
+      {
+       "start": 2079,
+       "end": 2134,
+       "from": "47",
+       "fromStart": 1630,
+       "fromEnd": 1685
+      },
+      {
+       "start": 2145,
+       "end": 2259,
+       "from": "47",
+       "fromStart": 1686,
+       "fromEnd": 1800
+      },
+      {
+       "start": 2318,
+       "end": 2359,
+       "from": "47",
+       "fromStart": 1859,
+       "fromEnd": 1900
+      },
+      {
+       "start": 2370,
+       "end": 2396,
+       "from": "47",
+       "fromStart": 1901,
+       "fromEnd": 1927
+      },
+      {
+       "start": 2406,
+       "end": 2473,
+       "from": "47",
+       "fromStart": 1938,
+       "fromEnd": 2005
+      }
+     ]
+    },
+    "51": {
+     "section": "III",
+     "words": 254,
+     "kept": 96,
+     "runs": [
+      {
+       "start": 36,
+       "end": 80,
+       "from": "48",
+       "fromStart": 50,
+       "fromEnd": 94
+      },
+      {
+       "start": 279,
+       "end": 322,
+       "from": "48",
+       "fromStart": 104,
+       "fromEnd": 147
+      },
+      {
+       "start": 454,
+       "end": 491,
+       "from": "48",
+       "fromStart": 249,
+       "fromEnd": 286
+      },
+      {
+       "start": 492,
+       "end": 512,
+       "from": "42",
+       "fromStart": 642,
+       "fromEnd": 662
+      },
+      {
+       "start": 631,
+       "end": 668,
+       "from": "48",
+       "fromStart": 249,
+       "fromEnd": 286
+      },
+      {
+       "start": 669,
+       "end": 689,
+       "from": "42",
+       "fromStart": 642,
+       "fromEnd": 662
+      },
+      {
+       "start": 789,
+       "end": 826,
+       "from": "48",
+       "fromStart": 249,
+       "fromEnd": 286
+      },
+      {
+       "start": 827,
+       "end": 847,
+       "from": "42",
+       "fromStart": 642,
+       "fromEnd": 662
+      },
+      {
+       "start": 876,
+       "end": 913,
+       "from": "48",
+       "fromStart": 249,
+       "fromEnd": 286
+      },
+      {
+       "start": 914,
+       "end": 934,
+       "from": "42",
+       "fromStart": 642,
+       "fromEnd": 662
+      },
+      {
+       "start": 1055,
+       "end": 1092,
+       "from": "48",
+       "fromStart": 249,
+       "fromEnd": 286
+      },
+      {
+       "start": 1093,
+       "end": 1113,
+       "from": "42",
+       "fromStart": 642,
+       "fromEnd": 662
+      },
+      {
+       "start": 1134,
+       "end": 1200,
+       "from": "48",
+       "fromStart": 744,
+       "fromEnd": 810
+      },
+      {
+       "start": 1301,
+       "end": 1416,
+       "from": "48",
+       "fromStart": 624,
+       "fromEnd": 739
+      },
+      {
+       "start": 1472,
+       "end": 1516,
+       "from": "48",
+       "fromStart": 50,
+       "fromEnd": 94
+      },
+      {
+       "start": 1801,
+       "end": 1841,
+       "from": "51",
+       "fromStart": 618,
+       "fromEnd": 658
+      },
+      {
+       "start": 1890,
+       "end": 1956,
+       "from": "48",
+       "fromStart": 744,
+       "fromEnd": 810
+      },
+      {
+       "start": 1973,
+       "end": 2052,
+       "from": "48",
+       "fromStart": 864,
+       "fromEnd": 943
+      }
+     ]
+    },
+    "52": {
+     "section": "IV",
+     "words": 54,
+     "kept": 35,
+     "runs": [
+      {
+       "start": 149,
+       "end": 243,
+       "from": "49",
+       "fromStart": 151,
+       "fromEnd": 245
+      },
+      {
+       "start": 291,
+       "end": 333,
+       "from": "49",
+       "fromStart": 297,
+       "fromEnd": 339
+      },
+      {
+       "start": 334,
+       "end": 343,
+       "from": "18",
+       "fromStart": 308,
+       "fromEnd": 317
+      },
+      {
+       "start": 345,
+       "end": 404,
+       "from": "49",
+       "fromStart": 349,
+       "fromEnd": 408
+      },
+      {
+       "start": 415,
+       "end": 484,
+       "from": "49",
+       "fromStart": 421,
+       "fromEnd": 490
+      }
+     ]
+    },
+    "53": {
+     "section": "IV",
+     "words": 29,
+     "kept": 17,
+     "runs": [
+      {
+       "start": 39,
+       "end": 109,
+       "from": "50",
+       "fromStart": 443,
+       "fromEnd": 513
+      },
+      {
+       "start": 111,
+       "end": 113,
+       "from": "50",
+       "fromStart": 182,
+       "fromEnd": 184
+      },
+      {
+       "start": 114,
+       "end": 219,
+       "from": "50",
+       "fromStart": 553,
+       "fromEnd": 658
+      }
+     ]
+    },
+    "54": {
+     "section": "IV",
+     "words": 83,
+     "kept": 59,
+     "runs": [
+      {
+       "start": 31,
+       "end": 156,
+       "from": "51",
+       "fromStart": 31,
+       "fromEnd": 156
+      },
+      {
+       "start": 166,
+       "end": 255,
+       "from": "51",
+       "fromStart": 166,
+       "fromEnd": 255
+      },
+      {
+       "start": 308,
+       "end": 382,
+       "from": "51",
+       "fromStart": 618,
+       "fromEnd": 692
+      },
+      {
+       "start": 415,
+       "end": 459,
+       "from": "51",
+       "fromStart": 1167,
+       "fromEnd": 1211
+      },
+      {
+       "start": 461,
+       "end": 567,
+       "from": "51",
+       "fromStart": 785,
+       "fromEnd": 891
+      }
+     ]
+    },
+    "55": {
+     "section": "IV",
+     "words": 250,
+     "kept": 189,
+     "runs": [
+      {
+       "start": 21,
+       "end": 74,
+       "from": "52",
+       "fromStart": 23,
+       "fromEnd": 76
+      },
+      {
+       "start": 109,
+       "end": 173,
+       "from": "52",
+       "fromStart": 120,
+       "fromEnd": 184
+      },
+      {
+       "start": 213,
+       "end": 315,
+       "from": "52",
+       "fromStart": 219,
+       "fromEnd": 321
+      },
+      {
+       "start": 337,
+       "end": 466,
+       "from": "52",
+       "fromStart": 345,
+       "fromEnd": 474
+      },
+      {
+       "start": 468,
+       "end": 639,
+       "from": "52",
+       "fromStart": 484,
+       "fromEnd": 655
+      },
+      {
+       "start": 656,
+       "end": 703,
+       "from": "52",
+       "fromStart": 675,
+       "fromEnd": 722
+      },
+      {
+       "start": 725,
+       "end": 771,
+       "from": "52",
+       "fromStart": 746,
+       "fromEnd": 792
+      },
+      {
+       "start": 782,
+       "end": 850,
+       "from": "52",
+       "fromStart": 965,
+       "fromEnd": 1033
+      },
+      {
+       "start": 966,
+       "end": 1036,
+       "from": "52",
+       "fromStart": 870,
+       "fromEnd": 940
+      },
+      {
+       "start": 1079,
+       "end": 1249,
+       "from": "52",
+       "fromStart": 1082,
+       "fromEnd": 1252
+      },
+      {
+       "start": 1252,
+       "end": 1328,
+       "from": "52",
+       "fromStart": 1253,
+       "fromEnd": 1329
+      },
+      {
+       "start": 1370,
+       "end": 1506,
+       "from": "52",
+       "fromStart": 1377,
+       "fromEnd": 1513
+      },
+      {
+       "start": 1582,
+       "end": 1616,
+       "from": "52",
+       "fromStart": 1650,
+       "fromEnd": 1684
+      },
+      {
+       "start": 1631,
+       "end": 1687,
+       "from": "52",
+       "fromStart": 1768,
+       "fromEnd": 1824
+      },
+      {
+       "start": 1773,
+       "end": 1878,
+       "from": "52",
+       "fromStart": 2317,
+       "fromEnd": 2422
+      },
+      {
+       "start": 1881,
+       "end": 1966,
+       "from": "52",
+       "fromStart": 2425,
+       "fromEnd": 2510
+      },
+      {
+       "start": 1968,
+       "end": 2095,
+       "from": "52",
+       "fromStart": 2513,
+       "fromEnd": 2640
+      }
+     ]
+    },
+    "56": {
+     "section": "IV",
+     "words": 434,
+     "kept": 301,
+     "runs": [
+      {
+       "start": 59,
+       "end": 176,
+       "from": "54",
+       "fromStart": 949,
+       "fromEnd": 1066
+      },
+      {
+       "start": 188,
+       "end": 305,
+       "from": "53",
+       "fromStart": 332,
+       "fromEnd": 449
+      },
+      {
+       "start": 315,
+       "end": 377,
+       "from": "53",
+       "fromStart": 224,
+       "fromEnd": 286
+      },
+      {
+       "start": 378,
+       "end": 439,
+       "from": "53",
+       "fromStart": 460,
+       "fromEnd": 521
+      },
+      {
+       "start": 443,
+       "end": 472,
+       "from": "54",
+       "fromStart": 993,
+       "fromEnd": 1022
+      },
+      {
+       "start": 473,
+       "end": 531,
+       "from": "54",
+       "fromStart": 1202,
+       "fromEnd": 1260
+      },
+      {
+       "start": 532,
+       "end": 633,
+       "from": "53",
+       "fromStart": 538,
+       "fromEnd": 639
+      },
+      {
+       "start": 638,
+       "end": 708,
+       "from": "53",
+       "fromStart": 634,
+       "fromEnd": 704
+      },
+      {
+       "start": 713,
+       "end": 789,
+       "from": "53",
+       "fromStart": 699,
+       "fromEnd": 775
+      },
+      {
+       "start": 794,
+       "end": 821,
+       "from": "53",
+       "fromStart": 1032,
+       "fromEnd": 1059
+      },
+      {
+       "start": 826,
+       "end": 872,
+       "from": "53",
+       "fromStart": 1064,
+       "fromEnd": 1110
+      },
+      {
+       "start": 873,
+       "end": 882,
+       "from": "53",
+       "fromStart": 81,
+       "fromEnd": 90
+      },
+      {
+       "start": 883,
+       "end": 934,
+       "from": "53",
+       "fromStart": 1111,
+       "fromEnd": 1162
+      },
+      {
+       "start": 945,
+       "end": 1021,
+       "from": "53",
+       "fromStart": 1163,
+       "fromEnd": 1239
+      },
+      {
+       "start": 1142,
+       "end": 1188,
+       "from": "47",
+       "fromStart": 1018,
+       "fromEnd": 1064
+      },
+      {
+       "start": 1299,
+       "end": 1345,
+       "from": "47",
+       "fromStart": 1018,
+       "fromEnd": 1064
+      },
+      {
+       "start": 1401,
+       "end": 1442,
+       "from": "56",
+       "fromStart": 235,
+       "fromEnd": 276
+      },
+      {
+       "start": 1457,
+       "end": 1503,
+       "from": "47",
+       "fromStart": 1018,
+       "fromEnd": 1064
+      },
+      {
+       "start": 1574,
+       "end": 1671,
+       "from": "58",
+       "fromStart": 1034,
+       "fromEnd": 1131
+      },
+      {
+       "start": 1714,
+       "end": 1762,
+       "from": "55",
+       "fromStart": 84,
+       "fromEnd": 132
+      },
+      {
+       "start": 1956,
+       "end": 2039,
+       "from": "57",
+       "fromStart": 478,
+       "fromEnd": 561
+      },
+      {
+       "start": 2096,
+       "end": 2156,
+       "from": "56",
+       "fromStart": 562,
+       "fromEnd": 622
+      },
+      {
+       "start": 2173,
+       "end": 2219,
+       "from": "47",
+       "fromStart": 1018,
+       "fromEnd": 1064
+      },
+      {
+       "start": 2273,
+       "end": 2377,
+       "from": "53",
+       "fromStart": 1244,
+       "fromEnd": 1348
+      },
+      {
+       "start": 2482,
+       "end": 2595,
+       "from": "53",
+       "fromStart": 780,
+       "fromEnd": 893
+      },
+      {
+       "start": 2606,
+       "end": 2684,
+       "from": "53",
+       "fromStart": 906,
+       "fromEnd": 984
+      },
+      {
+       "start": 2731,
+       "end": 2798,
+       "from": "57",
+       "fromStart": 678,
+       "fromEnd": 745
+      },
+      {
+       "start": 2808,
+       "end": 2858,
+       "from": "57",
+       "fromStart": 753,
+       "fromEnd": 803
+      },
+      {
+       "start": 2869,
+       "end": 3001,
+       "from": "57",
+       "fromStart": 804,
+       "fromEnd": 936
+      },
+      {
+       "start": 3083,
+       "end": 3175,
+       "from": "57",
+       "fromStart": 995,
+       "fromEnd": 1087
+      },
+      {
+       "start": 3187,
+       "end": 3221,
+       "from": "57",
+       "fromStart": 1089,
+       "fromEnd": 1123
+      },
+      {
+       "start": 3232,
+       "end": 3276,
+       "from": "57",
+       "fromStart": 1124,
+       "fromEnd": 1168
+      },
+      {
+       "start": 3282,
+       "end": 3320,
+       "from": "57",
+       "fromStart": 612,
+       "fromEnd": 650
+      },
+      {
+       "start": 3335,
+       "end": 3451,
+       "from": "57",
+       "fromStart": 1226,
+       "fromEnd": 1342
+      },
+      {
+       "start": 3551,
+       "end": 3586,
+       "from": "53",
+       "fromStart": 1389,
+       "fromEnd": 1424
+      },
+      {
+       "start": 3587,
+       "end": 3644,
+       "from": "53",
+       "fromStart": 1428,
+       "fromEnd": 1485
+      },
+      {
+       "start": 3650,
+       "end": 3694,
+       "from": "53",
+       "fromStart": 1490,
+       "fromEnd": 1534
+      }
+     ]
+    },
+    "57": {
+     "section": "IV",
+     "words": 134,
+     "kept": 42,
+     "runs": [
+      {
+       "start": 58,
+       "end": 178,
+       "from": "58",
+       "fromStart": 79,
+       "fromEnd": 199
+      },
+      {
+       "start": 472,
+       "end": 547,
+       "from": "58",
+       "fromStart": 454,
+       "fromEnd": 529
+      },
+      {
+       "start": 660,
+       "end": 724,
+       "from": "58",
+       "fromStart": 644,
+       "fromEnd": 708
+      },
+      {
+       "start": 760,
+       "end": 808,
+       "from": "58",
+       "fromStart": 740,
+       "fromEnd": 788
+      },
+      {
+       "start": 1126,
+       "end": 1165,
+       "from": "12",
+       "fromStart": 515,
+       "fromEnd": 554
+      }
+     ]
+    },
+    "58": {
+     "section": "IV",
+     "words": 157,
+     "kept": 101,
+     "runs": [
+      {
+       "start": 73,
+       "end": 198,
+       "from": "59",
+       "fromStart": 111,
+       "fromEnd": 236
+      },
+      {
+       "start": 208,
+       "end": 313,
+       "from": "59",
+       "fromStart": 248,
+       "fromEnd": 353
+      },
+      {
+       "start": 380,
+       "end": 427,
+       "from": "59",
+       "fromStart": 366,
+       "fromEnd": 413
+      },
+      {
+       "start": 503,
+       "end": 544,
+       "from": "59",
+       "fromStart": 528,
+       "fromEnd": 569
+      },
+      {
+       "start": 567,
+       "end": 617,
+       "from": "59",
+       "fromStart": 590,
+       "fromEnd": 640
+      },
+      {
+       "start": 707,
+       "end": 752,
+       "from": "59",
+       "fromStart": 732,
+       "fromEnd": 777
+      },
+      {
+       "start": 776,
+       "end": 864,
+       "from": "59",
+       "fromStart": 822,
+       "fromEnd": 910
+      },
+      {
+       "start": 949,
+       "end": 1007,
+       "from": "59",
+       "fromStart": 1032,
+       "fromEnd": 1090
+      },
+      {
+       "start": 1035,
+       "end": 1086,
+       "from": "59",
+       "fromStart": 1092,
+       "fromEnd": 1143
+      },
+      {
+       "start": 1111,
+       "end": 1281,
+       "from": "59",
+       "fromStart": 1131,
+       "fromEnd": 1301
+      }
+     ]
+    },
+    "59": {
+     "section": "IV",
+     "words": 21,
+     "kept": 9,
+     "runs": [
+      {
+       "start": 115,
+       "end": 185,
+       "from": "60",
+       "fromStart": 238,
+       "fromEnd": 308
+      }
+     ]
+    },
+    "60": {
+     "section": "IV",
+     "words": 384,
+     "kept": 271,
+     "runs": [
+      {
+       "start": 3,
+       "end": 69,
+       "from": "61",
+       "fromStart": 3,
+       "fromEnd": 69
+      },
+      {
+       "start": 220,
+       "end": 275,
+       "from": "61",
+       "fromStart": 183,
+       "fromEnd": 238
+      },
+      {
+       "start": 289,
+       "end": 390,
+       "from": "61",
+       "fromStart": 252,
+       "fromEnd": 353
+      },
+      {
+       "start": 404,
+       "end": 887,
+       "from": "61",
+       "fromStart": 715,
+       "fromEnd": 1198
+      },
+      {
+       "start": 899,
+       "end": 965,
+       "from": "61",
+       "fromStart": 1199,
+       "fromEnd": 1265
+      },
+      {
+       "start": 976,
+       "end": 1023,
+       "from": "54",
+       "fromStart": 590,
+       "fromEnd": 637
+      },
+      {
+       "start": 1211,
+       "end": 1250,
+       "from": "61",
+       "fromStart": 1376,
+       "fromEnd": 1415
+      },
+      {
+       "start": 1355,
+       "end": 1401,
+       "from": "61",
+       "fromStart": 1509,
+       "fromEnd": 1555
+      },
+      {
+       "start": 1608,
+       "end": 1694,
+       "from": "61",
+       "fromStart": 355,
+       "fromEnd": 441
+      },
+      {
+       "start": 1705,
+       "end": 1906,
+       "from": "61",
+       "fromStart": 442,
+       "fromEnd": 643
+      },
+      {
+       "start": 2037,
+       "end": 2161,
+       "from": "61",
+       "fromStart": 1738,
+       "fromEnd": 1862
+      },
+      {
+       "start": 2189,
+       "end": 2236,
+       "from": "61",
+       "fromStart": 1895,
+       "fromEnd": 1942
+      },
+      {
+       "start": 2329,
+       "end": 2365,
+       "from": "61",
+       "fromStart": 2386,
+       "fromEnd": 2422
+      },
+      {
+       "start": 2419,
+       "end": 2577,
+       "from": "61",
+       "fromStart": 2153,
+       "fromEnd": 2311
+      },
+      {
+       "start": 2582,
+       "end": 2711,
+       "from": "61",
+       "fromStart": 3963,
+       "fromEnd": 4092
+      },
+      {
+       "start": 2719,
+       "end": 2770,
+       "from": "61",
+       "fromStart": 4098,
+       "fromEnd": 4149
+      },
+      {
+       "start": 2814,
+       "end": 2872,
+       "from": "61",
+       "fromStart": 4228,
+       "fromEnd": 4286
+      },
+      {
+       "start": 2884,
+       "end": 3025,
+       "from": "61",
+       "fromStart": 4288,
+       "fromEnd": 4429
+      },
+      {
+       "start": 3045,
+       "end": 3287,
+       "from": "61",
+       "fromStart": 4468,
+       "fromEnd": 4710
+      },
+      {
+       "start": 3298,
+       "end": 3423,
+       "from": "61",
+       "fromStart": 4728,
+       "fromEnd": 4853
+      }
+     ]
+    },
+    "61": {
+     "section": "IV",
+     "words": 108,
+     "kept": 78,
+     "runs": [
+      {
+       "start": 31,
+       "end": 101,
+       "from": "69",
+       "fromStart": 75,
+       "fromEnd": 145
+      },
+      {
+       "start": 123,
+       "end": 181,
+       "from": "62",
+       "fromStart": 219,
+       "fromEnd": 277
+      },
+      {
+       "start": 196,
+       "end": 272,
+       "from": "62",
+       "fromStart": 419,
+       "fromEnd": 495
+      },
+      {
+       "start": 295,
+       "end": 362,
+       "from": "62",
+       "fromStart": 497,
+       "fromEnd": 564
+      },
+      {
+       "start": 405,
+       "end": 451,
+       "from": "47",
+       "fromStart": 1018,
+       "fromEnd": 1064
+      },
+      {
+       "start": 462,
+       "end": 516,
+       "from": "62",
+       "fromStart": 688,
+       "fromEnd": 742
+      },
+      {
+       "start": 526,
+       "end": 584,
+       "from": "62",
+       "fromStart": 766,
+       "fromEnd": 824
+      },
+      {
+       "start": 595,
+       "end": 634,
+       "from": "12",
+       "fromStart": 515,
+       "fromEnd": 554
+      },
+      {
+       "start": 670,
+       "end": 720,
+       "from": "62",
+       "fromStart": 1096,
+       "fromEnd": 1146
+      },
+      {
+       "start": 766,
+       "end": 909,
+       "from": "62",
+       "fromStart": 1206,
+       "fromEnd": 1349
+      }
+     ]
+    },
+    "62": {
+     "section": "IV",
+     "words": 84,
+     "kept": 19,
+     "runs": [
+      {
+       "start": 458,
+       "end": 552,
+       "from": "63",
+       "fromStart": 206,
+       "fromEnd": 300
+      },
+      {
+       "start": 554,
+       "end": 602,
+       "from": "63",
+       "fromStart": 310,
+       "fromEnd": 358
+      }
+     ]
+    },
+    "63": {
+     "section": "V",
+     "words": 52,
+     "kept": 25,
+     "runs": [
+      {
+       "start": 38,
+       "end": 199,
+       "from": "64",
+       "fromStart": 17,
+       "fromEnd": 178
+      },
+      {
+       "start": 411,
+       "end": 525,
+       "from": "64",
+       "fromStart": 393,
+       "fromEnd": 507
+      }
+     ]
+    },
+    "64": {
+     "section": "V",
+     "words": 39,
+     "kept": 32,
+     "runs": [
+      {
+       "start": 3,
+       "end": 183,
+       "from": "65",
+       "fromStart": 3,
+       "fromEnd": 183
+      },
+      {
+       "start": 233,
+       "end": 348,
+       "from": "65",
+       "fromStart": 213,
+       "fromEnd": 328
+      }
+     ]
+    },
+    "65": {
+     "section": "V",
+     "words": 113,
+     "kept": 101,
+     "runs": [
+      {
+       "start": 18,
+       "end": 200,
+       "from": "66",
+       "fromStart": 39,
+       "fromEnd": 221
+      },
+      {
+       "start": 227,
+       "end": 320,
+       "from": "66",
+       "fromStart": 365,
+       "fromEnd": 458
+      },
+      {
+       "start": 330,
+       "end": 500,
+       "from": "66",
+       "fromStart": 467,
+       "fromEnd": 637
+      },
+      {
+       "start": 552,
+       "end": 684,
+       "from": "66",
+       "fromStart": 706,
+       "fromEnd": 838
+      },
+      {
+       "start": 686,
+       "end": 746,
+       "from": "66",
+       "fromStart": 867,
+       "fromEnd": 927
+      },
+      {
+       "start": 761,
+       "end": 801,
+       "from": "66",
+       "fromStart": 223,
+       "fromEnd": 263
+      },
+      {
+       "start": 812,
+       "end": 942,
+       "from": "66",
+       "fromStart": 975,
+       "fromEnd": 1105
+      },
+      {
+       "start": 947,
+       "end": 1033,
+       "from": "66",
+       "fromStart": 1111,
+       "fromEnd": 1197
+      }
+     ]
+    },
+    "66": {
+     "section": "V",
+     "words": 41,
+     "kept": 30,
+     "runs": [
+      {
+       "start": 0,
+       "end": 127,
+       "from": "67",
+       "fromStart": 0,
+       "fromEnd": 127
+      },
+      {
+       "start": 210,
+       "end": 263,
+       "from": "67",
+       "fromStart": 212,
+       "fromEnd": 265
+      },
+      {
+       "start": 296,
+       "end": 389,
+       "from": "67",
+       "fromStart": 300,
+       "fromEnd": 393
+      }
+     ]
+    },
+    "67": {
+     "section": "V",
+     "words": 89,
+     "kept": 89,
+     "runs": [
+      {
+       "start": 3,
+       "end": 146,
+       "from": "68",
+       "fromStart": 3,
+       "fromEnd": 146
+      },
+      {
+       "start": 147,
+       "end": 505,
+       "from": "68",
+       "fromStart": 158,
+       "fromEnd": 516
+      },
+      {
+       "start": 507,
+       "end": 776,
+       "from": "68",
+       "fromStart": 526,
+       "fromEnd": 795
+      },
+      {
+       "start": 777,
+       "end": 797,
+       "from": "94",
+       "fromStart": 80,
+       "fromEnd": 100
+      }
+     ]
+    },
+    "68": {
+     "section": "V",
+     "words": 42,
+     "kept": 32,
+     "runs": [
+      {
+       "start": 17,
+       "end": 124,
+       "from": "69",
+       "fromStart": 38,
+       "fromEnd": 145
+      },
+      {
+       "start": 155,
+       "end": 231,
+       "from": "69",
+       "fromStart": 177,
+       "fromEnd": 253
+      },
+      {
+       "start": 246,
+       "end": 341,
+       "from": "69",
+       "fromStart": 258,
+       "fromEnd": 353
+      }
+     ]
+    },
+    "69": {
+     "section": "V",
+     "words": 121,
+     "kept": 106,
+     "runs": [
+      {
+       "start": 3,
+       "end": 62,
+       "from": "70",
+       "fromStart": 3,
+       "fromEnd": 62
+      },
+      {
+       "start": 77,
+       "end": 144,
+       "from": "70",
+       "fromStart": 99,
+       "fromEnd": 166
+      },
+      {
+       "start": 155,
+       "end": 298,
+       "from": "70",
+       "fromStart": 167,
+       "fromEnd": 310
+      },
+      {
+       "start": 309,
+       "end": 339,
+       "from": "70",
+       "fromStart": 311,
+       "fromEnd": 341
+      },
+      {
+       "start": 350,
+       "end": 405,
+       "from": "70",
+       "fromStart": 379,
+       "fromEnd": 434
+      },
+      {
+       "start": 416,
+       "end": 746,
+       "from": "70",
+       "fromStart": 435,
+       "fromEnd": 765
+      },
+      {
+       "start": 854,
+       "end": 1080,
+       "from": "70",
+       "fromStart": 846,
+       "fromEnd": 1072
+      }
+     ]
+    },
+    "70": {
+     "section": "VI",
+     "words": 38,
+     "kept": 0,
+     "runs": []
+    },
+    "71": {
+     "section": "VI",
+     "words": 48,
+     "kept": 5,
+     "runs": [
+      {
+       "start": 440,
+       "end": 480,
+       "from": "2",
+       "fromStart": 482,
+       "fromEnd": 522
+      }
+     ]
+    },
+    "72": {
+     "section": "VII",
+     "words": 216,
+     "kept": 132,
+     "runs": [
+      {
+       "start": 295,
+       "end": 348,
+       "from": "71",
+       "fromStart": 122,
+       "fromEnd": 175
+      },
+      {
+       "start": 379,
+       "end": 425,
+       "from": "71",
+       "fromStart": 176,
+       "fromEnd": 222
+      },
+      {
+       "start": 554,
+       "end": 591,
+       "from": "71",
+       "fromStart": 993,
+       "fromEnd": 1030
+      },
+      {
+       "start": 604,
+       "end": 645,
+       "from": "71",
+       "fromStart": 134,
+       "fromEnd": 175
+      },
+      {
+       "start": 690,
+       "end": 729,
+       "from": "71",
+       "fromStart": 183,
+       "fromEnd": 222
+      },
+      {
+       "start": 740,
+       "end": 796,
+       "from": "71",
+       "fromStart": 344,
+       "fromEnd": 400
+      },
+      {
+       "start": 840,
+       "end": 890,
+       "from": "87",
+       "fromStart": 1944,
+       "fromEnd": 1994
+      },
+      {
+       "start": 892,
+       "end": 950,
+       "from": "71",
+       "fromStart": 486,
+       "fromEnd": 544
+      },
+      {
+       "start": 997,
+       "end": 1085,
+       "from": "71",
+       "fromStart": 568,
+       "fromEnd": 656
+      },
+      {
+       "start": 1090,
+       "end": 1236,
+       "from": "71",
+       "fromStart": 661,
+       "fromEnd": 807
+      },
+      {
+       "start": 1238,
+       "end": 1403,
+       "from": "71",
+       "fromStart": 817,
+       "fromEnd": 982
+      },
+      {
+       "start": 1429,
+       "end": 1497,
+       "from": "71",
+       "fromStart": 993,
+       "fromEnd": 1061
+      },
+      {
+       "start": 1509,
+       "end": 1577,
+       "from": "52",
+       "fromStart": 965,
+       "fromEnd": 1033
+      },
+      {
+       "start": 1694,
+       "end": 1765,
+       "from": "71",
+       "fromStart": 1141,
+       "fromEnd": 1212
+      },
+      {
+       "start": 1766,
+       "end": 1797,
+       "from": "79",
+       "fromStart": 375,
+       "fromEnd": 406
+      },
+      {
+       "start": 1831,
+       "end": 1916,
+       "from": "71",
+       "fromStart": 1311,
+       "fromEnd": 1396
+      }
+     ]
+    },
+    "73": {
+     "section": "VII",
+     "words": 224,
+     "kept": 139,
+     "runs": [
+      {
+       "start": 3,
+       "end": 81,
+       "from": "72",
+       "fromStart": 3,
+       "fromEnd": 81
+      },
+      {
+       "start": 92,
+       "end": 144,
+       "from": "72",
+       "fromStart": 113,
+       "fromEnd": 165
+      },
+      {
+       "start": 155,
+       "end": 249,
+       "from": "72",
+       "fromStart": 178,
+       "fromEnd": 272
+      },
+      {
+       "start": 285,
+       "end": 349,
+       "from": "72",
+       "fromStart": 336,
+       "fromEnd": 400
+      },
+      {
+       "start": 360,
+       "end": 397,
+       "from": "72",
+       "fromStart": 413,
+       "fromEnd": 450
+      },
+      {
+       "start": 481,
+       "end": 532,
+       "from": "72",
+       "fromStart": 575,
+       "fromEnd": 626
+      },
+      {
+       "start": 672,
+       "end": 716,
+       "from": "72",
+       "fromStart": 673,
+       "fromEnd": 717
+      },
+      {
+       "start": 787,
+       "end": 857,
+       "from": "72",
+       "fromStart": 790,
+       "fromEnd": 860
+      },
+      {
+       "start": 910,
+       "end": 979,
+       "from": "72",
+       "fromStart": 926,
+       "fromEnd": 995
+      },
+      {
+       "start": 983,
+       "end": 1040,
+       "from": "72",
+       "fromStart": 999,
+       "fromEnd": 1056
+      },
+      {
+       "start": 1104,
+       "end": 1200,
+       "from": "72",
+       "fromStart": 1110,
+       "fromEnd": 1206
+      },
+      {
+       "start": 1218,
+       "end": 1267,
+       "from": "72",
+       "fromStart": 1221,
+       "fromEnd": 1270
+      },
+      {
+       "start": 1289,
+       "end": 1374,
+       "from": "72",
+       "fromStart": 1271,
+       "fromEnd": 1356
+      },
+      {
+       "start": 1408,
+       "end": 1453,
+       "from": "72",
+       "fromStart": 1402,
+       "fromEnd": 1447
+      },
+      {
+       "start": 1466,
+       "end": 1578,
+       "from": "72",
+       "fromStart": 1456,
+       "fromEnd": 1568
+      },
+      {
+       "start": 1616,
+       "end": 1692,
+       "from": "72",
+       "fromStart": 1618,
+       "fromEnd": 1694
+      },
+      {
+       "start": 1693,
+       "end": 1739,
+       "from": "72",
+       "fromStart": 1110,
+       "fromEnd": 1156
+      },
+      {
+       "start": 1741,
+       "end": 1818,
+       "from": "72",
+       "fromStart": 1733,
+       "fromEnd": 1810
+      }
+     ]
+    },
+    "74": {
+     "section": "VII",
+     "words": 70,
+     "kept": 52,
+     "runs": [
+      {
+       "start": 3,
+       "end": 97,
+       "from": "73",
+       "fromStart": 3,
+       "fromEnd": 97
+      },
+      {
+       "start": 101,
+       "end": 147,
+       "from": "73",
+       "fromStart": 101,
+       "fromEnd": 147
+      },
+      {
+       "start": 293,
+       "end": 374,
+       "from": "73",
+       "fromStart": 267,
+       "fromEnd": 348
+      },
+      {
+       "start": 397,
+       "end": 585,
+       "from": "73",
+       "fromStart": 371,
+       "fromEnd": 559
+      }
+     ]
+    },
+    "75": {
+     "section": "VII",
+     "words": 125,
+     "kept": 82,
+     "runs": [
+      {
+       "start": 3,
+       "end": 46,
+       "from": "74",
+       "fromStart": 3,
+       "fromEnd": 46
+      },
+      {
+       "start": 80,
+       "end": 108,
+       "from": "74",
+       "fromStart": 100,
+       "fromEnd": 128
+      },
+      {
+       "start": 109,
+       "end": 162,
+       "from": "74",
+       "fromStart": 146,
+       "fromEnd": 199
+      },
+      {
+       "start": 163,
+       "end": 188,
+       "from": "78",
+       "fromStart": 39,
+       "fromEnd": 64
+      },
+      {
+       "start": 190,
+       "end": 224,
+       "from": "74",
+       "fromStart": 215,
+       "fromEnd": 249
+      },
+      {
+       "start": 258,
+       "end": 345,
+       "from": "74",
+       "fromStart": 270,
+       "fromEnd": 357
+      },
+      {
+       "start": 372,
+       "end": 471,
+       "from": "74",
+       "fromStart": 370,
+       "fromEnd": 469
+      },
+      {
+       "start": 480,
+       "end": 512,
+       "from": "78",
+       "fromStart": 32,
+       "fromEnd": 64
+      },
+      {
+       "start": 514,
+       "end": 548,
+       "from": "74",
+       "fromStart": 215,
+       "fromEnd": 249
+      },
+      {
+       "start": 853,
+       "end": 975,
+       "from": "74",
+       "fromStart": 474,
+       "fromEnd": 596
+      },
+      {
+       "start": 987,
+       "end": 1027,
+       "from": "74",
+       "fromStart": 598,
+       "fromEnd": 638
+      }
+     ]
+    },
+    "76": {
+     "section": "VIII",
+     "words": 62,
+     "kept": 49,
+     "runs": [
+      {
+       "start": 3,
+       "end": 124,
+       "from": "75",
+       "fromStart": 3,
+       "fromEnd": 124
+      },
+      {
+       "start": 145,
+       "end": 318,
+       "from": "75",
+       "fromStart": 126,
+       "fromEnd": 299
+      },
+      {
+       "start": 389,
+       "end": 440,
+       "from": "75",
+       "fromStart": 391,
+       "fromEnd": 442
+      },
+      {
+       "start": 480,
+       "end": 590,
+       "from": "75",
+       "fromStart": 483,
+       "fromEnd": 593
+      }
+     ]
+    },
+    "77": {
+     "section": "VIII",
+     "words": 69,
+     "kept": 53,
+     "runs": [
+      {
+       "start": 3,
+       "end": 63,
+       "from": "76",
+       "fromStart": 3,
+       "fromEnd": 63
+      },
+      {
+       "start": 79,
+       "end": 112,
+       "from": "76",
+       "fromStart": 97,
+       "fromEnd": 130
+      },
+      {
+       "start": 156,
+       "end": 256,
+       "from": "76",
+       "fromStart": 166,
+       "fromEnd": 266
+      },
+      {
+       "start": 271,
+       "end": 336,
+       "from": "76",
+       "fromStart": 271,
+       "fromEnd": 336
+      },
+      {
+       "start": 364,
+       "end": 453,
+       "from": "76",
+       "fromStart": 177,
+       "fromEnd": 266
+      },
+      {
+       "start": 468,
+       "end": 567,
+       "from": "76",
+       "fromStart": 441,
+       "fromEnd": 540
+      }
+     ]
+    },
+    "78": {
+     "section": "VIII",
+     "words": 117,
+     "kept": 106,
+     "runs": [
+      {
+       "start": 3,
+       "end": 258,
+       "from": "77",
+       "fromStart": 3,
+       "fromEnd": 258
+      },
+      {
+       "start": 282,
+       "end": 334,
+       "from": "77",
+       "fromStart": 277,
+       "fromEnd": 329
+      },
+      {
+       "start": 339,
+       "end": 431,
+       "from": "77",
+       "fromStart": 594,
+       "fromEnd": 686
+      },
+      {
+       "start": 491,
+       "end": 540,
+       "from": "77",
+       "fromStart": 1009,
+       "fromEnd": 1058
+      },
+      {
+       "start": 545,
+       "end": 608,
+       "from": "77",
+       "fromStart": 1280,
+       "fromEnd": 1343
+      },
+      {
+       "start": 613,
+       "end": 756,
+       "from": "77",
+       "fromStart": 1348,
+       "fromEnd": 1491
+      },
+      {
+       "start": 761,
+       "end": 929,
+       "from": "77",
+       "fromStart": 1497,
+       "fromEnd": 1665
+      }
+     ]
+    },
+    "79": {
+     "section": "VIII",
+     "words": 58,
+     "kept": 58,
+     "runs": [
+      {
+       "start": 0,
+       "end": 140,
+       "from": "78",
+       "fromStart": 0,
+       "fromEnd": 140
+      },
+      {
+       "start": 142,
+       "end": 440,
+       "from": "78",
+       "fromStart": 142,
+       "fromEnd": 440
+      }
+     ]
+    },
+    "80": {
+     "section": "VIII",
+     "words": 110,
+     "kept": 91,
+     "runs": [
+      {
+       "start": 3,
+       "end": 226,
+       "from": "79",
+       "fromStart": 3,
+       "fromEnd": 226
+      },
+      {
+       "start": 237,
+       "end": 305,
+       "from": "52",
+       "fromStart": 965,
+       "fromEnd": 1033
+      },
+      {
+       "start": 421,
+       "end": 575,
+       "from": "79",
+       "fromStart": 304,
+       "fromEnd": 458
+      },
+      {
+       "start": 623,
+       "end": 674,
+       "from": "79",
+       "fromStart": 646,
+       "fromEnd": 697
+      },
+      {
+       "start": 686,
+       "end": 778,
+       "from": "79",
+       "fromStart": 699,
+       "fromEnd": 791
+      },
+      {
+       "start": 780,
+       "end": 788,
+       "from": "71",
+       "fromStart": 736,
+       "fromEnd": 744
+      },
+      {
+       "start": 789,
+       "end": 850,
+       "from": "79",
+       "fromStart": 804,
+       "fromEnd": 865
+      },
+      {
+       "start": 852,
+       "end": 1017,
+       "from": "71",
+       "fromStart": 817,
+       "fromEnd": 982
+      }
+     ]
+    },
+    "81": {
+     "section": "VIII",
+     "words": 20,
+     "kept": 20,
+     "runs": [
+      {
+       "start": 0,
+       "end": 182,
+       "from": "80",
+       "fromStart": 0,
+       "fromEnd": 182
+      }
+     ]
+    },
+    "82": {
+     "section": "VIII",
+     "words": 36,
+     "kept": 27,
+     "runs": [
+      {
+       "start": 72,
+       "end": 128,
+       "from": "81",
+       "fromStart": 84,
+       "fromEnd": 140
+      },
+      {
+       "start": 138,
+       "end": 277,
+       "from": "81",
+       "fromStart": 142,
+       "fromEnd": 281
+      }
+     ]
+    },
+    "83": {
+     "section": "VIII",
+     "words": 114,
+     "kept": 68,
+     "runs": [
+      {
+       "start": 77,
+       "end": 117,
+       "from": "82",
+       "fromStart": 269,
+       "fromEnd": 309
+      },
+      {
+       "start": 250,
+       "end": 296,
+       "from": "71",
+       "fromStart": 129,
+       "fromEnd": 175
+      },
+      {
+       "start": 419,
+       "end": 467,
+       "from": "55",
+       "fromStart": 84,
+       "fromEnd": 132
+      },
+      {
+       "start": 469,
+       "end": 521,
+       "from": "82",
+       "fromStart": 120,
+       "fromEnd": 172
+      },
+      {
+       "start": 532,
+       "end": 602,
+       "from": "82",
+       "fromStart": 198,
+       "fromEnd": 268
+      },
+      {
+       "start": 613,
+       "end": 742,
+       "from": "82",
+       "fromStart": 269,
+       "fromEnd": 398
+      },
+      {
+       "start": 747,
+       "end": 796,
+       "from": "82",
+       "fromStart": 504,
+       "fromEnd": 553
+      },
+      {
+       "start": 847,
+       "end": 950,
+       "from": "82",
+       "fromStart": 610,
+       "fromEnd": 713
+      }
+     ]
+    },
+    "84": {
+     "section": "VIII",
+     "words": 147,
+     "kept": 104,
+     "runs": [
+      {
+       "start": 3,
+       "end": 294,
+       "from": "83",
+       "fromStart": 3,
+       "fromEnd": 294
+      },
+      {
+       "start": 305,
+       "end": 421,
+       "from": "83",
+       "fromStart": 295,
+       "fromEnd": 411
+      },
+      {
+       "start": 423,
+       "end": 530,
+       "from": "83",
+       "fromStart": 424,
+       "fromEnd": 531
+      },
+      {
+       "start": 688,
+       "end": 734,
+       "from": "71",
+       "fromStart": 129,
+       "fromEnd": 175
+      },
+      {
+       "start": 831,
+       "end": 877,
+       "from": "52",
+       "fromStart": 746,
+       "fromEnd": 792
+      },
+      {
+       "start": 888,
+       "end": 956,
+       "from": "52",
+       "fromStart": 965,
+       "fromEnd": 1033
+      },
+      {
+       "start": 1072,
+       "end": 1174,
+       "from": "79",
+       "fromStart": 304,
+       "fromEnd": 406
+      },
+      {
+       "start": 1179,
+       "end": 1238,
+       "from": "83",
+       "fromStart": 933,
+       "fromEnd": 992
+      }
+     ]
+    },
+    "85": {
+     "section": "VIII",
+     "words": 106,
+     "kept": 85,
+     "runs": [
+      {
+       "start": 3,
+       "end": 195,
+       "from": "83-1",
+       "fromStart": 3,
+       "fromEnd": 195
+      },
+      {
+       "start": 283,
+       "end": 420,
+       "from": "83-1",
+       "fromStart": 200,
+       "fromEnd": 337
+      },
+      {
+       "start": 425,
+       "end": 505,
+       "from": "83-1",
+       "fromStart": 342,
+       "fromEnd": 422
+      },
+      {
+       "start": 516,
+       "end": 584,
+       "from": "52",
+       "fromStart": 965,
+       "fromEnd": 1033
+      },
+      {
+       "start": 700,
+       "end": 802,
+       "from": "79",
+       "fromStart": 304,
+       "fromEnd": 406
+      },
+      {
+       "start": 807,
+       "end": 924,
+       "from": "83-1",
+       "fromStart": 665,
+       "fromEnd": 782
+      }
+     ]
+    },
+    "86": {
+     "section": "VIII",
+     "words": 38,
+     "kept": 0,
+     "runs": []
+    },
+    "87": {
+     "section": "IX",
+     "words": 17,
+     "kept": 17,
+     "runs": [
+      {
+       "start": 0,
+       "end": 172,
+       "from": "85",
+       "fromStart": 0,
+       "fromEnd": 172
+      }
+     ]
+    },
+    "88": {
+     "section": "IX",
+     "words": 177,
+     "kept": 164,
+     "runs": [
+      {
+       "start": 37,
+       "end": 500,
+       "from": "86",
+       "fromStart": 37,
+       "fromEnd": 500
+      },
+      {
+       "start": 511,
+       "end": 1150,
+       "from": "86",
+       "fromStart": 501,
+       "fromEnd": 1140
+      },
+      {
+       "start": 1159,
+       "end": 1223,
+       "from": "86",
+       "fromStart": 1170,
+       "fromEnd": 1234
+      },
+      {
+       "start": 1249,
+       "end": 1314,
+       "from": "86",
+       "fromStart": 1239,
+       "fromEnd": 1304
+      },
+      {
+       "start": 1325,
+       "end": 1365,
+       "from": "86",
+       "fromStart": 1305,
+       "fromEnd": 1345
+      },
+      {
+       "start": 1390,
+       "end": 1535,
+       "from": "86",
+       "fromStart": 1379,
+       "fromEnd": 1524
+      }
+     ]
+    },
+    "89": {
+     "section": "IX",
+     "words": 282,
+     "kept": 213,
+     "runs": [
+      {
+       "start": 3,
+       "end": 494,
+       "from": "87",
+       "fromStart": 3,
+       "fromEnd": 494
+      },
+      {
+       "start": 534,
+       "end": 794,
+       "from": "87",
+       "fromStart": 533,
+       "fromEnd": 793
+      },
+      {
+       "start": 807,
+       "end": 973,
+       "from": "87",
+       "fromStart": 827,
+       "fromEnd": 993
+      },
+      {
+       "start": 1047,
+       "end": 1094,
+       "from": "82",
+       "fromStart": 221,
+       "fromEnd": 268
+      },
+      {
+       "start": 1145,
+       "end": 1192,
+       "from": "87",
+       "fromStart": 1127,
+       "fromEnd": 1174
+      },
+      {
+       "start": 1284,
+       "end": 1375,
+       "from": "87",
+       "fromStart": 1282,
+       "fromEnd": 1373
+      },
+      {
+       "start": 1388,
+       "end": 1561,
+       "from": "87",
+       "fromStart": 1393,
+       "fromEnd": 1566
+      },
+      {
+       "start": 1609,
+       "end": 1662,
+       "from": "87",
+       "fromStart": 1613,
+       "fromEnd": 1666
+      },
+      {
+       "start": 1673,
+       "end": 1733,
+       "from": "87",
+       "fromStart": 1667,
+       "fromEnd": 1727
+      },
+      {
+       "start": 1791,
+       "end": 2082,
+       "from": "87",
+       "fromStart": 1786,
+       "fromEnd": 2077
+      },
+      {
+       "start": 2205,
+       "end": 2286,
+       "from": "87",
+       "fromStart": 2200,
+       "fromEnd": 2281
+      },
+      {
+       "start": 2374,
+       "end": 2452,
+       "from": "87",
+       "fromStart": 2355,
+       "fromEnd": 2433
+      },
+      {
+       "start": 2511,
+       "end": 2548,
+       "from": "86",
+       "fromStart": 1467,
+       "fromEnd": 1504
+      }
+     ]
+    },
+    "90": {
+     "section": "IX",
+     "words": 79,
+     "kept": 77,
+     "runs": [
+      {
+       "start": 3,
+       "end": 69,
+       "from": "88",
+       "fromStart": 3,
+       "fromEnd": 69
+      },
+      {
+       "start": 72,
+       "end": 358,
+       "from": "88",
+       "fromStart": 72,
+       "fromEnd": 358
+      },
+      {
+       "start": 366,
+       "end": 598,
+       "from": "88",
+       "fromStart": 364,
+       "fromEnd": 596
+      },
+      {
+       "start": 599,
+       "end": 658,
+       "from": "88",
+       "fromStart": 614,
+       "fromEnd": 673
+      },
+      {
+       "start": 675,
+       "end": 701,
+       "from": "88",
+       "fromStart": 675,
+       "fromEnd": 701
+      }
+     ]
+    },
+    "91": {
+     "section": "IX",
+     "words": 70,
+     "kept": 70,
+     "runs": [
+      {
+       "start": 3,
+       "end": 689,
+       "from": "89",
+       "fromStart": 3,
+       "fromEnd": 689
+      }
+     ]
+    },
+    "92": {
+     "section": "X",
+     "words": 83,
+     "kept": 57,
+     "runs": [
+      {
+       "start": 3,
+       "end": 60,
+       "from": "91",
+       "fromStart": 3,
+       "fromEnd": 60
+      },
+      {
+       "start": 82,
+       "end": 139,
+       "from": "91",
+       "fromStart": 96,
+       "fromEnd": 153
+      },
+      {
+       "start": 277,
+       "end": 369,
+       "from": "91",
+       "fromStart": 908,
+       "fromEnd": 1000
+      },
+      {
+       "start": 438,
+       "end": 489,
+       "from": "91",
+       "fromStart": 1059,
+       "fromEnd": 1110
+      },
+      {
+       "start": 502,
+       "end": 583,
+       "from": "91",
+       "fromStart": 1127,
+       "fromEnd": 1208
+      },
+      {
+       "start": 606,
+       "end": 719,
+       "from": "91",
+       "fromStart": 1210,
+       "fromEnd": 1323
+      }
+     ]
+    },
+    "93": {
+     "section": "X",
+     "words": 30,
+     "kept": 16,
+     "runs": [
+      {
+       "start": 0,
+       "end": 57,
+       "from": "91",
+       "fromStart": 3,
+       "fromEnd": 60
+      },
+      {
+       "start": 94,
+       "end": 169,
+       "from": "91",
+       "fromStart": 1818,
+       "fromEnd": 1893
+      }
+     ]
+    },
+    "94": {
+     "section": "XI",
+     "words": 37,
+     "kept": 28,
+     "runs": [
+      {
+       "start": 3,
+       "end": 93,
+       "from": "90",
+       "fromStart": 3,
+       "fromEnd": 93
+      },
+      {
+       "start": 113,
+       "end": 298,
+       "from": "90",
+       "fromStart": 152,
+       "fromEnd": 337
+      }
+     ]
+    },
+    "95": {
+     "section": "XI",
+     "words": 246,
+     "kept": 67,
+     "runs": [
+      {
+       "start": 275,
+       "end": 304,
+       "from": "51",
+       "fromStart": 629,
+       "fromEnd": 658
+      },
+      {
+       "start": 305,
+       "end": 334,
+       "from": "92",
+       "fromStart": 68,
+       "fromEnd": 97
+      },
+      {
+       "start": 341,
+       "end": 368,
+       "from": "51",
+       "fromStart": 631,
+       "fromEnd": 658
+      },
+      {
+       "start": 569,
+       "end": 598,
+       "from": "51",
+       "fromStart": 629,
+       "fromEnd": 658
+      },
+      {
+       "start": 875,
+       "end": 944,
+       "from": "23",
+       "fromStart": 219,
+       "fromEnd": 288
+      },
+      {
+       "start": 967,
+       "end": 996,
+       "from": "51",
+       "fromStart": 629,
+       "fromEnd": 658
+      },
+      {
+       "start": 1111,
+       "end": 1159,
+       "from": "99",
+       "fromStart": 41,
+       "fromEnd": 89
+      },
+      {
+       "start": 1160,
+       "end": 1221,
+       "from": "23",
+       "fromStart": 227,
+       "fromEnd": 288
+      },
+      {
+       "start": 1371,
+       "end": 1474,
+       "from": "59",
+       "fromStart": 1131,
+       "fromEnd": 1234
+      },
+      {
+       "start": 1571,
+       "end": 1600,
+       "from": "51",
+       "fromStart": 629,
+       "fromEnd": 658
+      },
+      {
+       "start": 1601,
+       "end": 1630,
+       "from": "92",
+       "fromStart": 68,
+       "fromEnd": 97
+      }
+     ]
+    },
+    "96": {
+     "section": "XI",
+     "words": 68,
+     "kept": 26,
+     "runs": [
+      {
+       "start": 10,
+       "end": 42,
+       "from": "78",
+       "fromStart": 32,
+       "fromEnd": 64
+      },
+      {
+       "start": 43,
+       "end": 63,
+       "from": "72",
+       "fromStart": 1136,
+       "fromEnd": 1156
+      },
+      {
+       "start": 116,
+       "end": 166,
+       "from": "99",
+       "fromStart": 425,
+       "fromEnd": 475
+      },
+      {
+       "start": 417,
+       "end": 488,
+       "from": "94",
+       "fromStart": 45,
+       "fromEnd": 116
+      },
+      {
+       "start": 552,
+       "end": 590,
+       "from": "99",
+       "fromStart": 437,
+       "fromEnd": 475
+      }
+     ]
+    }
+   }
+  },
+  "kaz": {
+   "words": 9099,
+   "kept": 2685,
+   "share": 0.2951,
+   "runs": 380,
+   "sections": [
+    {
+     "section": "preamble",
+     "words": 89,
+     "kept": 11,
+     "share": 0.1236
+    },
+    {
+     "section": "I",
+     "words": 784,
+     "kept": 144,
+     "share": 0.1837
+    },
+    {
+     "section": "II",
+     "words": 1724,
+     "kept": 375,
+     "share": 0.2175
+    },
+    {
+     "section": "III",
+     "words": 1800,
+     "kept": 467,
+     "share": 0.2594
+    },
+    {
+     "section": "IV",
+     "words": 1635,
+     "kept": 511,
+     "share": 0.3125
+    },
+    {
+     "section": "V",
+     "words": 502,
+     "kept": 215,
+     "share": 0.4283
+    },
+    {
+     "section": "VI",
+     "words": 81,
+     "kept": 10,
+     "share": 0.1235
+    },
+    {
+     "section": "VII",
+     "words": 588,
+     "kept": 167,
+     "share": 0.284
+    },
+    {
+     "section": "VIII",
+     "words": 850,
+     "kept": 348,
+     "share": 0.4094
+    },
+    {
+     "section": "IX",
+     "words": 620,
+     "kept": 335,
+     "share": 0.5403
+    },
+    {
+     "section": "X",
+     "words": 103,
+     "kept": 35,
+     "share": 0.3398
+    },
+    {
+     "section": "XI",
+     "words": 323,
+     "kept": 67,
+     "share": 0.2074
+    }
+   ],
+   "whollyNew": [
+    "10",
+    "11",
+    "12",
+    "17",
+    "18",
+    "26",
+    "31",
+    "39",
+    "45",
+    "70",
+    "86"
+   ],
+   "noRunFrom1995": [
+    "8",
+    "9",
+    "13",
+    "15",
+    "16",
+    "28",
+    "32",
+    "36",
+    "43",
+    "94-1",
+    "94-2",
+    "95",
+    "97",
+    "98"
+   ],
+   "wordsFrom1995": {
+    "preamble": 5,
+    "44": 202,
+    "39": 24,
+    "1": 6,
+    "2": 10,
+    "3": 21,
+    "4": 35,
+    "77": 56,
+    "5": 5,
+    "20": 17,
+    "6": 42,
+    "7": 10,
+    "10": 23,
+    "11": 6,
+    "12": 46,
+    "14": 9,
+    "17": 6,
+    "18": 24,
+    "19": 5,
+    "21": 6,
+    "22": 9,
+    "24": 28,
+    "25": 7,
+    "26": 20,
+    "27": 18,
+    "29": 7,
+    "30": 20,
+    "33": 55,
+    "34": 10,
+    "38": 6,
+    "31": 5,
+    "35": 11,
+    "37": 6,
+    "40": 38,
+    "41": 52,
+    "51": 49,
+    "91": 42,
+    "42": 45,
+    "94": 10,
+    "55": 22,
+    "88": 57,
+    "45": 37,
+    "46": 13,
+    "53": 75,
+    "72": 73,
+    "47": 63,
+    "57": 42,
+    "48": 26,
+    "49": 18,
+    "50": 6,
+    "52": 102,
+    "54": 15,
+    "56": 14,
+    "62": 32,
+    "58": 22,
+    "59": 53,
+    "60": 7,
+    "61": 131,
+    "63": 12,
+    "64": 13,
+    "65": 15,
+    "66": 60,
+    "67": 19,
+    "68": 23,
+    "70": 63,
+    "71": 10,
+    "73": 24,
+    "74": 50,
+    "75": 32,
+    "76": 20,
+    "83-1": 51,
+    "78": 33,
+    "79": 31,
+    "80": 24,
+    "81": 18,
+    "82": 27,
+    "83": 29,
+    "85": 15,
+    "86": 122,
+    "87": 95,
+    "89": 64,
+    "90": 13,
+    "92": 12,
+    "99": 6
+   },
+   "articles": {
+    "preamble": {
+     "section": "preamble",
+     "words": 89,
+     "kept": 11,
+     "runs": [
+      {
+       "start": 14,
+       "end": 52,
+       "from": "preamble",
+       "fromStart": 37,
+       "fromEnd": 75
+      },
+      {
+       "start": 314,
+       "end": 350,
+       "from": "44",
+       "fromStart": 2099,
+       "fromEnd": 2135
+      },
+      {
+       "start": 351,
+       "end": 364,
+       "from": "39",
+       "fromStart": 40,
+       "fromEnd": 53
+      }
+     ]
+    },
+    "1": {
+     "section": "I",
+     "words": 19,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 25,
+       "end": 82,
+       "from": "1",
+       "fromStart": 31,
+       "fromEnd": 88
+      }
+     ]
+    },
+    "2": {
+     "section": "I",
+     "words": 74,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 129,
+       "end": 205,
+       "from": "2",
+       "fromStart": 108,
+       "fromEnd": 184
+      }
+     ]
+    },
+    "3": {
+     "section": "I",
+     "words": 69,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 100,
+       "end": 151,
+       "from": "44",
+       "fromStart": 2099,
+       "fromEnd": 2150
+      }
+     ]
+    },
+    "4": {
+     "section": "I",
+     "words": 102,
+     "kept": 21,
+     "runs": [
+      {
+       "start": 113,
+       "end": 148,
+       "from": "3",
+       "fromStart": 91,
+       "fromEnd": 126
+      },
+      {
+       "start": 236,
+       "end": 318,
+       "from": "3",
+       "fromStart": 213,
+       "fromEnd": 295
+      },
+      {
+       "start": 544,
+       "end": 584,
+       "from": "3",
+       "fromStart": 485,
+       "fromEnd": 525
+      }
+     ]
+    },
+    "5": {
+     "section": "I",
+     "words": 153,
+     "kept": 32,
+     "runs": [
+      {
+       "start": 210,
+       "end": 249,
+       "from": "4",
+       "fromStart": 88,
+       "fromEnd": 127
+      },
+      {
+       "start": 326,
+       "end": 370,
+       "from": "4",
+       "fromStart": 312,
+       "fromEnd": 356
+      },
+      {
+       "start": 597,
+       "end": 715,
+       "from": "4",
+       "fromStart": 721,
+       "fromEnd": 839
+      },
+      {
+       "start": 810,
+       "end": 885,
+       "from": "77",
+       "fromStart": 788,
+       "fromEnd": 863
+      }
+     ]
+    },
+    "6": {
+     "section": "I",
+     "words": 158,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 3,
+       "end": 52,
+       "from": "5",
+       "fromStart": 3,
+       "fromEnd": 52
+      },
+      {
+       "start": 542,
+       "end": 585,
+       "from": "20",
+       "fromStart": 415,
+       "fromEnd": 458
+      }
+     ]
+    },
+    "7": {
+     "section": "I",
+     "words": 40,
+     "kept": 7,
+     "runs": [
+      {
+       "start": 146,
+       "end": 204,
+       "from": "44",
+       "fromStart": 2099,
+       "fromEnd": 2157
+      }
+     ]
+    },
+    "8": {
+     "section": "I",
+     "words": 90,
+     "kept": 42,
+     "runs": [
+      {
+       "start": 333,
+       "end": 392,
+       "from": "6",
+       "fromStart": 183,
+       "fromEnd": 242
+      },
+      {
+       "start": 472,
+       "end": 640,
+       "from": "6",
+       "fromStart": 340,
+       "fromEnd": 508
+      },
+      {
+       "start": 641,
+       "end": 721,
+       "from": "6",
+       "fromStart": 520,
+       "fromEnd": 600
+      }
+     ]
+    },
+    "9": {
+     "section": "I",
+     "words": 35,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 48,
+       "end": 130,
+       "from": "7",
+       "fromStart": 49,
+       "fromEnd": 131
+      }
+     ]
+    },
+    "10": {
+     "section": "I",
+     "words": 26,
+     "kept": 0,
+     "runs": []
+    },
+    "11": {
+     "section": "I",
+     "words": 18,
+     "kept": 0,
+     "runs": []
+    },
+    "12": {
+     "section": "II",
+     "words": 46,
+     "kept": 0,
+     "runs": []
+    },
+    "13": {
+     "section": "II",
+     "words": 90,
+     "kept": 23,
+     "runs": [
+      {
+       "start": 3,
+       "end": 52,
+       "from": "10",
+       "fromStart": 3,
+       "fromEnd": 52
+      },
+      {
+       "start": 195,
+       "end": 243,
+       "from": "10",
+       "fromStart": 202,
+       "fromEnd": 250
+      },
+      {
+       "start": 328,
+       "end": 373,
+       "from": "10",
+       "fromStart": 344,
+       "fromEnd": 389
+      },
+      {
+       "start": 381,
+       "end": 426,
+       "from": "10",
+       "fromStart": 409,
+       "fromEnd": 454
+      }
+     ]
+    },
+    "14": {
+     "section": "II",
+     "words": 25,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 29,
+       "end": 99,
+       "from": "11",
+       "fromStart": 17,
+       "fromEnd": 87
+      }
+     ]
+    },
+    "15": {
+     "section": "II",
+     "words": 120,
+     "kept": 43,
+     "runs": [
+      {
+       "start": 3,
+       "end": 176,
+       "from": "12",
+       "fromStart": 3,
+       "fromEnd": 176
+      },
+      {
+       "start": 287,
+       "end": 322,
+       "from": "12",
+       "fromStart": 296,
+       "fromEnd": 331
+      },
+      {
+       "start": 427,
+       "end": 477,
+       "from": "12",
+       "fromStart": 438,
+       "fromEnd": 488
+      },
+      {
+       "start": 569,
+       "end": 636,
+       "from": "12",
+       "fromStart": 570,
+       "fromEnd": 637
+      },
+      {
+       "start": 662,
+       "end": 698,
+       "from": "39",
+       "fromStart": 3,
+       "fromEnd": 39
+      },
+      {
+       "start": 699,
+       "end": 713,
+       "from": "44",
+       "fromStart": 2136,
+       "fromEnd": 2150
+      }
+     ]
+    },
+    "16": {
+     "section": "II",
+     "words": 46,
+     "kept": 9,
+     "runs": [
+      {
+       "start": 186,
+       "end": 268,
+       "from": "14",
+       "fromStart": 52,
+       "fromEnd": 134
+      }
+     ]
+    },
+    "17": {
+     "section": "II",
+     "words": 22,
+     "kept": 0,
+     "runs": []
+    },
+    "18": {
+     "section": "II",
+     "words": 66,
+     "kept": 0,
+     "runs": []
+    },
+    "19": {
+     "section": "II",
+     "words": 59,
+     "kept": 7,
+     "runs": [
+      {
+       "start": 193,
+       "end": 242,
+       "from": "77",
+       "fromStart": 1124,
+       "fromEnd": 1173
+      }
+     ]
+    },
+    "20": {
+     "section": "II",
+     "words": 32,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 92,
+       "end": 139,
+       "from": "17",
+       "fromStart": 46,
+       "fromEnd": 93
+      }
+     ]
+    },
+    "21": {
+     "section": "II",
+     "words": 98,
+     "kept": 18,
+     "runs": [
+      {
+       "start": 588,
+       "end": 705,
+       "from": "18",
+       "fromStart": 421,
+       "fromEnd": 538
+      },
+      {
+       "start": 793,
+       "end": 837,
+       "from": "18",
+       "fromStart": 644,
+       "fromEnd": 688
+      }
+     ]
+    },
+    "22": {
+     "section": "II",
+     "words": 33,
+     "kept": 5,
+     "runs": [
+      {
+       "start": 101,
+       "end": 128,
+       "from": "19",
+       "fromStart": 128,
+       "fromEnd": 155
+      }
+     ]
+    },
+    "23": {
+     "section": "II",
+     "words": 113,
+     "kept": 12,
+     "runs": [
+      {
+       "start": 212,
+       "end": 248,
+       "from": "20",
+       "fromStart": 105,
+       "fromEnd": 141
+      },
+      {
+       "start": 913,
+       "end": 968,
+       "from": "20",
+       "fromStart": 509,
+       "fromEnd": 564
+      }
+     ]
+    },
+    "24": {
+     "section": "II",
+     "words": 53,
+     "kept": 12,
+     "runs": [
+      {
+       "start": 114,
+       "end": 158,
+       "from": "21",
+       "fromStart": 109,
+       "fromEnd": 153
+      },
+      {
+       "start": 249,
+       "end": 287,
+       "from": "18",
+       "fromStart": 336,
+       "fromEnd": 374
+      }
+     ]
+    },
+    "25": {
+     "section": "II",
+     "words": 21,
+     "kept": 9,
+     "runs": [
+      {
+       "start": 14,
+       "end": 78,
+       "from": "22",
+       "fromStart": 12,
+       "fromEnd": 76
+      }
+     ]
+    },
+    "26": {
+     "section": "II",
+     "words": 70,
+     "kept": 0,
+     "runs": []
+    },
+    "27": {
+     "section": "II",
+     "words": 93,
+     "kept": 28,
+     "runs": [
+      {
+       "start": 27,
+       "end": 55,
+       "from": "24",
+       "fromStart": 36,
+       "fromEnd": 64
+      },
+      {
+       "start": 103,
+       "end": 145,
+       "from": "24",
+       "fromStart": 103,
+       "fromEnd": 145
+      },
+      {
+       "start": 167,
+       "end": 213,
+       "from": "24",
+       "fromStart": 154,
+       "fromEnd": 200
+      },
+      {
+       "start": 489,
+       "end": 572,
+       "from": "24",
+       "fromStart": 489,
+       "fromEnd": 572
+      }
+     ]
+    },
+    "28": {
+     "section": "II",
+     "words": 54,
+     "kept": 7,
+     "runs": [
+      {
+       "start": 94,
+       "end": 139,
+       "from": "25",
+       "fromStart": 70,
+       "fromEnd": 115
+      }
+     ]
+    },
+    "29": {
+     "section": "II",
+     "words": 74,
+     "kept": 20,
+     "runs": [
+      {
+       "start": 189,
+       "end": 235,
+       "from": "26",
+       "fromStart": 212,
+       "fromEnd": 258
+      },
+      {
+       "start": 419,
+       "end": 475,
+       "from": "26",
+       "fromStart": 421,
+       "fromEnd": 477
+      },
+      {
+       "start": 556,
+       "end": 599,
+       "from": "26",
+       "fromStart": 543,
+       "fromEnd": 586
+      }
+     ]
+    },
+    "30": {
+     "section": "II",
+     "words": 47,
+     "kept": 18,
+     "runs": [
+      {
+       "start": 199,
+       "end": 234,
+       "from": "27",
+       "fromStart": 127,
+       "fromEnd": 162
+      },
+      {
+       "start": 239,
+       "end": 337,
+       "from": "27",
+       "fromStart": 167,
+       "fromEnd": 265
+      }
+     ]
+    },
+    "31": {
+     "section": "II",
+     "words": 45,
+     "kept": 0,
+     "runs": []
+    },
+    "32": {
+     "section": "II",
+     "words": 42,
+     "kept": 7,
+     "runs": [
+      {
+       "start": 3,
+       "end": 71,
+       "from": "29",
+       "fromStart": 3,
+       "fromEnd": 71
+      }
+     ]
+    },
+    "33": {
+     "section": "II",
+     "words": 82,
+     "kept": 20,
+     "runs": [
+      {
+       "start": 80,
+       "end": 115,
+       "from": "30",
+       "fromStart": 50,
+       "fromEnd": 85
+      },
+      {
+       "start": 233,
+       "end": 262,
+       "from": "30",
+       "fromStart": 181,
+       "fromEnd": 210
+      },
+      {
+       "start": 278,
+       "end": 309,
+       "from": "30",
+       "fromStart": 227,
+       "fromEnd": 258
+      },
+      {
+       "start": 455,
+       "end": 492,
+       "from": "30",
+       "fromStart": 404,
+       "fromEnd": 441
+      }
+     ]
+    },
+    "34": {
+     "section": "II",
+     "words": 37,
+     "kept": 7,
+     "runs": [
+      {
+       "start": 123,
+       "end": 181,
+       "from": "44",
+       "fromStart": 2099,
+       "fromEnd": 2157
+      }
+     ]
+    },
+    "35": {
+     "section": "II",
+     "words": 153,
+     "kept": 55,
+     "runs": [
+      {
+       "start": 3,
+       "end": 170,
+       "from": "33",
+       "fromStart": 3,
+       "fromEnd": 170
+      },
+      {
+       "start": 171,
+       "end": 212,
+       "from": "33",
+       "fromStart": 179,
+       "fromEnd": 220
+      },
+      {
+       "start": 267,
+       "end": 386,
+       "from": "33",
+       "fromStart": 266,
+       "fromEnd": 385
+      },
+      {
+       "start": 1169,
+       "end": 1288,
+       "from": "33",
+       "fromStart": 649,
+       "fromEnd": 768
+      }
+     ]
+    },
+    "36": {
+     "section": "II",
+     "words": 27,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 66,
+       "end": 119,
+       "from": "34",
+       "fromStart": 64,
+       "fromEnd": 117
+      },
+      {
+       "start": 131,
+       "end": 170,
+       "from": "34",
+       "fromStart": 127,
+       "fromEnd": 166
+      }
+     ]
+    },
+    "37": {
+     "section": "II",
+     "words": 43,
+     "kept": 11,
+     "runs": [
+      {
+       "start": 3,
+       "end": 63,
+       "from": "38",
+       "fromStart": 0,
+       "fromEnd": 60
+      },
+      {
+       "start": 301,
+       "end": 342,
+       "from": "31",
+       "fromStart": 182,
+       "fromEnd": 223
+      }
+     ]
+    },
+    "38": {
+     "section": "II",
+     "words": 16,
+     "kept": 11,
+     "runs": [
+      {
+       "start": 0,
+       "end": 84,
+       "from": "35",
+       "fromStart": 0,
+       "fromEnd": 84
+      }
+     ]
+    },
+    "39": {
+     "section": "II",
+     "words": 22,
+     "kept": 0,
+     "runs": []
+    },
+    "40": {
+     "section": "II",
+     "words": 17,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 0,
+       "end": 55,
+       "from": "37",
+       "fromStart": 0,
+       "fromEnd": 55
+      }
+     ]
+    },
+    "41": {
+     "section": "II",
+     "words": 78,
+     "kept": 25,
+     "runs": [
+      {
+       "start": 3,
+       "end": 68,
+       "from": "39",
+       "fromStart": 3,
+       "fromEnd": 68
+      },
+      {
+       "start": 89,
+       "end": 147,
+       "from": "44",
+       "fromStart": 2099,
+       "fromEnd": 2157
+      },
+      {
+       "start": 401,
+       "end": 440,
+       "from": "39",
+       "fromStart": 313,
+       "fromEnd": 352
+      },
+      {
+       "start": 608,
+       "end": 658,
+       "from": "39",
+       "fromStart": 589,
+       "fromEnd": 639
+      }
+     ]
+    },
+    "42": {
+     "section": "III",
+     "words": 68,
+     "kept": 38,
+     "runs": [
+      {
+       "start": 51,
+       "end": 130,
+       "from": "40",
+       "fromStart": 54,
+       "fromEnd": 133
+      },
+      {
+       "start": 149,
+       "end": 188,
+       "from": "40",
+       "fromStart": 135,
+       "fromEnd": 174
+      },
+      {
+       "start": 189,
+       "end": 229,
+       "from": "40",
+       "fromStart": 195,
+       "fromEnd": 235
+      },
+      {
+       "start": 273,
+       "end": 343,
+       "from": "40",
+       "fromStart": 267,
+       "fromEnd": 337
+      },
+      {
+       "start": 392,
+       "end": 440,
+       "from": "40",
+       "fromStart": 356,
+       "fromEnd": 404
+      },
+      {
+       "start": 471,
+       "end": 520,
+       "from": "40",
+       "fromStart": 420,
+       "fromEnd": 469
+      }
+     ]
+    },
+    "43": {
+     "section": "III",
+     "words": 160,
+     "kept": 61,
+     "runs": [
+      {
+       "start": 95,
+       "end": 176,
+       "from": "41",
+       "fromStart": 41,
+       "fromEnd": 122
+      },
+      {
+       "start": 177,
+       "end": 202,
+       "from": "51",
+       "fromStart": 88,
+       "fromEnd": 113
+      },
+      {
+       "start": 203,
+       "end": 229,
+       "from": "41",
+       "fromStart": 191,
+       "fromEnd": 217
+      },
+      {
+       "start": 252,
+       "end": 277,
+       "from": "91",
+       "fromStart": 1608,
+       "fromEnd": 1633
+      },
+      {
+       "start": 341,
+       "end": 393,
+       "from": "41",
+       "fromStart": 222,
+       "fromEnd": 274
+      },
+      {
+       "start": 420,
+       "end": 482,
+       "from": "41",
+       "fromStart": 286,
+       "fromEnd": 348
+      },
+      {
+       "start": 489,
+       "end": 541,
+       "from": "41",
+       "fromStart": 355,
+       "fromEnd": 407
+      },
+      {
+       "start": 938,
+       "end": 978,
+       "from": "41",
+       "fromStart": 911,
+       "fromEnd": 951
+      },
+      {
+       "start": 995,
+       "end": 1030,
+       "from": "41",
+       "fromStart": 974,
+       "fromEnd": 1009
+      },
+      {
+       "start": 1165,
+       "end": 1208,
+       "from": "41",
+       "fromStart": 1160,
+       "fromEnd": 1203
+      }
+     ]
+    },
+    "44": {
+     "section": "III",
+     "words": 179,
+     "kept": 53,
+     "runs": [
+      {
+       "start": 3,
+       "end": 146,
+       "from": "42",
+       "fromStart": 3,
+       "fromEnd": 146
+      },
+      {
+       "start": 185,
+       "end": 230,
+       "from": "42",
+       "fromStart": 161,
+       "fromEnd": 206
+      },
+      {
+       "start": 285,
+       "end": 345,
+       "from": "42",
+       "fromStart": 261,
+       "fromEnd": 321
+      },
+      {
+       "start": 350,
+       "end": 418,
+       "from": "42",
+       "fromStart": 326,
+       "fromEnd": 394
+      },
+      {
+       "start": 445,
+       "end": 484,
+       "from": "94",
+       "fromStart": 851,
+       "fromEnd": 890
+      },
+      {
+       "start": 485,
+       "end": 507,
+       "from": "94",
+       "fromStart": 702,
+       "fromEnd": 724
+      },
+      {
+       "start": 705,
+       "end": 780,
+       "from": "42",
+       "fromStart": 604,
+       "fromEnd": 679
+      }
+     ]
+    },
+    "45": {
+     "section": "III",
+     "words": 45,
+     "kept": 0,
+     "runs": []
+    },
+    "46": {
+     "section": "III",
+     "words": 614,
+     "kept": 181,
+     "runs": [
+      {
+       "start": 0,
+       "end": 76,
+       "from": "44",
+       "fromStart": 0,
+       "fromEnd": 76
+      },
+      {
+       "start": 103,
+       "end": 155,
+       "from": "44",
+       "fromStart": 91,
+       "fromEnd": 143
+      },
+      {
+       "start": 690,
+       "end": 784,
+       "from": "44",
+       "fromStart": 278,
+       "fromEnd": 372
+      },
+      {
+       "start": 840,
+       "end": 892,
+       "from": "44",
+       "fromStart": 430,
+       "fromEnd": 482
+      },
+      {
+       "start": 950,
+       "end": 987,
+       "from": "44",
+       "fromStart": 544,
+       "fromEnd": 581
+      },
+      {
+       "start": 1003,
+       "end": 1046,
+       "from": "44",
+       "fromStart": 608,
+       "fromEnd": 651
+      },
+      {
+       "start": 1457,
+       "end": 1518,
+       "from": "44",
+       "fromStart": 1080,
+       "fromEnd": 1141
+      },
+      {
+       "start": 1569,
+       "end": 1614,
+       "from": "44",
+       "fromStart": 1199,
+       "fromEnd": 1244
+      },
+      {
+       "start": 1900,
+       "end": 1955,
+       "from": "44",
+       "fromStart": 1369,
+       "fromEnd": 1424
+      },
+      {
+       "start": 1965,
+       "end": 2009,
+       "from": "44",
+       "fromStart": 1407,
+       "fromEnd": 1451
+      },
+      {
+       "start": 2011,
+       "end": 2067,
+       "from": "55",
+       "fromStart": 526,
+       "fromEnd": 582
+      },
+      {
+       "start": 2139,
+       "end": 2180,
+       "from": "44",
+       "fromStart": 1442,
+       "fromEnd": 1483
+      },
+      {
+       "start": 2221,
+       "end": 2281,
+       "from": "55",
+       "fromStart": 272,
+       "fromEnd": 332
+      },
+      {
+       "start": 2358,
+       "end": 2484,
+       "from": "44",
+       "fromStart": 1610,
+       "fromEnd": 1736
+      },
+      {
+       "start": 2551,
+       "end": 2627,
+       "from": "44",
+       "fromStart": 1798,
+       "fromEnd": 1874
+      },
+      {
+       "start": 3243,
+       "end": 3355,
+       "from": "44",
+       "fromStart": 2766,
+       "fromEnd": 2878
+      },
+      {
+       "start": 3572,
+       "end": 3612,
+       "from": "44",
+       "fromStart": 2204,
+       "fromEnd": 2244
+      },
+      {
+       "start": 3756,
+       "end": 3796,
+       "from": "44",
+       "fromStart": 2414,
+       "fromEnd": 2454
+      },
+      {
+       "start": 4101,
+       "end": 4141,
+       "from": "44",
+       "fromStart": 2709,
+       "fromEnd": 2749
+      },
+      {
+       "start": 4295,
+       "end": 4380,
+       "from": "44",
+       "fromStart": 2991,
+       "fromEnd": 3076
+      },
+      {
+       "start": 4956,
+       "end": 4994,
+       "from": "44",
+       "fromStart": 3699,
+       "fromEnd": 3737
+      },
+      {
+       "start": 5075,
+       "end": 5150,
+       "from": "44",
+       "fromStart": 3809,
+       "fromEnd": 3884
+      },
+      {
+       "start": 5186,
+       "end": 5223,
+       "from": "44",
+       "fromStart": 3905,
+       "fromEnd": 3942
+      },
+      {
+       "start": 5510,
+       "end": 5563,
+       "from": "44",
+       "fromStart": 4349,
+       "fromEnd": 4402
+      },
+      {
+       "start": 5595,
+       "end": 5655,
+       "from": "88",
+       "fromStart": 373,
+       "fromEnd": 433
+      },
+      {
+       "start": 5656,
+       "end": 5694,
+       "from": "44",
+       "fromStart": 4515,
+       "fromEnd": 4553
+      }
+     ]
+    },
+    "47": {
+     "section": "III",
+     "words": 96,
+     "kept": 17,
+     "runs": [
+      {
+       "start": 3,
+       "end": 77,
+       "from": "45",
+       "fromStart": 3,
+       "fromEnd": 77
+      },
+      {
+       "start": 127,
+       "end": 191,
+       "from": "45",
+       "fromStart": 112,
+       "fromEnd": 176
+      }
+     ]
+    },
+    "48": {
+     "section": "III",
+     "words": 53,
+     "kept": 13,
+     "runs": [
+      {
+       "start": 304,
+       "end": 346,
+       "from": "46",
+       "fromStart": 118,
+       "fromEnd": 160
+      },
+      {
+       "start": 375,
+       "end": 434,
+       "from": "46",
+       "fromStart": 196,
+       "fromEnd": 255
+      }
+     ]
+    },
+    "49": {
+     "section": "III",
+     "words": 77,
+     "kept": 5,
+     "runs": [
+      {
+       "start": 639,
+       "end": 676,
+       "from": "53",
+       "fromStart": 1589,
+       "fromEnd": 1626
+      }
+     ]
+    },
+    "50": {
+     "section": "III",
+     "words": 277,
+     "kept": 73,
+     "runs": [
+      {
+       "start": 144,
+       "end": 199,
+       "from": "72",
+       "fromStart": 3,
+       "fromEnd": 58
+      },
+      {
+       "start": 659,
+       "end": 745,
+       "from": "47",
+       "fromStart": 259,
+       "fromEnd": 345
+      },
+      {
+       "start": 807,
+       "end": 863,
+       "from": "47",
+       "fromStart": 418,
+       "fromEnd": 474
+      },
+      {
+       "start": 920,
+       "end": 956,
+       "from": "47",
+       "fromStart": 538,
+       "fromEnd": 574
+      },
+      {
+       "start": 1196,
+       "end": 1240,
+       "from": "47",
+       "fromStart": 1645,
+       "fromEnd": 1689
+      },
+      {
+       "start": 1301,
+       "end": 1340,
+       "from": "57",
+       "fromStart": 735,
+       "fromEnd": 774
+      },
+      {
+       "start": 1623,
+       "end": 1658,
+       "from": "47",
+       "fromStart": 1137,
+       "fromEnd": 1172
+      },
+      {
+       "start": 1745,
+       "end": 1801,
+       "from": "47",
+       "fromStart": 418,
+       "fromEnd": 474
+      },
+      {
+       "start": 1864,
+       "end": 1900,
+       "from": "47",
+       "fromStart": 538,
+       "fromEnd": 574
+      },
+      {
+       "start": 1945,
+       "end": 1982,
+       "from": "47",
+       "fromStart": 1497,
+       "fromEnd": 1534
+      },
+      {
+       "start": 2116,
+       "end": 2177,
+       "from": "47",
+       "fromStart": 1645,
+       "fromEnd": 1706
+      },
+      {
+       "start": 2256,
+       "end": 2309,
+       "from": "47",
+       "fromStart": 1789,
+       "fromEnd": 1842
+      },
+      {
+       "start": 2352,
+       "end": 2395,
+       "from": "47",
+       "fromStart": 1870,
+       "fromEnd": 1913
+      }
+     ]
+    },
+    "51": {
+     "section": "III",
+     "words": 231,
+     "kept": 26,
+     "runs": [
+      {
+       "start": 267,
+       "end": 299,
+       "from": "48",
+       "fromStart": 95,
+       "fromEnd": 127
+      },
+      {
+       "start": 1012,
+       "end": 1067,
+       "from": "72",
+       "fromStart": 3,
+       "fromEnd": 58
+      },
+      {
+       "start": 1218,
+       "end": 1269,
+       "from": "48",
+       "fromStart": 482,
+       "fromEnd": 533
+      },
+      {
+       "start": 1394,
+       "end": 1444,
+       "from": "48",
+       "fromStart": 678,
+       "fromEnd": 728
+      },
+      {
+       "start": 1880,
+       "end": 1918,
+       "from": "51",
+       "fromStart": 733,
+       "fromEnd": 771
+      }
+     ]
+    },
+    "52": {
+     "section": "IV",
+     "words": 54,
+     "kept": 18,
+     "runs": [
+      {
+       "start": 41,
+       "end": 75,
+       "from": "49",
+       "fromStart": 41,
+       "fromEnd": 75
+      },
+      {
+       "start": 139,
+       "end": 179,
+       "from": "49",
+       "fromStart": 131,
+       "fromEnd": 171
+      },
+      {
+       "start": 424,
+       "end": 503,
+       "from": "49",
+       "fromStart": 401,
+       "fromEnd": 480
+      }
+     ]
+    },
+    "53": {
+     "section": "IV",
+     "words": 28,
+     "kept": 6,
+     "runs": [
+      {
+       "start": 12,
+       "end": 64,
+       "from": "50",
+       "fromStart": 494,
+       "fromEnd": 546
+      }
+     ]
+    },
+    "54": {
+     "section": "IV",
+     "words": 82,
+     "kept": 22,
+     "runs": [
+      {
+       "start": 24,
+       "end": 103,
+       "from": "51",
+       "fromStart": 34,
+       "fromEnd": 113
+      },
+      {
+       "start": 329,
+       "end": 407,
+       "from": "51",
+       "fromStart": 693,
+       "fromEnd": 771
+      }
+     ]
+    },
+    "55": {
+     "section": "IV",
+     "words": 222,
+     "kept": 80,
+     "runs": [
+      {
+       "start": 12,
+       "end": 55,
+       "from": "52",
+       "fromStart": 13,
+       "fromEnd": 56
+      },
+      {
+       "start": 198,
+       "end": 227,
+       "from": "52",
+       "fromStart": 215,
+       "fromEnd": 244
+      },
+      {
+       "start": 247,
+       "end": 292,
+       "from": "52",
+       "fromStart": 275,
+       "fromEnd": 320
+      },
+      {
+       "start": 318,
+       "end": 387,
+       "from": "52",
+       "fromStart": 347,
+       "fromEnd": 416
+      },
+      {
+       "start": 489,
+       "end": 583,
+       "from": "52",
+       "fromStart": 526,
+       "fromEnd": 620
+      },
+      {
+       "start": 1054,
+       "end": 1124,
+       "from": "52",
+       "fromStart": 1096,
+       "fromEnd": 1166
+      },
+      {
+       "start": 1125,
+       "end": 1184,
+       "from": "52",
+       "fromStart": 1179,
+       "fromEnd": 1238
+      },
+      {
+       "start": 1284,
+       "end": 1361,
+       "from": "52",
+       "fromStart": 1348,
+       "fromEnd": 1425
+      },
+      {
+       "start": 1598,
+       "end": 1658,
+       "from": "52",
+       "fromStart": 2195,
+       "fromEnd": 2255
+      },
+      {
+       "start": 1716,
+       "end": 1772,
+       "from": "52",
+       "fromStart": 2308,
+       "fromEnd": 2364
+      },
+      {
+       "start": 1866,
+       "end": 1929,
+       "from": "52",
+       "fromStart": 2475,
+       "fromEnd": 2538
+      }
+     ]
+    },
+    "56": {
+     "section": "IV",
+     "words": 406,
+     "kept": 121,
+     "runs": [
+      {
+       "start": 160,
+       "end": 200,
+       "from": "53",
+       "fromStart": 323,
+       "fromEnd": 363
+      },
+      {
+       "start": 552,
+       "end": 605,
+       "from": "53",
+       "fromStart": 605,
+       "fromEnd": 658
+      },
+      {
+       "start": 613,
+       "end": 647,
+       "from": "53",
+       "fromStart": 653,
+       "fromEnd": 687
+      },
+      {
+       "start": 697,
+       "end": 764,
+       "from": "53",
+       "fromStart": 729,
+       "fromEnd": 796
+      },
+      {
+       "start": 778,
+       "end": 813,
+       "from": "53",
+       "fromStart": 1053,
+       "fromEnd": 1088
+      },
+      {
+       "start": 818,
+       "end": 870,
+       "from": "53",
+       "fromStart": 48,
+       "fromEnd": 100
+      },
+      {
+       "start": 871,
+       "end": 958,
+       "from": "53",
+       "fromStart": 1134,
+       "fromEnd": 1221
+      },
+      {
+       "start": 1112,
+       "end": 1157,
+       "from": "54",
+       "fromStart": 1619,
+       "fromEnd": 1664
+      },
+      {
+       "start": 1717,
+       "end": 1773,
+       "from": "55",
+       "fromStart": 225,
+       "fromEnd": 281
+      },
+      {
+       "start": 1994,
+       "end": 2076,
+       "from": "57",
+       "fromStart": 474,
+       "fromEnd": 556
+      },
+      {
+       "start": 2159,
+       "end": 2199,
+       "from": "72",
+       "fromStart": 110,
+       "fromEnd": 150
+      },
+      {
+       "start": 2200,
+       "end": 2225,
+       "from": "56",
+       "fromStart": 597,
+       "fromEnd": 622
+      },
+      {
+       "start": 2381,
+       "end": 2453,
+       "from": "53",
+       "fromStart": 1327,
+       "fromEnd": 1399
+      },
+      {
+       "start": 2474,
+       "end": 2517,
+       "from": "56",
+       "fromStart": 333,
+       "fromEnd": 376
+      },
+      {
+       "start": 2532,
+       "end": 2621,
+       "from": "53",
+       "fromStart": 812,
+       "fromEnd": 901
+      },
+      {
+       "start": 2802,
+       "end": 2849,
+       "from": "57",
+       "fromStart": 735,
+       "fromEnd": 782
+      },
+      {
+       "start": 3068,
+       "end": 3107,
+       "from": "57",
+       "fromStart": 735,
+       "fromEnd": 774
+      },
+      {
+       "start": 3108,
+       "end": 3116,
+       "from": "62",
+       "fromStart": 520,
+       "fromEnd": 528
+      },
+      {
+       "start": 3468,
+       "end": 3519,
+       "from": "57",
+       "fromStart": 1316,
+       "fromEnd": 1367
+      },
+      {
+       "start": 3762,
+       "end": 3801,
+       "from": "55",
+       "fromStart": 1032,
+       "fromEnd": 1071
+      },
+      {
+       "start": 3802,
+       "end": 3809,
+       "from": "53",
+       "fromStart": 1619,
+       "fromEnd": 1626
+      }
+     ]
+    },
+    "57": {
+     "section": "IV",
+     "words": 127,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 208,
+       "end": 266,
+       "from": "58",
+       "fromStart": 232,
+       "fromEnd": 290
+      },
+      {
+       "start": 816,
+       "end": 866,
+       "from": "58",
+       "fromStart": 858,
+       "fromEnd": 908
+      }
+     ]
+    },
+    "58": {
+     "section": "IV",
+     "words": 142,
+     "kept": 58,
+     "runs": [
+      {
+       "start": 63,
+       "end": 124,
+       "from": "59",
+       "fromStart": 109,
+       "fromEnd": 170
+      },
+      {
+       "start": 137,
+       "end": 195,
+       "from": "59",
+       "fromStart": 185,
+       "fromEnd": 243
+      },
+      {
+       "start": 585,
+       "end": 643,
+       "from": "59",
+       "fromStart": 625,
+       "fromEnd": 683
+      },
+      {
+       "start": 656,
+       "end": 743,
+       "from": "59",
+       "fromStart": 697,
+       "fromEnd": 784
+      },
+      {
+       "start": 789,
+       "end": 828,
+       "from": "57",
+       "fromStart": 735,
+       "fromEnd": 774
+      },
+      {
+       "start": 829,
+       "end": 863,
+       "from": "59",
+       "fromStart": 903,
+       "fromEnd": 937
+      },
+      {
+       "start": 1108,
+       "end": 1200,
+       "from": "59",
+       "fromStart": 1152,
+       "fromEnd": 1244
+      },
+      {
+       "start": 1210,
+       "end": 1247,
+       "from": "59",
+       "fromStart": 1257,
+       "fromEnd": 1294
+      }
+     ]
+    },
+    "59": {
+     "section": "IV",
+     "words": 20,
+     "kept": 7,
+     "runs": [
+      {
+       "start": 104,
+       "end": 165,
+       "from": "60",
+       "fromStart": 218,
+       "fromEnd": 279
+      }
+     ]
+    },
+    "60": {
+     "section": "IV",
+     "words": 388,
+     "kept": 141,
+     "runs": [
+      {
+       "start": 278,
+       "end": 309,
+       "from": "61",
+       "fromStart": 228,
+       "fromEnd": 259
+      },
+      {
+       "start": 318,
+       "end": 348,
+       "from": "61",
+       "fromStart": 280,
+       "fromEnd": 310
+      },
+      {
+       "start": 384,
+       "end": 417,
+       "from": "61",
+       "fromStart": 724,
+       "fromEnd": 757
+      },
+      {
+       "start": 448,
+       "end": 506,
+       "from": "61",
+       "fromStart": 787,
+       "fromEnd": 845
+      },
+      {
+       "start": 544,
+       "end": 572,
+       "from": "61",
+       "fromStart": 882,
+       "fromEnd": 910
+      },
+      {
+       "start": 580,
+       "end": 658,
+       "from": "61",
+       "fromStart": 920,
+       "fromEnd": 998
+      },
+      {
+       "start": 679,
+       "end": 814,
+       "from": "61",
+       "fromStart": 1015,
+       "fromEnd": 1150
+      },
+      {
+       "start": 913,
+       "end": 944,
+       "from": "54",
+       "fromStart": 636,
+       "fromEnd": 667
+      },
+      {
+       "start": 1085,
+       "end": 1135,
+       "from": "61",
+       "fromStart": 1247,
+       "fromEnd": 1297
+      },
+      {
+       "start": 1287,
+       "end": 1340,
+       "from": "61",
+       "fromStart": 1435,
+       "fromEnd": 1488
+      },
+      {
+       "start": 1566,
+       "end": 1609,
+       "from": "61",
+       "fromStart": 665,
+       "fromEnd": 708
+      },
+      {
+       "start": 1687,
+       "end": 1754,
+       "from": "61",
+       "fromStart": 329,
+       "fromEnd": 396
+      },
+      {
+       "start": 1777,
+       "end": 1864,
+       "from": "61",
+       "fromStart": 416,
+       "fromEnd": 503
+      },
+      {
+       "start": 2124,
+       "end": 2195,
+       "from": "61",
+       "fromStart": 1778,
+       "fromEnd": 1849
+      },
+      {
+       "start": 2462,
+       "end": 2510,
+       "from": "61",
+       "fromStart": 2160,
+       "fromEnd": 2208
+      },
+      {
+       "start": 2611,
+       "end": 2701,
+       "from": "61",
+       "fromStart": 3891,
+       "fromEnd": 3981
+      },
+      {
+       "start": 2745,
+       "end": 2777,
+       "from": "88",
+       "fromStart": 311,
+       "fromEnd": 343
+      },
+      {
+       "start": 2915,
+       "end": 2954,
+       "from": "61",
+       "fromStart": 4241,
+       "fromEnd": 4280
+      },
+      {
+       "start": 3252,
+       "end": 3302,
+       "from": "61",
+       "fromStart": 4645,
+       "fromEnd": 4695
+      },
+      {
+       "start": 3313,
+       "end": 3380,
+       "from": "61",
+       "fromStart": 4708,
+       "fromEnd": 4775
+      }
+     ]
+    },
+    "61": {
+     "section": "IV",
+     "words": 95,
+     "kept": 36,
+     "runs": [
+      {
+       "start": 38,
+       "end": 71,
+       "from": "45",
+       "fromStart": 112,
+       "fromEnd": 145
+      },
+      {
+       "start": 132,
+       "end": 175,
+       "from": "62",
+       "fromStart": 221,
+       "fromEnd": 264
+      },
+      {
+       "start": 279,
+       "end": 318,
+       "from": "57",
+       "fromStart": 735,
+       "fromEnd": 774
+      },
+      {
+       "start": 319,
+       "end": 327,
+       "from": "62",
+       "fromStart": 520,
+       "fromEnd": 528
+      },
+      {
+       "start": 591,
+       "end": 634,
+       "from": "62",
+       "fromStart": 1091,
+       "fromEnd": 1134
+      },
+      {
+       "start": 645,
+       "end": 683,
+       "from": "62",
+       "fromStart": 1169,
+       "fromEnd": 1207
+      },
+      {
+       "start": 725,
+       "end": 793,
+       "from": "62",
+       "fromStart": 1230,
+       "fromEnd": 1298
+      }
+     ]
+    },
+    "62": {
+     "section": "IV",
+     "words": 71,
+     "kept": 12,
+     "runs": [
+      {
+       "start": 458,
+       "end": 510,
+       "from": "63",
+       "fromStart": 242,
+       "fromEnd": 294
+      },
+      {
+       "start": 519,
+       "end": 551,
+       "from": "63",
+       "fromStart": 312,
+       "fromEnd": 344
+      }
+     ]
+    },
+    "63": {
+     "section": "V",
+     "words": 52,
+     "kept": 13,
+     "runs": [
+      {
+       "start": 37,
+       "end": 104,
+       "from": "64",
+       "fromStart": 10,
+       "fromEnd": 77
+      },
+      {
+       "start": 114,
+       "end": 163,
+       "from": "64",
+       "fromStart": 90,
+       "fromEnd": 139
+      }
+     ]
+    },
+    "64": {
+     "section": "V",
+     "words": 38,
+     "kept": 15,
+     "runs": [
+      {
+       "start": 229,
+       "end": 265,
+       "from": "65",
+       "fromStart": 184,
+       "fromEnd": 220
+      },
+      {
+       "start": 266,
+       "end": 311,
+       "from": "65",
+       "fromStart": 245,
+       "fromEnd": 290
+      },
+      {
+       "start": 328,
+       "end": 361,
+       "from": "65",
+       "fromStart": 291,
+       "fromEnd": 324
+      }
+     ]
+    },
+    "65": {
+     "section": "V",
+     "words": 118,
+     "kept": 60,
+     "runs": [
+      {
+       "start": 59,
+       "end": 126,
+       "from": "66",
+       "fromStart": 91,
+       "fromEnd": 158
+      },
+      {
+       "start": 138,
+       "end": 210,
+       "from": "66",
+       "fromStart": 166,
+       "fromEnd": 238
+      },
+      {
+       "start": 226,
+       "end": 329,
+       "from": "66",
+       "fromStart": 377,
+       "fromEnd": 480
+      },
+      {
+       "start": 345,
+       "end": 459,
+       "from": "66",
+       "fromStart": 495,
+       "fromEnd": 609
+      },
+      {
+       "start": 556,
+       "end": 627,
+       "from": "66",
+       "fromStart": 727,
+       "fromEnd": 798
+      },
+      {
+       "start": 680,
+       "end": 742,
+       "from": "66",
+       "fromStart": 866,
+       "fromEnd": 928
+      },
+      {
+       "start": 815,
+       "end": 860,
+       "from": "66",
+       "fromStart": 1039,
+       "fromEnd": 1084
+      }
+     ]
+    },
+    "66": {
+     "section": "V",
+     "words": 45,
+     "kept": 19,
+     "runs": [
+      {
+       "start": 0,
+       "end": 62,
+       "from": "67",
+       "fromStart": 0,
+       "fromEnd": 62
+      },
+      {
+       "start": 93,
+       "end": 129,
+       "from": "67",
+       "fromStart": 104,
+       "fromEnd": 140
+      },
+      {
+       "start": 165,
+       "end": 218,
+       "from": "67",
+       "fromStart": 178,
+       "fromEnd": 231
+      }
+     ]
+    },
+    "67": {
+     "section": "V",
+     "words": 82,
+     "kept": 35,
+     "runs": [
+      {
+       "start": 3,
+       "end": 38,
+       "from": "68",
+       "fromStart": 3,
+       "fromEnd": 38
+      },
+      {
+       "start": 74,
+       "end": 119,
+       "from": "68",
+       "fromStart": 87,
+       "fromEnd": 132
+      },
+      {
+       "start": 238,
+       "end": 283,
+       "from": "68",
+       "fromStart": 282,
+       "fromEnd": 327
+      },
+      {
+       "start": 296,
+       "end": 350,
+       "from": "68",
+       "fromStart": 342,
+       "fromEnd": 396
+      },
+      {
+       "start": 351,
+       "end": 386,
+       "from": "52",
+       "fromStart": 381,
+       "fromEnd": 416
+      },
+      {
+       "start": 632,
+       "end": 694,
+       "from": "52",
+       "fromStart": 553,
+       "fromEnd": 615
+      }
+     ]
+    },
+    "68": {
+     "section": "V",
+     "words": 40,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 71,
+       "end": 104,
+       "from": "45",
+       "fromStart": 112,
+       "fromEnd": 145
+      },
+      {
+       "start": 166,
+       "end": 199,
+       "from": "45",
+       "fromStart": 112,
+       "fromEnd": 145
+      }
+     ]
+    },
+    "69": {
+     "section": "V",
+     "words": 127,
+     "kept": 63,
+     "runs": [
+      {
+       "start": 73,
+       "end": 126,
+       "from": "70",
+       "fromStart": 103,
+       "fromEnd": 156
+      },
+      {
+       "start": 393,
+       "end": 465,
+       "from": "70",
+       "fromStart": 429,
+       "fromEnd": 501
+      },
+      {
+       "start": 517,
+       "end": 790,
+       "from": "70",
+       "fromStart": 543,
+       "fromEnd": 816
+      },
+      {
+       "start": 930,
+       "end": 1012,
+       "from": "70",
+       "fromStart": 928,
+       "fromEnd": 1010
+      },
+      {
+       "start": 1072,
+       "end": 1129,
+       "from": "70",
+       "fromStart": 1067,
+       "fromEnd": 1124
+      }
+     ]
+    },
+    "70": {
+     "section": "VI",
+     "words": 33,
+     "kept": 0,
+     "runs": []
+    },
+    "71": {
+     "section": "VI",
+     "words": 48,
+     "kept": 10,
+     "runs": [
+      {
+       "start": 337,
+       "end": 382,
+       "from": "54",
+       "fromStart": 1619,
+       "fromEnd": 1664
+      },
+      {
+       "start": 415,
+       "end": 452,
+       "from": "53",
+       "fromStart": 1589,
+       "fromEnd": 1626
+      }
+     ]
+    },
+    "72": {
+     "section": "VII",
+     "words": 189,
+     "kept": 25,
+     "runs": [
+      {
+       "start": 326,
+       "end": 351,
+       "from": "91",
+       "fromStart": 1608,
+       "fromEnd": 1633
+      },
+      {
+       "start": 576,
+       "end": 601,
+       "from": "91",
+       "fromStart": 1608,
+       "fromEnd": 1633
+      },
+      {
+       "start": 814,
+       "end": 875,
+       "from": "71",
+       "fromStart": 531,
+       "fromEnd": 592
+      },
+      {
+       "start": 876,
+       "end": 916,
+       "from": "71",
+       "fromStart": 509,
+       "fromEnd": 549
+      },
+      {
+       "start": 1220,
+       "end": 1264,
+       "from": "52",
+       "fromStart": 553,
+       "fromEnd": 597
+      }
+     ]
+    },
+    "73": {
+     "section": "VII",
+     "words": 206,
+     "kept": 64,
+     "runs": [
+      {
+       "start": 3,
+       "end": 58,
+       "from": "72",
+       "fromStart": 3,
+       "fromEnd": 58
+      },
+      {
+       "start": 91,
+       "end": 142,
+       "from": "56",
+       "fromStart": 553,
+       "fromEnd": 604
+      },
+      {
+       "start": 144,
+       "end": 186,
+       "from": "72",
+       "fromStart": 166,
+       "fromEnd": 208
+      },
+      {
+       "start": 534,
+       "end": 581,
+       "from": "72",
+       "fromStart": 633,
+       "fromEnd": 680
+      },
+      {
+       "start": 1226,
+       "end": 1272,
+       "from": "72",
+       "fromStart": 1243,
+       "fromEnd": 1289
+      },
+      {
+       "start": 1311,
+       "end": 1439,
+       "from": "72",
+       "fromStart": 1304,
+       "fromEnd": 1432
+      },
+      {
+       "start": 1455,
+       "end": 1564,
+       "from": "72",
+       "fromStart": 1444,
+       "fromEnd": 1553
+      },
+      {
+       "start": 1740,
+       "end": 1798,
+       "from": "72",
+       "fromStart": 1157,
+       "fromEnd": 1215
+      },
+      {
+       "start": 1813,
+       "end": 1882,
+       "from": "72",
+       "fromStart": 1817,
+       "fromEnd": 1886
+      }
+     ]
+    },
+    "74": {
+     "section": "VII",
+     "words": 68,
+     "kept": 24,
+     "runs": [
+      {
+       "start": 26,
+       "end": 85,
+       "from": "73",
+       "fromStart": 50,
+       "fromEnd": 109
+      },
+      {
+       "start": 445,
+       "end": 479,
+       "from": "73",
+       "fromStart": 419,
+       "fromEnd": 453
+      },
+      {
+       "start": 495,
+       "end": 594,
+       "from": "73",
+       "fromStart": 461,
+       "fromEnd": 560
+      }
+     ]
+    },
+    "75": {
+     "section": "VII",
+     "words": 125,
+     "kept": 54,
+     "runs": [
+      {
+       "start": 33,
+       "end": 96,
+       "from": "74",
+       "fromStart": 57,
+       "fromEnd": 120
+      },
+      {
+       "start": 185,
+       "end": 247,
+       "from": "74",
+       "fromStart": 272,
+       "fromEnd": 334
+      },
+      {
+       "start": 259,
+       "end": 337,
+       "from": "74",
+       "fromStart": 350,
+       "fromEnd": 428
+      },
+      {
+       "start": 338,
+       "end": 358,
+       "from": "12",
+       "fromStart": 264,
+       "fromEnd": 284
+      },
+      {
+       "start": 396,
+       "end": 473,
+       "from": "74",
+       "fromStart": 174,
+       "fromEnd": 251
+      },
+      {
+       "start": 587,
+       "end": 618,
+       "from": "74",
+       "fromStart": 397,
+       "fromEnd": 428
+      },
+      {
+       "start": 619,
+       "end": 639,
+       "from": "12",
+       "fromStart": 264,
+       "fromEnd": 284
+      },
+      {
+       "start": 997,
+       "end": 1048,
+       "from": "74",
+       "fromStart": 611,
+       "fromEnd": 662
+      }
+     ]
+    },
+    "76": {
+     "section": "VIII",
+     "words": 67,
+     "kept": 32,
+     "runs": [
+      {
+       "start": 43,
+       "end": 81,
+       "from": "75",
+       "fromStart": 47,
+       "fromEnd": 85
+      },
+      {
+       "start": 157,
+       "end": 215,
+       "from": "75",
+       "fromStart": 151,
+       "fromEnd": 209
+      },
+      {
+       "start": 225,
+       "end": 275,
+       "from": "75",
+       "fromStart": 222,
+       "fromEnd": 272
+      },
+      {
+       "start": 464,
+       "end": 550,
+       "from": "75",
+       "fromStart": 506,
+       "fromEnd": 592
+      }
+     ]
+    },
+    "77": {
+     "section": "VIII",
+     "words": 69,
+     "kept": 37,
+     "runs": [
+      {
+       "start": 3,
+       "end": 63,
+       "from": "76",
+       "fromStart": 3,
+       "fromEnd": 63
+      },
+      {
+       "start": 88,
+       "end": 154,
+       "from": "76",
+       "fromStart": 89,
+       "fromEnd": 155
+      },
+      {
+       "start": 182,
+       "end": 232,
+       "from": "4",
+       "fromStart": 77,
+       "fromEnd": 127
+      },
+      {
+       "start": 336,
+       "end": 386,
+       "from": "4",
+       "fromStart": 77,
+       "fromEnd": 127
+      },
+      {
+       "start": 467,
+       "end": 515,
+       "from": "76",
+       "fromStart": 445,
+       "fromEnd": 493
+      },
+      {
+       "start": 590,
+       "end": 623,
+       "from": "45",
+       "fromStart": 112,
+       "fromEnd": 145
+      }
+     ]
+    },
+    "78": {
+     "section": "VIII",
+     "words": 118,
+     "kept": 42,
+     "runs": [
+      {
+       "start": 3,
+       "end": 50,
+       "from": "77",
+       "fromStart": 3,
+       "fromEnd": 50
+      },
+      {
+       "start": 51,
+       "end": 62,
+       "from": "83-1",
+       "fromStart": 307,
+       "fromEnd": 318
+      },
+      {
+       "start": 63,
+       "end": 121,
+       "from": "77",
+       "fromStart": 56,
+       "fromEnd": 114
+      },
+      {
+       "start": 273,
+       "end": 311,
+       "from": "77",
+       "fromStart": 3,
+       "fromEnd": 41
+      },
+      {
+       "start": 704,
+       "end": 740,
+       "from": "77",
+       "fromStart": 1418,
+       "fromEnd": 1454
+      },
+      {
+       "start": 763,
+       "end": 821,
+       "from": "77",
+       "fromStart": 1480,
+       "fromEnd": 1538
+      },
+      {
+       "start": 903,
+       "end": 953,
+       "from": "77",
+       "fromStart": 1612,
+       "fromEnd": 1662
+      }
+     ]
+    },
+    "79": {
+     "section": "VIII",
+     "words": 62,
+     "kept": 38,
+     "runs": [
+      {
+       "start": 54,
+       "end": 101,
+       "from": "78",
+       "fromStart": 63,
+       "fromEnd": 110
+      },
+      {
+       "start": 111,
+       "end": 144,
+       "from": "62",
+       "fromStart": 1230,
+       "fromEnd": 1263
+      },
+      {
+       "start": 145,
+       "end": 164,
+       "from": "78",
+       "fromStart": 151,
+       "fromEnd": 170
+      },
+      {
+       "start": 203,
+       "end": 246,
+       "from": "78",
+       "fromStart": 211,
+       "fromEnd": 254
+      },
+      {
+       "start": 295,
+       "end": 351,
+       "from": "78",
+       "fromStart": 308,
+       "fromEnd": 364
+      },
+      {
+       "start": 356,
+       "end": 435,
+       "from": "78",
+       "fromStart": 366,
+       "fromEnd": 445
+      }
+     ]
+    },
+    "80": {
+     "section": "VIII",
+     "words": 101,
+     "kept": 36,
+     "runs": [
+      {
+       "start": 3,
+       "end": 120,
+       "from": "79",
+       "fromStart": 3,
+       "fromEnd": 120
+      },
+      {
+       "start": 306,
+       "end": 405,
+       "from": "79",
+       "fromStart": 396,
+       "fromEnd": 495
+      },
+      {
+       "start": 594,
+       "end": 681,
+       "from": "79",
+       "fromStart": 635,
+       "fromEnd": 722
+      },
+      {
+       "start": 872,
+       "end": 916,
+       "from": "52",
+       "fromStart": 553,
+       "fromEnd": 597
+      }
+     ]
+    },
+    "81": {
+     "section": "VIII",
+     "words": 24,
+     "kept": 24,
+     "runs": [
+      {
+       "start": 0,
+       "end": 117,
+       "from": "80",
+       "fromStart": 0,
+       "fromEnd": 117
+      },
+      {
+       "start": 118,
+       "end": 197,
+       "from": "80",
+       "fromStart": 121,
+       "fromEnd": 200
+      }
+     ]
+    },
+    "82": {
+     "section": "VIII",
+     "words": 37,
+     "kept": 18,
+     "runs": [
+      {
+       "start": 14,
+       "end": 48,
+       "from": "81",
+       "fromStart": 67,
+       "fromEnd": 101
+      },
+      {
+       "start": 103,
+       "end": 142,
+       "from": "81",
+       "fromStart": 122,
+       "fromEnd": 161
+      },
+      {
+       "start": 188,
+       "end": 224,
+       "from": "81",
+       "fromStart": 225,
+       "fromEnd": 261
+      }
+     ]
+    },
+    "83": {
+     "section": "VIII",
+     "words": 97,
+     "kept": 32,
+     "runs": [
+      {
+       "start": 250,
+       "end": 275,
+       "from": "91",
+       "fromStart": 1608,
+       "fromEnd": 1633
+      },
+      {
+       "start": 438,
+       "end": 475,
+       "from": "82",
+       "fromStart": 156,
+       "fromEnd": 193
+      },
+      {
+       "start": 560,
+       "end": 641,
+       "from": "82",
+       "fromStart": 302,
+       "fromEnd": 383
+      },
+      {
+       "start": 714,
+       "end": 834,
+       "from": "82",
+       "fromStart": 560,
+       "fromEnd": 680
+      }
+     ]
+    },
+    "84": {
+     "section": "VIII",
+     "words": 132,
+     "kept": 34,
+     "runs": [
+      {
+       "start": 3,
+       "end": 89,
+       "from": "83",
+       "fromStart": 3,
+       "fromEnd": 89
+      },
+      {
+       "start": 177,
+       "end": 251,
+       "from": "83",
+       "fromStart": 183,
+       "fromEnd": 257
+      },
+      {
+       "start": 423,
+       "end": 521,
+       "from": "83",
+       "fromStart": 429,
+       "fromEnd": 527
+      },
+      {
+       "start": 715,
+       "end": 740,
+       "from": "91",
+       "fromStart": 1608,
+       "fromEnd": 1633
+      }
+     ]
+    },
+    "85": {
+     "section": "VIII",
+     "words": 103,
+     "kept": 55,
+     "runs": [
+      {
+       "start": 3,
+       "end": 61,
+       "from": "83-1",
+       "fromStart": 3,
+       "fromEnd": 61
+      },
+      {
+       "start": 75,
+       "end": 153,
+       "from": "83-1",
+       "fromStart": 71,
+       "fromEnd": 149
+      },
+      {
+       "start": 155,
+       "end": 206,
+       "from": "44",
+       "fromStart": 2099,
+       "fromEnd": 2150
+      },
+      {
+       "start": 207,
+       "end": 260,
+       "from": "83-1",
+       "fromStart": 199,
+       "fromEnd": 252
+      },
+      {
+       "start": 323,
+       "end": 356,
+       "from": "83-1",
+       "fromStart": 228,
+       "fromEnd": 261
+      },
+      {
+       "start": 369,
+       "end": 469,
+       "from": "83-1",
+       "fromStart": 277,
+       "fromEnd": 377
+      },
+      {
+       "start": 814,
+       "end": 864,
+       "from": "83-1",
+       "fromStart": 702,
+       "fromEnd": 752
+      },
+      {
+       "start": 869,
+       "end": 922,
+       "from": "83-1",
+       "fromStart": 758,
+       "fromEnd": 811
+      }
+     ]
+    },
+    "86": {
+     "section": "VIII",
+     "words": 40,
+     "kept": 0,
+     "runs": []
+    },
+    "87": {
+     "section": "IX",
+     "words": 16,
+     "kept": 15,
+     "runs": [
+      {
+       "start": 0,
+       "end": 49,
+       "from": "85",
+       "fromStart": 0,
+       "fromEnd": 49
+      },
+      {
+       "start": 59,
+       "end": 133,
+       "from": "85",
+       "fromStart": 56,
+       "fromEnd": 130
+      }
+     ]
+    },
+    "88": {
+     "section": "IX",
+     "words": 183,
+     "kept": 122,
+     "runs": [
+      {
+       "start": 100,
+       "end": 192,
+       "from": "86",
+       "fromStart": 97,
+       "fromEnd": 189
+      },
+      {
+       "start": 205,
+       "end": 257,
+       "from": "86",
+       "fromStart": 202,
+       "fromEnd": 254
+      },
+      {
+       "start": 264,
+       "end": 356,
+       "from": "86",
+       "fromStart": 255,
+       "fromEnd": 347
+      },
+      {
+       "start": 357,
+       "end": 461,
+       "from": "86",
+       "fromStart": 354,
+       "fromEnd": 458
+      },
+      {
+       "start": 518,
+       "end": 565,
+       "from": "86",
+       "fromStart": 500,
+       "fromEnd": 547
+      },
+      {
+       "start": 588,
+       "end": 713,
+       "from": "86",
+       "fromStart": 582,
+       "fromEnd": 707
+      },
+      {
+       "start": 721,
+       "end": 877,
+       "from": "86",
+       "fromStart": 722,
+       "fromEnd": 878
+      },
+      {
+       "start": 904,
+       "end": 1006,
+       "from": "86",
+       "fromStart": 911,
+       "fromEnd": 1013
+      },
+      {
+       "start": 1014,
+       "end": 1088,
+       "from": "86",
+       "fromStart": 1024,
+       "fromEnd": 1098
+      },
+      {
+       "start": 1143,
+       "end": 1234,
+       "from": "86",
+       "fromStart": 1144,
+       "fromEnd": 1235
+      },
+      {
+       "start": 1428,
+       "end": 1476,
+       "from": "86",
+       "fromStart": 1411,
+       "fromEnd": 1459
+      },
+      {
+       "start": 1486,
+       "end": 1542,
+       "from": "86",
+       "fromStart": 1485,
+       "fromEnd": 1541
+      }
+     ]
+    },
+    "89": {
+     "section": "IX",
+     "words": 261,
+     "kept": 88,
+     "runs": [
+      {
+       "start": 210,
+       "end": 281,
+       "from": "87",
+       "fromStart": 215,
+       "fromEnd": 286
+      },
+      {
+       "start": 304,
+       "end": 390,
+       "from": "87",
+       "fromStart": 321,
+       "fromEnd": 407
+      },
+      {
+       "start": 395,
+       "end": 485,
+       "from": "87",
+       "fromStart": 413,
+       "fromEnd": 503
+      },
+      {
+       "start": 531,
+       "end": 643,
+       "from": "87",
+       "fromStart": 562,
+       "fromEnd": 674
+      },
+      {
+       "start": 878,
+       "end": 915,
+       "from": "87",
+       "fromStart": 852,
+       "fromEnd": 889
+      },
+      {
+       "start": 1255,
+       "end": 1300,
+       "from": "87",
+       "fromStart": 1321,
+       "fromEnd": 1366
+      },
+      {
+       "start": 1429,
+       "end": 1470,
+       "from": "87",
+       "fromStart": 1517,
+       "fromEnd": 1558
+      },
+      {
+       "start": 1613,
+       "end": 1693,
+       "from": "87",
+       "fromStart": 1712,
+       "fromEnd": 1792
+      },
+      {
+       "start": 1751,
+       "end": 1829,
+       "from": "87",
+       "fromStart": 1852,
+       "fromEnd": 1930
+      },
+      {
+       "start": 1840,
+       "end": 1877,
+       "from": "87",
+       "fromStart": 1940,
+       "fromEnd": 1977
+      },
+      {
+       "start": 2026,
+       "end": 2055,
+       "from": "87",
+       "fromStart": 2121,
+       "fromEnd": 2150
+      },
+      {
+       "start": 2253,
+       "end": 2334,
+       "from": "87",
+       "fromStart": 2351,
+       "fromEnd": 2432
+      }
+     ]
+    },
+    "90": {
+     "section": "IX",
+     "words": 78,
+     "kept": 46,
+     "runs": [
+      {
+       "start": 3,
+       "end": 49,
+       "from": "88",
+       "fromStart": 3,
+       "fromEnd": 49
+      },
+      {
+       "start": 181,
+       "end": 259,
+       "from": "88",
+       "fromStart": 202,
+       "fromEnd": 280
+      },
+      {
+       "start": 279,
+       "end": 401,
+       "from": "88",
+       "fromStart": 294,
+       "fromEnd": 416
+      },
+      {
+       "start": 450,
+       "end": 596,
+       "from": "88",
+       "fromStart": 466,
+       "fromEnd": 612
+      }
+     ]
+    },
+    "91": {
+     "section": "IX",
+     "words": 82,
+     "kept": 64,
+     "runs": [
+      {
+       "start": 3,
+       "end": 178,
+       "from": "89",
+       "fromStart": 3,
+       "fromEnd": 178
+      },
+      {
+       "start": 179,
+       "end": 233,
+       "from": "89",
+       "fromStart": 186,
+       "fromEnd": 240
+      },
+      {
+       "start": 320,
+       "end": 422,
+       "from": "89",
+       "fromStart": 334,
+       "fromEnd": 436
+      },
+      {
+       "start": 459,
+       "end": 531,
+       "from": "89",
+       "fromStart": 488,
+       "fromEnd": 560
+      },
+      {
+       "start": 542,
+       "end": 624,
+       "from": "89",
+       "fromStart": 573,
+       "fromEnd": 655
+      },
+      {
+       "start": 631,
+       "end": 679,
+       "from": "89",
+       "fromStart": 671,
+       "fromEnd": 719
+      }
+     ]
+    },
+    "92": {
+     "section": "X",
+     "words": 75,
+     "kept": 30,
+     "runs": [
+      {
+       "start": 3,
+       "end": 72,
+       "from": "48",
+       "fromStart": 868,
+       "fromEnd": 937
+      },
+      {
+       "start": 344,
+       "end": 396,
+       "from": "91",
+       "fromStart": 1016,
+       "fromEnd": 1068
+      },
+      {
+       "start": 450,
+       "end": 513,
+       "from": "87",
+       "fromStart": 957,
+       "fromEnd": 1020
+      },
+      {
+       "start": 514,
+       "end": 558,
+       "from": "91",
+       "fromStart": 1259,
+       "fromEnd": 1303
+      },
+      {
+       "start": 628,
+       "end": 680,
+       "from": "91",
+       "fromStart": 1113,
+       "fromEnd": 1165
+      }
+     ]
+    },
+    "93": {
+     "section": "X",
+     "words": 28,
+     "kept": 5,
+     "runs": [
+      {
+       "start": 0,
+       "end": 56,
+       "from": "48",
+       "fromStart": 868,
+       "fromEnd": 924
+      }
+     ]
+    },
+    "94": {
+     "section": "XI",
+     "words": 37,
+     "kept": 13,
+     "runs": [
+      {
+       "start": 3,
+       "end": 81,
+       "from": "90",
+       "fromStart": 3,
+       "fromEnd": 81
+      },
+      {
+       "start": 236,
+       "end": 309,
+       "from": "90",
+       "fromStart": 255,
+       "fromEnd": 328
+      }
+     ]
+    },
+    "95": {
+     "section": "XI",
+     "words": 225,
+     "kept": 43,
+     "runs": [
+      {
+       "start": 185,
+       "end": 227,
+       "from": "92",
+       "fromStart": 25,
+       "fromEnd": 67
+      },
+      {
+       "start": 228,
+       "end": 237,
+       "from": "94",
+       "fromStart": 881,
+       "fromEnd": 890
+      },
+      {
+       "start": 407,
+       "end": 434,
+       "from": "51",
+       "fromStart": 733,
+       "fromEnd": 760
+      },
+      {
+       "start": 633,
+       "end": 660,
+       "from": "51",
+       "fromStart": 733,
+       "fromEnd": 760
+      },
+      {
+       "start": 897,
+       "end": 954,
+       "from": "58",
+       "fromStart": 1069,
+       "fromEnd": 1126
+      },
+      {
+       "start": 1035,
+       "end": 1062,
+       "from": "51",
+       "fromStart": 733,
+       "fromEnd": 760
+      },
+      {
+       "start": 1170,
+       "end": 1227,
+       "from": "58",
+       "fromStart": 1069,
+       "fromEnd": 1126
+      },
+      {
+       "start": 1540,
+       "end": 1582,
+       "from": "92",
+       "fromStart": 423,
+       "fromEnd": 465
+      },
+      {
+       "start": 1583,
+       "end": 1592,
+       "from": "51",
+       "fromStart": 751,
+       "fromEnd": 760
+      }
+     ]
+    },
+    "96": {
+     "section": "XI",
+     "words": 61,
+     "kept": 11,
+     "runs": [
+      {
+       "start": 86,
+       "end": 118,
+       "from": "12",
+       "fromStart": 252,
+       "fromEnd": 284
+      },
+      {
+       "start": 493,
+       "end": 554,
+       "from": "99",
+       "fromStart": 414,
+       "fromEnd": 475
+      }
+     ]
+    }
+   }
+  }
+ },
+ "languages": {
+  "summary": "The Russian and Kazakh texts were compared on 921 article-days: every article on every redaction day from 7 October 1998, where adilet's Kazakh history starts, and every article of the 2026 text. Compared: whether the article exists, its numbered paragraphs, sub-paragraphs and unnumbered parts, the numbers written in digits, and the articles, paragraphs and sub-paragraphs that its references name. 1995 art 3(3) differs in unnumbered parts: 1 in Russian, 2 in Kazakh, from 7 October 1998 to 30 June 2026. Everything else agrees.",
+  "articleDays": 921,
+  "mismatches": [
+   {
+    "constitution": "1995",
+    "article": "3",
+    "paragraph": "3",
+    "kind": "parts",
+    "rus": "1",
+    "kaz": "2",
+    "spans": [
+     {
+      "from": 19981007,
+      "to": 20260630
+     }
+    ],
+    "real": true,
+    "note": "Checked in data/raw: adilet's Kazakh HTML puts the last two sentences of paragraph 3 in a separate <p> without a number; the Russian HTML keeps paragraph 3 in one <p>.",
+    "proof": "AtaZan.Compare.split0"
+   }
+  ]
+ },
+ "references": {
+  "summary": "57 cross-references in the Russian text, each checked on every redaction day it stands (289 checks of a reference against a target on a day). None points to a missing article, paragraph or sub-paragraph, in any redaction of the 1995 Constitution or in the 2026 text. One kept its number after its target moved: 1995 art 45(2) says \"подпунктом 4) статьи 53\". After the 2007 amendment, from 21 May 2007 to 9 March 2017, the cited line read \"4) решает вопросы войны и мира;\", while the wording it had pointed to stood in \"3) двумя третями голосов от общего числа депутатов каждой из Палат по ...\". The 2017 amendment deleted the reference.",
+  "checks": 289,
+  "broken": [],
+  "drifted": [
+   {
+    "constitution": "1995",
+    "article": "45",
+    "paragraph": "2",
+    "words": "подпунктом 4) статьи 53",
+    "target": {
+     "article": "53",
+     "paragraph": null,
+     "subparagraph": "4",
+     "part": null
+    },
+    "before": {
+     "day": 19981007,
+     "text": "4) двумя третями голосов от общего числа депутатов каждой из Палат по инициативе Президента вправе делегировать ему законодательные полномочия на срок не превышающий одного года;"
+    },
+    "after": {
+     "day": 20070521,
+     "text": "4) решает вопросы войны и мира;"
+    },
+    "closest": "3) двумя третями голосов от общего числа депутатов каждой из Палат по инициативе Президента вправе делегировать ему законодательные полномочия на срок, не превышающий одного года;",
+    "act": "2007",
+    "endedBy": "2017",
+    "spans": [
+     {
+      "from": 20070521,
+      "to": 20170309
+     }
+    ]
+   }
+  ],
+  "all": [
+   {
+    "constitution": "1995",
+    "article": "39",
+    "paragraph": "3",
+    "words": "статьями 10, 11, 13-15",
+    "targets": [
+     {
+      "article": "10",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "11",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "13",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "14",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "15",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20170309
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "39",
+    "paragraph": "3",
+    "words": "пунктом 1 статьи 16",
+    "targets": [
+     {
+      "article": "16",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "39",
+    "paragraph": "3",
+    "words": "статьей 17",
+    "targets": [
+     {
+      "article": "17",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "39",
+    "paragraph": "3",
+    "words": "статьей 19",
+    "targets": [
+     {
+      "article": "19",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "39",
+    "paragraph": "3",
+    "words": "статьей 22",
+    "targets": [
+     {
+      "article": "22",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "39",
+    "paragraph": "3",
+    "words": "пунктом 2 статьи 26",
+    "targets": [
+     {
+      "article": "26",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "41",
+    "paragraph": "4",
+    "words": "пунктом 1 статьи 48",
+    "targets": [
+     {
+      "article": "48",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 19981006
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "45",
+    "paragraph": "2",
+    "words": "подпунктом 4) статьи 53",
+    "targets": [
+     {
+      "article": "53",
+      "paragraph": null,
+      "subparagraph": "4",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20170309
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "45",
+    "paragraph": "2",
+    "words": "пунктом 2 статьи 61",
+    "targets": [
+     {
+      "article": "61",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20170309
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "46",
+    "paragraph": "3",
+    "words": "настоящей статьи",
+    "targets": [
+     {
+      "article": "46",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "52",
+    "paragraph": "6",
+    "words": "пункта 3 настоящей статьи",
+    "targets": [
+     {
+      "article": "52",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "57",
+    "paragraph": null,
+    "words": "пунктом 1 статьи 47",
+    "targets": [
+     {
+      "article": "47",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "64",
+    "paragraph": "2",
+    "words": "подпунктом 6) статьи 53",
+    "targets": [
+     {
+      "article": "53",
+      "paragraph": null,
+      "subparagraph": "6",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20070520
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "64",
+    "paragraph": "3",
+    "words": "подпунктом 6) статьи 57",
+    "targets": [
+     {
+      "article": "57",
+      "paragraph": null,
+      "subparagraph": "6",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "72",
+    "paragraph": "1",
+    "words": "пунктами 1 и 2 статьи 47",
+    "targets": [
+     {
+      "article": "47",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "47",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "72",
+    "paragraph": "2",
+    "words": "статьей 78",
+    "targets": [
+     {
+      "article": "78",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "73",
+    "paragraph": "1",
+    "words": "подпункте 1) пункта 1 статьи 72",
+    "targets": [
+     {
+      "article": "72",
+      "paragraph": "1",
+      "subparagraph": "1",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "73",
+    "paragraph": "2",
+    "words": "подпунктах 2) и 3) пункта 1 статьи 72",
+    "targets": [
+     {
+      "article": "72",
+      "paragraph": "1",
+      "subparagraph": "2",
+      "part": null
+     },
+     {
+      "article": "72",
+      "paragraph": "1",
+      "subparagraph": "3",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "79",
+    "paragraph": "2",
+    "words": "подпунктом 3) статьи 55",
+    "targets": [
+     {
+      "article": "55",
+      "paragraph": null,
+      "subparagraph": "3",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "93",
+    "paragraph": null,
+    "words": "статьи 7",
+    "targets": [
+     {
+      "article": "7",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19950830,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "42",
+    "paragraph": "2",
+    "words": "статьей 48",
+    "targets": [
+     {
+      "article": "48",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19981007,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "48",
+    "paragraph": "2",
+    "words": "пунктом 1 настоящей статьи",
+    "targets": [
+     {
+      "article": "48",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 19981007,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "94-1",
+    "paragraph": null,
+    "words": "пункта 1 статьи 41",
+    "targets": [
+     {
+      "article": "41",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20070521,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "39",
+    "paragraph": "3",
+    "words": "статьями 11, 13–15",
+    "targets": [
+     {
+      "article": "11",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "13",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "14",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "15",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20170310,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "44",
+    "paragraph": null,
+    "words": "пунктом 3 статьи 91",
+    "targets": [
+     {
+      "article": "91",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20170310,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "72",
+    "paragraph": "2",
+    "words": "подпунктом 10-1) статьи 44",
+    "targets": [
+     {
+      "article": "44",
+      "paragraph": null,
+      "subparagraph": "10-1",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20170310,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "91",
+    "paragraph": "3",
+    "words": "пунктом 2 настоящей статьи",
+    "targets": [
+     {
+      "article": "91",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20170310,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "99",
+    "paragraph": "1",
+    "words": "пунктами 1 и 2 статьи 72",
+    "targets": [
+     {
+      "article": "72",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "72",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20220608,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "94-2",
+    "paragraph": null,
+    "words": "пункта 5 статьи 42",
+    "targets": [
+     {
+      "article": "42",
+      "paragraph": "5",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20220917,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "61",
+    "paragraph": "3",
+    "words": "частью второй пункта 2 настоящей статьи",
+    "targets": [
+     {
+      "article": "61",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": 2
+     }
+    ],
+    "spans": [
+     {
+      "from": 20230101,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "61",
+    "paragraph": "3",
+    "words": "части первой настоящего пункта",
+    "targets": [
+     {
+      "article": "61",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": 1
+     }
+    ],
+    "spans": [
+     {
+      "from": 20230101,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "61",
+    "paragraph": "5",
+    "words": "пунктом 4 настоящей статьи",
+    "targets": [
+     {
+      "article": "61",
+      "paragraph": "4",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20230101,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "1995",
+    "article": "72",
+    "paragraph": "4",
+    "words": "подпунктах 3) и 4) пункта 1 настоящей статьи",
+    "targets": [
+     {
+      "article": "72",
+      "paragraph": "1",
+      "subparagraph": "3",
+      "part": null
+     },
+     {
+      "article": "72",
+      "paragraph": "1",
+      "subparagraph": "4",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20230101,
+      "to": 20260630
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "41",
+    "paragraph": "3",
+    "words": "статьями 12, 14, 16, 17, 20, 22, 25",
+    "targets": [
+     {
+      "article": "12",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "14",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "16",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "17",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "20",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "22",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "25",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "43",
+    "paragraph": "5",
+    "words": "пункта 1 настоящей статьи",
+    "targets": [
+     {
+      "article": "43",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "44",
+    "paragraph": "2",
+    "words": "статьей 51",
+    "targets": [
+     {
+      "article": "51",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "46",
+    "paragraph": null,
+    "words": "пунктом 3 статьи 62",
+    "targets": [
+     {
+      "article": "62",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "46",
+    "paragraph": null,
+    "words": "пунктом 3 статьи 62",
+    "targets": [
+     {
+      "article": "62",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "46",
+    "paragraph": null,
+    "words": "пунктом 3 статьи 62",
+    "targets": [
+     {
+      "article": "62",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "46",
+    "paragraph": null,
+    "words": "статьей 93",
+    "targets": [
+     {
+      "article": "93",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "48",
+    "paragraph": "3",
+    "words": "настоящей статьи",
+    "targets": [
+     {
+      "article": "48",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "51",
+    "paragraph": "3",
+    "words": "пункту 1 настоящей статьи",
+    "targets": [
+     {
+      "article": "51",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "55",
+    "paragraph": "5",
+    "words": "пункта 2 настоящей статьи",
+    "targets": [
+     {
+      "article": "55",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "60",
+    "paragraph": "4",
+    "words": "частью первой настоящего пункта",
+    "targets": [
+     {
+      "article": "60",
+      "paragraph": "4",
+      "subparagraph": null,
+      "part": 1
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "60",
+    "paragraph": "4",
+    "words": "пункте 3 настоящей статьи",
+    "targets": [
+     {
+      "article": "60",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "62",
+    "paragraph": "3",
+    "words": "пунктом 3 статьи 51",
+    "targets": [
+     {
+      "article": "51",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "63",
+    "paragraph": "3",
+    "words": "подпунктом 17) статьи 56",
+    "targets": [
+     {
+      "article": "56",
+      "paragraph": null,
+      "subparagraph": "17",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "73",
+    "paragraph": "1",
+    "words": "пунктами 2 и 3 статьи 50",
+    "targets": [
+     {
+      "article": "50",
+      "paragraph": "2",
+      "subparagraph": null,
+      "part": null
+     },
+     {
+      "article": "50",
+      "paragraph": "3",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "73",
+    "paragraph": "2",
+    "words": "подпунктом 11) статьи 46",
+    "targets": [
+     {
+      "article": "46",
+      "paragraph": null,
+      "subparagraph": "11",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "73",
+    "paragraph": "2",
+    "words": "статьей 79",
+    "targets": [
+     {
+      "article": "79",
+      "paragraph": null,
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "73",
+    "paragraph": "4",
+    "words": "подпунктах 4), 5) и 6) пункта 1 настоящей статьи",
+    "targets": [
+     {
+      "article": "73",
+      "paragraph": "1",
+      "subparagraph": "4",
+      "part": null
+     },
+     {
+      "article": "73",
+      "paragraph": "1",
+      "subparagraph": "5",
+      "part": null
+     },
+     {
+      "article": "73",
+      "paragraph": "1",
+      "subparagraph": "6",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "73",
+    "paragraph": "6",
+    "words": "пунктом 1 статьи 50",
+    "targets": [
+     {
+      "article": "50",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "73",
+    "paragraph": "6",
+    "words": "пунктом 1 статьи 51",
+    "targets": [
+     {
+      "article": "51",
+      "paragraph": "1",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "74",
+    "paragraph": "1",
+    "words": "подпункте 1) пункта 1 статьи 73",
+    "targets": [
+     {
+      "article": "73",
+      "paragraph": "1",
+      "subparagraph": "1",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "74",
+    "paragraph": "2",
+    "words": "подпунктах 2) и 4) пункта 1 статьи 73",
+    "targets": [
+     {
+      "article": "73",
+      "paragraph": "1",
+      "subparagraph": "2",
+      "part": null
+     },
+     {
+      "article": "73",
+      "paragraph": "1",
+      "subparagraph": "4",
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "93",
+    "paragraph": null,
+    "words": "пункта 7 статьи 2",
+    "targets": [
+     {
+      "article": "2",
+      "paragraph": "7",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   },
+   {
+    "constitution": "2026",
+    "article": "93",
+    "paragraph": null,
+    "words": "пункта 5 статьи 43",
+    "targets": [
+     {
+      "article": "43",
+      "paragraph": "5",
+      "subparagraph": null,
+      "part": null
+     }
+    ],
+    "spans": [
+     {
+      "from": 20260701,
+      "to": null
+     }
+    ],
+    "broken": []
+   }
+  ]
+ }
+}
