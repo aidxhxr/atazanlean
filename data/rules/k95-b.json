@@ -1,0 +1,4631 @@
+[
+ {
+  "constitution": "k95",
+  "article": "49",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "act as the highest representative body exercising legislative functions",
+  "quote": "представительным органом Республики, осуществляющим законодательные функции"
+ },
+ {
+  "constitution": "k95",
+  "article": "49",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "act as the highest representative body exercising legislative power",
+  "quote": "представительным органом Республики, осуществляющим законодательную власть"
+ },
+ {
+  "constitution": "k95",
+  "article": "50",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint seven senators",
+  "quote": "Семь депутатов Сената назначаются Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "50",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint fifteen senators, to represent national-cultural and other significant interests",
+  "quote": "Пятнадцать депутатов Сената назначаются Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "50",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint ten senators",
+  "quote": "Десять депутатов Сената назначаются Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "50",
+  "holder": "Assembly of People",
+  "modality": "may",
+  "kind": "power",
+  "action": "propose five of the ten senators the President appoints",
+  "quote": "пять из которых – по предложению Ассамблеи народа Казахстана"
+ },
+ {
+  "constitution": "k95",
+  "article": "50",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "elect two senators per region, city of republican significance and capital at a joint sitting of all local representative bodies",
+  "quote": "на совместном заседании депутатов всех представительных органов"
+ },
+ {
+  "constitution": "k95",
+  "article": "50",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "no deputy may sit in both chambers at once",
+  "quote": "Депутат Парламента не может быть одновременно членом обеих Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "elect Mazhilis deputies by universal, equal and direct suffrage by secret ballot",
+  "quote": "осуществляется на основе всеобщего, равного и прямого избирательного права при тайном голосовании"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "State",
+  "modality": "must",
+  "kind": "duty",
+  "action": "hold regular Mazhilis elections no later than two months before the end of the sitting Parliament's term",
+  "quote": "Очередные выборы депутатов Мажилиса проводятся не позднее чем за два месяца"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Assembly of People",
+  "modality": "may",
+  "kind": "power",
+  "action": "elect nine Mazhilis deputies",
+  "quote": "Девять депутатов Мажилиса избираются Ассамблеей народа Казахстана"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "State",
+  "modality": "must",
+  "kind": "duty",
+  "action": "hold early parliamentary elections within two months of early termination of powers",
+  "quote": "Внеочередные выборы депутатов Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "be a senator if a citizen for at least five years, aged 30, with higher education, five years of work and three years of residence in the region",
+  "quote": "Депутатом Сената может быть гражданин Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "be a Mazhilis deputy if a citizen aged 25",
+  "quote": "Депутатом Мажилиса может быть гражданин Республики, достигший двадцати пяти лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "be a deputy of Parliament if a citizen permanently resident in Kazakhstan for the last ten years",
+  "quote": "Депутатом Парламента может быть лицо, состоящее в гражданстве Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "be a senator if aged 30, with higher education, five years of work and three years of residence in the region",
+  "quote": "Депутатом Сената может быть лицо, достигшее тридцати лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "be a Mazhilis deputy if aged 25",
+  "quote": "Депутатом Мажилиса может быть лицо, достигшее двадцати пяти лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "51",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "deputies take an oath to the people of Kazakhstan",
+  "quote": "Депутат Парламента приносит присягу народу Казахстана"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "deputies are not bound by any imperative mandate",
+  "quote": "Депутат Парламента не связан каким-либо императивным мандатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "deputies must take part in Parliament's work",
+  "quote": "Депутаты Парламента обязаны принимать участие в его работе"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "deputies must vote only in person",
+  "quote": "Голосование в Парламенте осуществляется депутатом только лично"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "deputies may not sit in another representative body, hold other paid posts except teaching, research or creative work, run a business or sit on a commercial board",
+  "quote": "Депутат Парламента не вправе быть депутатом другого представительного органа"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not arrest, detain or prosecute a deputy during the term without the consent of the deputy's chamber, except when caught in the act or for grave crimes",
+  "quote": "привлечен к уголовной ответственности без согласия соответствующей Палаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "end the powers of appointed senators early",
+  "quote": "Полномочия назначенных депутатов Сената Парламента могут быть досрочно прекращены по решению Президента Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "voters may recall a Mazhilis deputy elected in a single-member district",
+  "quote": "отзыве избирателями в порядке, определяемом конституционным законом, депутата"
+ },
+ {
+  "constitution": "k95",
+  "article": "52",
+  "holder": "Election Commission",
+  "modality": "must",
+  "kind": "duty",
+  "action": "prepare questions on sanctions against deputies, their compliance with incompatibility and ethics rules, and termination of their powers and immunity",
+  "quote": "возлагается на Центральную избирательную комиссию Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, amend the Constitution on the President's proposal",
+  "quote": "по предложению Президента Республики Казахстан вносит изменения и дополнения в Конституцию"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, adopt and amend constitutional laws",
+  "quote": "принимает конституционные законы, вносит в них изменения и дополнения"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, adopt constitutional laws",
+  "quote": "1-1) принимает конституционные законы;"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, approve the republican budget and the reports of the Government and the Audit Committee on its execution",
+  "quote": "утверждает республиканский бюджет и отчеты Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, amend the budget",
+  "quote": "вносит изменения и дополнения в бюджет"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, approve the reports of the Government and the Audit Committee on budget execution",
+  "quote": "утверждает отчеты Правительства и Счетного комитета"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, approve the reports of the Government and the Supreme Audit Chamber on budget execution",
+  "quote": "утверждает отчеты Правительства и Высшей аудиторской палаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "express no confidence in the Government by not approving its report on budget execution",
+  "quote": "Неутверждение Парламентом отчета Правительства об исполнении республиканского бюджета"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, reconsider laws the President objected to within a month and override the objections by two thirds of each chamber",
+  "quote": "проводит повторное обсуждение и голосование по законам или статьям закона"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "sign a law within seven days if Parliament overrides the objections",
+  "quote": "Президент в течение семи дней подписывает закон"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "if the objections are not overridden, the law fails or passes in the President's wording",
+  "quote": "закон считается не принятым или принятым в редакции, предложенной Президентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, reconsider constitutional laws the President objected to within a month and override the objections by three quarters of each chamber",
+  "quote": "проводит повторное обсуждение и голосование по конституционным законам"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "sign a constitutional law within one month if Parliament overrides the objections",
+  "quote": "Президент в течение одного месяца подписывает конституционный закон"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "if the objections to a constitutional law are not overridden, it fails or passes in the President's wording",
+  "quote": "конституционный закон считается непринятым или принятым в редакции, предложенной Президентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "by two thirds of each chamber, on the President's initiative, delegate legislative powers to the President for up to one year",
+  "quote": "вправе делегировать ему законодательные полномочия"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Prime Minister",
+  "quote": "дает согласие на назначение Президентом Премьер-Министра Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Chairman of the National Bank",
+  "quote": "Премьер-Министра Республики, Председателя Национального Банка Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "hear the Prime Minister's report on the Government Programme and approve or reject it; a second rejection by two thirds of each chamber is a vote of no confidence",
+  "quote": "заслушивает доклад Премьер-Министра о Программе Правительства и одобряет или отклоняет Программу"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "by two thirds of each chamber, on the initiative of one fifth of deputies or in cases set by the Constitution, express no confidence in the Government",
+  "quote": "выражает вотум недоверия Правительству"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "decide questions of war and peace",
+  "quote": "решает вопросы войны и мира"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "on the President's proposal, decide on using the Armed Forces for international peace and security obligations",
+  "quote": "принимает по предложению Президента Республики решение об использовании Вооруженных Сил"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "at a joint sitting, initiate a republican referendum",
+  "quote": "проявляет инициативу о назначении республиканского референдума"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "hear the annual messages of the Constitutional Council on constitutional legality",
+  "quote": "заслушивает ежегодные послания Конституционного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "hear the annual messages of the Constitutional Court on constitutional legality",
+  "quote": "заслушивает ежегодные послания Конституционного Суда"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "form joint commissions of the chambers, elect and dismiss their chairs and hear their reports",
+  "quote": "образует совместные комиссии Палат, избирает и освобождает от должности их председателей"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise other powers the Constitution gives Parliament",
+  "quote": "осуществляет иные полномочия, возложенные на Парламент Конституцией"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt laws in separate sittings, first in the Mazhilis and then in the Senate",
+  "quote": "Парламент в раздельном заседании Палат путем последовательного рассмотрения вопросов в начале в Мажилисе"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt constitutional laws and laws in separate sittings, first in the Mazhilis and then in the Senate",
+  "quote": "Сенате принимает конституционные законы и законы"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt laws in separate sittings, first in the Mazhilis and then in the Senate",
+  "quote": "Парламент принимает законы в раздельном заседании Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "discuss the republican budget, reports on its execution and changes to it",
+  "quote": "обсуждает республиканский бюджет и отчеты о его исполнении"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "approve and amend the republican budget by law",
+  "quote": "утверждает республиканский бюджет, вносит в него изменения и дополнения"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "discuss reports on execution of the republican budget",
+  "quote": "обсуждает отчеты об исполнении республиканского бюджета"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "establish and abolish state taxes and levies",
+  "quote": "устанавливает и отменяет государственные налоги и сборы"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "set the procedure for deciding questions of administrative-territorial structure",
+  "quote": "устанавливает порядок решения вопросов административно-территориального устройства"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "establish state awards, honorary, military and other titles, class ranks and diplomatic ranks",
+  "quote": "учреждает государственные награды, устанавливает почетные, воинские и иные звания"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "define the state symbols",
+  "quote": "определяет государственные символы Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "decide on state loans and economic and other aid given by the Republic",
+  "quote": "решает вопросы о государственных займах и оказании Республикой экономической и иной помощи"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue acts of amnesty",
+  "quote": "издает акты об амнистии граждан"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "decide questions of amnesty by law",
+  "quote": "6) решает вопросы амнистии;"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "ratify and denounce international treaties",
+  "quote": "ратифицирует и денонсирует международные договоры Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "in separate sittings, reconsider laws the President objected to within a month and override the objections by two thirds of each chamber",
+  "quote": "проводит повторное обсуждение и голосование по законам или статьям закона"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "override the President's objections to constitutional laws by three quarters of each chamber",
+  "quote": "возражения Президента на конституционные законы преодолеваются Парламентом не менее чем тремя четвертями голосов"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "sign a law within one month if both chambers override the objections",
+  "quote": "Президент в течение одного месяца подписывает закон"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "if either chamber fails to override the objections, the law fails or passes in the President's wording",
+  "quote": "закон считается непринятым или принятым в редакции, предложенной Президентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "54",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "in separate sittings, initiate a republican referendum",
+  "quote": "проявляет инициативу о назначении республиканского референдума"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "elect and dismiss the Chairman and judges of the Supreme Court on the President's nomination and take their oath",
+  "quote": "избрание и освобождение от должности по представлению Президента Республики Казахстан Председателя Верховного Суда"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "on the President's nomination, elect the Human Rights Commissioner for five years and dismiss the Commissioner",
+  "quote": "избрание на должность сроком на пять лет и освобождение от должности Уполномоченного по правам человека"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "nominate the Human Rights Commissioner to the Senate for election or dismissal",
+  "quote": "по представлению Президента Республики Казахстан избрание на должность сроком на пять лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Prosecutor General",
+  "quote": "Генерального Прокурора и Председателя Комитета"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Prosecutor General",
+  "quote": "Генерального Прокурора, Председателя Комитета"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Chairman of the National Security Committee",
+  "quote": "Председателя Комитета национальной безопасности Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Chairman of the National Bank",
+  "quote": "Республики Председателя Национального Банка, Генерального Прокурора"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Chairman of the National Bank",
+  "quote": "Председателя Национального Банка, Председателя Высшего Судебного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Chairman of the Constitutional Court",
+  "quote": "дача согласия на назначение Президентом Республики Председателя Конституционного Суда"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the President's appointment of the Chairman of the Supreme Judicial Council",
+  "quote": "Председателя Высшего Судебного Совета, Генерального Прокурора"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "lift the immunity of the Prosecutor General and of the Chairman and judges of the Supreme Court",
+  "quote": "лишение неприкосновенности Генерального Прокурора, Председателя и судей Верховного Суда Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "lift the immunity of the Human Rights Commissioner",
+  "quote": "Верховного Суда Республики Уполномоченного по правам человека"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "lift the immunity of the Human Rights Commissioner",
+  "quote": "Верховного Суда Республики, Уполномоченного по правам человека"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "end the powers of local representative bodies early as the law provides",
+  "quote": "досрочное прекращение полномочий местных представительных органов в соответствии с законодательством"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "delegate two deputies to the Supreme Judicial Council",
+  "quote": "делегирование двух депутатов в состав Высшего Судебного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "consider the Mazhilis charge to remove the President and pass its results to a joint sitting",
+  "quote": "рассмотрение возбужденного Мажилисом вопроса об отрешении от должности Президента"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "while the Mazhilis is absent after early termination of its powers, adopt constitutional laws and laws in place of Parliament",
+  "quote": "выполнение функций Парламента Республики по принятию конституционных законов и законов в период временного отсутствия Мажилиса"
+ },
+ {
+  "constitution": "k95",
+  "article": "55",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise other powers the Constitution gives the Senate",
+  "quote": "осуществление иных полномочий, возложенных Конституцией на Сенат"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "accept and consider draft laws",
+  "quote": "принятие к рассмотрению и рассмотрение проектов законов"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "accept and consider draft constitutional laws and laws introduced in Parliament",
+  "quote": "принятие к рассмотрению внесенных в Парламент проектов конституционных законов и законов и рассмотрение"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "accept draft constitutional laws and laws introduced in Parliament",
+  "quote": "проектов конституционных законов и законов;"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "prepare proposals on the President's objections to laws",
+  "quote": "подготовка предложений по возражениям Президента Республики Казахстан на законы"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "by a majority of all deputies, consent to the President's appointment of the Prime Minister",
+  "quote": "дача согласия Президенту Республики на назначение Премьер-Министра Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "on the President's nomination, elect and dismiss the chair, deputy chair, secretary and members of the Central Election Commission",
+  "quote": "секретаря и членов Центральной избирательной комиссии"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "nominate the chair, deputy chair, secretary and members of the Central Election Commission to the Mazhilis",
+  "quote": "по представлению Президента Республики Председателя, заместителя Председателя, секретаря"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "call regular presidential elections",
+  "quote": "объявление очередных выборов Президента Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "call early presidential elections",
+  "quote": "Президента Республики и назначение его внеочередных выборов"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "hear the report of the Chairman of the Supreme Audit Chamber twice a year",
+  "quote": "заслушивание два раза в год отчета Председателя Высшей аудиторской палаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Audit body",
+  "modality": "must",
+  "kind": "duty",
+  "action": "the Chairman of the Supreme Audit Chamber reports to the Mazhilis twice a year",
+  "quote": "заслушивание два раза в год отчета Председателя Высшей аудиторской палаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "delegate two deputies to the Qualification Collegium of Justice",
+  "quote": "делегирование двух депутатов в состав Квалификационной коллегии юстиции"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "bring a charge of high treason against the President",
+  "quote": "выдвижение обвинения против Президента Республики в совершении государственной измены"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise other powers the Constitution gives the Mazhilis",
+  "quote": "осуществление иных полномочий, возложенных Конституцией на Мажилис"
+ },
+ {
+  "constitution": "k95",
+  "article": "56",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "by a majority of all deputies, on the initiative of one fifth of deputies, express no confidence in the Government",
+  "quote": "вправе выразить вотум недоверия Правительству"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints two members of the Audit Committee for five years",
+  "quote": "двух членов Счетного комитета по контролю"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints two members of the Audit Committee for five years",
+  "quote": "двух членов Счетного комитета по контролю"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints three members of the Audit Committee for five years",
+  "quote": "трех членов Счетного комитета по контролю"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints three members of the Audit Committee for five years",
+  "quote": "трех членов Счетного комитета по контролю"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints three members of the Supreme Audit Chamber for five years",
+  "quote": "трех членов Высшей аудиторской палаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints three members of the Supreme Audit Chamber for five years",
+  "quote": "трех членов Высшей аудиторской палаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints two members of the Constitutional Council",
+  "quote": "назначает на должности двух членов Конституционного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints two members of the Constitutional Council",
+  "quote": "назначает на должности двух членов Конституционного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints three judges of the Constitutional Court",
+  "quote": "назначает на должности трех судей Конституционного Суда"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints three judges of the Constitutional Court",
+  "quote": "назначает на должности трех судей Конституционного Суда"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints two members of the Central Election Commission for five years",
+  "quote": "двух членов Центральной избирательной комиссии"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber appoints two members of the Central Election Commission for five years",
+  "quote": "двух членов Центральной избирательной комиссии"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber delegates half the members of the commission Parliament forms under article 47(1)",
+  "quote": "делегирует половину членов комиссии, образуемой Парламентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber delegates half the members of the commission Parliament forms under article 47(1)",
+  "quote": "делегирует половину членов комиссии, образуемой Парламентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber elects half the members of joint commissions",
+  "quote": "избирает половину членов совместных комиссий Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber elects half the members of joint commissions",
+  "quote": "избирает половину членов совместных комиссий Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber ends the powers of its deputies",
+  "quote": "прекращает полномочия депутатов Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber ends the powers of its deputies",
+  "quote": "прекращает полномочия депутатов Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber decides, on the Prosecutor General's submission, on lifting its deputies' immunity",
+  "quote": "решает вопросы лишения депутатов Палат их неприкосновенности"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber decides, on the Prosecutor General's submission, on lifting its deputies' immunity",
+  "quote": "решает вопросы лишения депутатов Палат их неприкосновенности"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber holds parliamentary hearings on matters within its competence",
+  "quote": "проводит по вопросам своей компетенции"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber holds parliamentary hearings on matters within its competence",
+  "quote": "проводит по вопросам своей компетенции"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, on the initiative of one third of its deputies, hears reports of members of the Government",
+  "quote": "заслушивать отчеты членов Правительства Республики по вопросам их деятельности"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, on the initiative of one third of its deputies, hears reports of members of the Government",
+  "quote": "заслушивать отчеты членов Правительства Республики по вопросам их деятельности"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, by two thirds of its deputies, appeals to the President to dismiss a member of the Government who fails to execute laws",
+  "quote": "большинством в две трети голосов от общего числа депутатов Палаты принимать обращение"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, by two thirds of its deputies, appeals to the President to dismiss a member of the Government who fails to execute laws",
+  "quote": "большинством в две трети голосов от общего числа депутатов Палаты принимать обращение"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, by a majority of its deputies after hearing a report, appeals to the President to dismiss a member of the Government who fails to execute laws",
+  "quote": "По итогам заслушивания отчета большинством голосов от общего числа депутатов Палаты вправе принимать обращение"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, by a majority of its deputies after hearing a report, appeals to the President to dismiss a member of the Government who fails to execute laws",
+  "quote": "По итогам заслушивания отчета большинством голосов от общего числа депутатов Палаты вправе принимать обращение"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, by at least two thirds of its deputies after hearing a report, appeals to the President to dismiss a member of the Government who fails to execute laws; the President then dismisses the member",
+  "quote": "большинством не менее чем двумя третями голосов от общего числа депутатов Палаты вправе принимать обращение"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber, by at least two thirds of its deputies after hearing a report, appeals to the President to dismiss a member of the Government who fails to execute laws; the President then dismisses the member",
+  "quote": "большинством не менее чем двумя третями голосов от общего числа депутатов Палаты вправе принимать обращение"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "if the President rejects the appeal, each chamber may by two thirds repeat it after six months, binding the President",
+  "quote": "большинством не менее двух третей голосов от общего числа депутатов Палаты вправе по истечении шести месяцев"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "if the President rejects the appeal, each chamber may by two thirds repeat it after six months, binding the President",
+  "quote": "большинством не менее двух третей голосов от общего числа депутатов Палаты вправе по истечении шести месяцев"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "if the President rejects the appeal, each chamber may by a majority repeat it after six months, binding the President",
+  "quote": "депутаты большинством голосов от общего числа депутатов Палаты вправе по истечении шести месяцев"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "if the President rejects the appeal, each chamber may by a majority repeat it after six months, binding the President",
+  "quote": "депутаты большинством голосов от общего числа депутатов Палаты вправе по истечении шести месяцев"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber forms its coordinating and working bodies",
+  "quote": "формирует координационные и рабочие органы Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber forms its coordinating and working bodies",
+  "quote": "формирует координационные и рабочие органы Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber adopts its rules of procedure and decisions on its internal organisation",
+  "quote": "принимает регламент своей деятельности и иные решения"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber adopts its rules of procedure and decisions on its internal organisation",
+  "quote": "принимает регламент своей деятельности и иные решения"
+ },
+ {
+  "constitution": "k95",
+  "article": "57",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "dismiss a member of the Government when a chamber's appeal reaches the required majority (after a repeated appeal until 2017, after one appeal from 2017)",
+  "quote": "В этом случае Президент Республики освобождает от должности члена Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber elects its chair by secret ballot by a majority of all its deputies",
+  "quote": "Палаты возглавляют председатели, избираемые Сенатом и Мажилисом"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber elects its chair by secret ballot by a majority of all its deputies",
+  "quote": "Палаты возглавляют председатели, избираемые Сенатом и Мажилисом"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "must",
+  "kind": "limit",
+  "action": "chamber chairs must be deputies fluent in the state language",
+  "quote": "из числа их депутатов, свободно владеющих государственным языком"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "nominate the candidate for Chairman of the Senate",
+  "quote": "Кандидатура на должность Председателя Сената выдвигается Президентом Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "deputies nominate candidates for Chairman of the Mazhilis",
+  "quote": "Кандидатуры на должность Председателя Мажилиса выдвигаются депутатами Палаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber may recall its chair by a majority of all its deputies",
+  "quote": "Председатели Палат могут быть отозваны от должности"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber may recall its chair by a majority of all its deputies",
+  "quote": "Председатели Палат могут быть отозваны от должности"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs convene sittings of the chambers and preside over them",
+  "quote": "созывают заседания Палат и председательствуют на них"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs direct the preparation of questions put before the chambers",
+  "quote": "осуществляют общее руководство подготовкой вопросов, вносимых на рассмотрение Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs propose candidates for deputy chairs",
+  "quote": "представляют Палатам кандидатуры к избранию на должности заместителей председателей Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "must",
+  "kind": "duty",
+  "action": "chamber chairs ensure the rules of procedure are observed",
+  "quote": "обеспечивают соблюдение регламента в деятельности Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs direct the coordinating bodies of the chambers",
+  "quote": "руководят деятельностью координационных органов Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs sign acts issued by the chambers",
+  "quote": "подписывают акты, издаваемые Палатами"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs each appoint two members of the Constitutional Council",
+  "quote": "назначают по два члена Конституционного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs propose to the chambers candidates for the Constitutional Council, the Central Election Commission and the Audit Committee",
+  "quote": "представляют Палатам кандидатуры для назначения на должности членов Конституционного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs propose to the chambers candidates for judges of the Constitutional Court, the Central Election Commission and the Supreme Audit Chamber",
+  "quote": "представляют Палатам кандидатуры для назначения на должности судей Конституционного Суда"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "must",
+  "kind": "duty",
+  "action": "chamber chairs perform other duties set by Parliament's rules of procedure",
+  "quote": "выполняют другие обязанности, возлагаемые на них Регламентом Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Chairman of the Mazhilis opens sessions of Parliament",
+  "quote": "1) открывает сессии Парламента;"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Chairman of the Mazhilis convenes regular joint sittings and presides over regular and extraordinary joint sittings",
+  "quote": "созывает очередные совместные заседания Палат, председательствует"
+ },
+ {
+  "constitution": "k95",
+  "article": "58",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs issue orders on matters within their competence",
+  "quote": "По вопросам своей компетенции председатели Палат издают распоряжения"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "convene the first session of Parliament within thirty days of publication of the election results",
+  "quote": "Первая сессия Парламента созывается Президентом Республики Казахстан не позднее тридцати дней"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "open sessions of Parliament",
+  "quote": "открывается Президентом Республики и закрывается на совместных заседаниях"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "between sessions, on own initiative or on proposal of the chamber chairs or one third of deputies, convene an extraordinary joint sitting",
+  "quote": "может созвать внеочередное совместное заседание Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "between sessions, on own initiative or on proposal of the chamber chairs or one third of deputies, convene an extraordinary session of Parliament",
+  "quote": "может созвать внеочередную сессию Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "chamber chairs or one third of deputies may propose that the President convene an extraordinary sitting",
+  "quote": "по предложению председателей Палат или не менее одной трети от общего числа депутатов Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "an extraordinary sitting may consider only the questions it was convened for",
+  "quote": "могут рассматриваться лишь вопросы, послужившие основанием"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "sittings may be held only when at least two thirds of the deputies of each chamber are present",
+  "quote": "Совместные и раздельные заседания Палат проводятся при условии присутствия"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "sittings are open, except closed sittings in cases set by the rules of procedure",
+  "quote": "Совместные и раздельные заседания Палат являются открытыми"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "attend any sitting of Parliament and be heard",
+  "quote": "имеют право присутствовать на любых заседаниях и быть выслушанными"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "attend any sitting of Parliament and be heard",
+  "quote": "имеют право присутствовать на любых заседаниях и быть выслушанными"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "attend any sitting of Parliament and be heard",
+  "quote": "имеют право присутствовать на любых заседаниях и быть выслушанными"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "National Bank",
+  "modality": "may",
+  "kind": "power",
+  "action": "attend any sitting of Parliament and be heard",
+  "quote": "имеют право присутствовать на любых заседаниях и быть выслушанными"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "attend any sitting of Parliament and be heard",
+  "quote": "имеют право присутствовать на любых заседаниях и быть выслушанными"
+ },
+ {
+  "constitution": "k95",
+  "article": "60",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber forms standing committees, no more than seven",
+  "quote": "Палаты образуют постоянные комитеты, число которых не превышает семи"
+ },
+ {
+  "constitution": "k95",
+  "article": "60",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "each chamber forms standing committees, no more than seven",
+  "quote": "Палаты образуют постоянные комитеты, число которых не превышает семи"
+ },
+ {
+  "constitution": "k95",
+  "article": "60",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Senate and the Mazhilis may form joint commissions on a parity basis",
+  "quote": "Сенат и Мажилис вправе на паритетных началах образовывать совместные комиссии"
+ },
+ {
+  "constitution": "k95",
+  "article": "60",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "committees and commissions issue resolutions within their competence",
+  "quote": "Комитеты и комиссии по вопросам своей компетенции издают постановления"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "deputies have the right of legislative initiative",
+  "quote": "Право законодательной инициативы принадлежит депутатам Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "has the right of legislative initiative",
+  "quote": "депутатам Парламента Республики Казахстан, Правительству Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "has the right of legislative initiative",
+  "quote": "Право законодательной инициативы принадлежит Президенту Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "deputies have the right of legislative initiative",
+  "quote": "Президенту Республики, депутатам Парламента, Правительству"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "has the right of legislative initiative",
+  "quote": "Президенту Республики, депутатам Парламента, Правительству"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "legislative initiative is exercised only in the Mazhilis",
+  "quote": "и реализуется исключительно в Мажилисе"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "set the priority of consideration of draft laws",
+  "quote": "Президент Республики имеет право определять приоритетность рассмотрения проектов законов"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "adopt bills the President makes a priority within two months",
+  "quote": "должны быть приняты в первоочередном порядке в течение двух месяцев"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "declare consideration of a draft law urgent",
+  "quote": "объявлять рассмотрение проекта закона срочным"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "consider a bill declared urgent within a month of its introduction",
+  "quote": "Парламент должен рассмотреть данный проект в течение месяца"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "if Parliament fails to pass an urgent bill in time, issue a decree with force of law valid until Parliament passes a new law",
+  "quote": "Президент Республики вправе издать указ, имеющий силу закона"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "introduce bills for rapid response to threats to life and health, the constitutional order, public order or economic security",
+  "quote": "внесенные в порядке законодательной инициативы Правительства Республики в целях оперативного реагирования"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "consider such Government bills immediately at a joint sitting",
+  "quote": "подлежат рассмотрению Парламентом немедленно на совместном заседании его Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue laws on the most important social relations: legal personality, property, state bodies, taxes, budget, courts, education, health and welfare, privatisation, environment, administrative-territorial structure, defence and security",
+  "quote": "Парламент вправе издавать законы, которые регулируют важнейшие"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "all other relations are regulated by subordinate acts, not laws",
+  "quote": "Все иные отношения регулируются подзаконными актами"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "while such urgent bills are pending, adopt on its own responsibility temporary acts with force of law",
+  "quote": "Правительство Республики вправе принимать под свою ответственность временные нормативные правовые акты, имеющие силу закона"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "approve a draft law by a majority of all deputies and pass it to the Senate",
+  "quote": "Законопроект, рассмотренный и одобренный большинством голосов от общего числа депутатов Мажилиса"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "must",
+  "kind": "duty",
+  "action": "consider a bill or law passed by the Mazhilis within sixty days",
+  "quote": "где рассматривается не более шестидесяти дней"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt a draft law by a majority of all senators, making it law",
+  "quote": "Принятый большинством голосов от общего числа депутатов Сената проект"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "reject a draft law as a whole and return it to the Mazhilis",
+  "quote": "Отклоненный в целом большинством голосов от общего числа депутатов Сената проект возвращается в Мажилис"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "re-approve a rejected draft law by two thirds and send it back to the Senate",
+  "quote": "Если Мажилис большинством в две трети голосов от общего числа депутатов вновь одобрит проект"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "a draft law rejected twice may not be reintroduced in the same session",
+  "quote": "Повторно отклоненный проект закона не может быть вновь внесен в течение той же сессии"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "amend a draft law by a majority of all senators and send the amendments to the Mazhilis",
+  "quote": "Внесенные большинством голосов от общего числа депутатов Сената изменения и дополнения в законопроект"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "accept the Senate's amendments by a majority of all deputies, so the law is adopted",
+  "quote": "Если Мажилис большинством голосов от общего числа депутатов согласится с предложенными изменениями"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "settle disagreements between the chambers by conciliation procedures",
+  "quote": "разногласия между Палатами разрешаются путем согласительных процедур"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "approve a draft constitutional law by at least two thirds and pass it to the Senate",
+  "quote": "Проект конституционного закона, рассмотренный и одобренный не менее чем двумя третями голосов от общего числа депутатов Мажилиса"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt a draft constitutional law by at least two thirds of all senators",
+  "quote": "Принятый не менее чем двумя третями голосов от общего числа депутатов Сената проект становится конституционным законом"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "reject a draft constitutional law as a whole by a majority of all deputies of the chamber",
+  "quote": "Отклонение в целом проекта конституционного закона осуществляется Мажилисом или Сенатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "reject a draft constitutional law as a whole by a majority of all deputies of the chamber",
+  "quote": "Отклонение в целом проекта конституционного закона осуществляется Мажилисом или Сенатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "amend a draft constitutional law by at least two thirds of its deputies",
+  "quote": "Внесенные Сенатом не менее чем двумя третями голосов его депутатов изменения"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "accept the Senate's amendments to a constitutional law by at least two thirds of its deputies",
+  "quote": "Если Мажилис не менее чем двумя третями голосов его депутатов согласится"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt a law by a majority of all deputies and pass it to the Senate",
+  "quote": "Закон, принятый большинством голосов от общего числа депутатов Мажилиса, передается в Сенат"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "reject a draft law as a whole by a majority of all deputies",
+  "quote": "Мажилис вправе в целом отклонить проект закона большинством голосов"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "approve a law by a majority of all senators",
+  "quote": "Закон, одобренный большинством голосов от общего числа депутатов Сената"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "refuse to approve a law as a whole or some of its articles and return it to the Mazhilis",
+  "quote": "Если Сенат не одобрит закон в целом или отдельные его статьи, то закон возвращается в Мажилис"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "propose to the Mazhilis new wording of some articles of a law",
+  "quote": "Сенат вправе предложить Мажилису новую редакцию отдельных статей закона"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Senate",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "if the Senate makes no decision within sixty days, the law goes to the President for signature",
+  "quote": "В случае, если Сенат в течение шестидесяти дней не принял соответствующего решения"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "accept the Senate's wording of articles by a majority of all deputies, so the law counts as adopted and approved",
+  "quote": "Если Мажилис большинством голосов от общего числа депутатов согласится с предложенной Сенатом редакцией"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "must",
+  "kind": "duty",
+  "action": "if it rejects the conciliation commission's wording, hold a repeat vote on the law as earlier adopted",
+  "quote": "Мажилис проводит повторное голосование по закону в ранее принятой редакции"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "override the Senate by confirming its earlier decision by two thirds of all deputies, sending the law to the President",
+  "quote": "Если при повторном голосовании Мажилис большинством в две трети голосов от общего числа депутатов Палаты подтвердит ранее принятое решение"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "give the positive opinion without which bills cutting state revenue or raising spending may not be introduced",
+  "quote": "могут быть внесены лишь при наличии положительного заключения Правительства Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "introduce such bills without the Government's opinion",
+  "quote": "в порядке законодательной инициативы Президента Республики, наличие такого заключения не требуется"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "when a Government bill is not adopted, put the question of confidence in the Government at a joint sitting; if no-confidence fails, the bill is adopted without a vote",
+  "quote": "Премьер-Министр вправе поставить на совместном заседании Палат Парламента вопрос о доверии Правительству"
+ },
+ {
+  "constitution": "k95",
+  "article": "61",
+  "holder": "Government",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not use the confidence procedure more than twice a year",
+  "quote": "Однако Правительство не может пользоваться этим правом более двух раз в год"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt legislative acts in the form of laws, resolutions of Parliament and resolutions of the Senate and Mazhilis, binding throughout the Republic",
+  "quote": "Парламент принимает законодательные акты в форме законов Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "sign laws, which take effect only after the President's signature",
+  "quote": "вступают в силу после их подписания Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "amend the Constitution only by at least three quarters of all deputies of each chamber",
+  "quote": "Изменения и дополнения в Конституцию вносятся большинством не менее трех четвертей голосов"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "adopt constitutional laws only on matters set by the Constitution and by at least two thirds of all deputies of each chamber",
+  "quote": "Конституционные законы принимаются по вопросам, предусмотренным Конституцией, большинством не менее двух третей"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "adopt legislative acts only by a majority of all deputies unless the Constitution says otherwise",
+  "quote": "Законодательные акты Парламента и его Палат принимаются большинством голосов от общего числа депутатов Палат"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt laws by a majority of all deputies",
+  "quote": "Законы принимаются Мажилисом, одобряются Сенатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "approve laws by a majority of all senators",
+  "quote": "Законы принимаются Мажилисом, одобряются Сенатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "adopt resolutions of Parliament and its chambers only by a majority of all deputies unless the Constitution says otherwise",
+  "quote": "Постановления Парламента и его Палат принимаются большинством голосов"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "hold at least two readings on amendments to the Constitution",
+  "quote": "Проведение не менее двух чтений по вопросам внесения изменений и дополнений в Конституцию"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "hold at least two readings on adopting or amending constitutional laws",
+  "quote": "принятия конституционных законов или внесения в них изменений и дополнений обязательно"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "hold at least two readings on draft constitutional laws",
+  "quote": "по проектам конституционных законов обязательно"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "laws and resolutions of Parliament and its chambers must not contradict the Constitution",
+  "quote": "Законы Республики, постановления Парламента и его Палат не должны противоречить Конституции"
+ },
+ {
+  "constitution": "k95",
+  "article": "62",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "resolutions of Parliament and its chambers must not contradict laws",
+  "quote": "Постановления Парламента и его Палат не должны противоречить законам"
+ },
+ {
+  "constitution": "k95",
+  "article": "63",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "dissolve Parliament after a no-confidence vote, a second refusal to consent to the Prime Minister, or a political crisis from insoluble disagreements",
+  "quote": "Президент Республики Казахстан может распустить Парламент в случаях"
+ },
+ {
+  "constitution": "k95",
+  "article": "63",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "after consulting the chamber chairs and the Prime Minister, dissolve Parliament",
+  "quote": "Премьер-Министром может распустить Парламент"
+ },
+ {
+  "constitution": "k95",
+  "article": "63",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "after consulting the chamber chairs and the Prime Minister, dissolve the Mazhilis",
+  "quote": "может распустить Парламент или Мажилис Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "63",
+  "holder": "President",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not dissolve Parliament during a state of emergency or martial law, in the last six months of the President's term, or within a year of a previous dissolution",
+  "quote": "Парламент не может быть распущен в период чрезвычайного или военного положения"
+ },
+ {
+  "constitution": "k95",
+  "article": "63",
+  "holder": "President",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not dissolve Parliament or the Mazhilis during a state of emergency or martial law, in the last six months of the President's term, or within a year of a previous dissolution",
+  "quote": "Парламент и Мажилис Парламента не могут быть распущены в период чрезвычайного или военного положения"
+ },
+ {
+  "constitution": "k95",
+  "article": "64",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise executive power, head the system of executive bodies and direct their work",
+  "quote": "Правительство осуществляет исполнительную власть Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "64",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "be responsible to the President in all its work",
+  "quote": "ответственно перед Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "64",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "be accountable to Parliament in the case of article 53(6)",
+  "quote": "подотчетно Парламенту Республики в случае, предусмотренном подпунктом 6) статьи 53"
+ },
+ {
+  "constitution": "k95",
+  "article": "64",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "be responsible to the Mazhilis and Parliament in cases set by the Constitution",
+  "quote": "перед Мажилисом Парламента и Парламентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "64",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "be responsible to Parliament",
+  "quote": "ответственно перед Президентом Республики и Парламентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "64",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "members of the Government are accountable to the chambers in the case of article 57(6)",
+  "quote": "Члены Правительства подотчетны Палатам Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "65",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "form the Government as the Constitution provides",
+  "quote": "Правительство образуется Президентом Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "65",
+  "holder": "Prime Minister",
+  "modality": "must",
+  "kind": "duty",
+  "action": "submit proposals on the structure and composition of the Government to the President within ten days of appointment",
+  "quote": "Предложения о структуре и составе Правительства вносятся Президенту Республики Премьер-Министром"
+ },
+ {
+  "constitution": "k95",
+  "article": "65",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "members take an oath to the people and the President",
+  "quote": "Члены Правительства приносят присягу народу и Президенту Казахстана"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "develop the main lines of socio-economic, defence, security and public order policy and organise their implementation",
+  "quote": "разрабатывает основные направления социально-экономической политики государства"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "with the President's agreement, approve state programmes and ensure their execution",
+  "quote": "по согласованию с Президентом Республики утверждает государственные программы"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "draft the republican budget",
+  "quote": "разрабатывает и представляет Парламенту республиканский бюджет"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "present the republican budget and the report on its execution to Parliament",
+  "quote": "представляет Парламенту республиканский бюджет и отчет о его исполнении"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "ensure execution of the budget",
+  "quote": "отчет о его исполнении, обеспечивает исполнение бюджета"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "introduce draft laws in the Mazhilis",
+  "quote": "вносит в Мажилис проекты законов"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "ensure execution of laws",
+  "quote": "проекты законов и обеспечивает исполнение законов"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "organise management of state property",
+  "quote": "организует управление государственной собственностью"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "work out measures to carry out foreign policy",
+  "quote": "вырабатывает меры по проведению внешней политики Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "direct ministries, state committees and other central and local executive bodies",
+  "quote": "руководит деятельностью министерств, государственных комитетов"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "cancel or suspend acts of ministries, state committees and other central and local executive bodies",
+  "quote": "отменяет или приостанавливает полностью или в части действие актов министерств"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint and dismiss heads of central executive bodies outside the Government",
+  "quote": "назначает на должность и освобождает от должности руководителей центральных исполнительных органов, не входящих в состав Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint four members of the Audit Committee for five years",
+  "quote": "назначает на пятилетний срок на должность четырех членов Счетного комитета"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "with the President's agreement, approve a single system of financing and pay for all bodies funded from the state budget",
+  "quote": "по согласованию с Президентом Республики утверждает единую систему финансирования и оплаты труда"
+ },
+ {
+  "constitution": "k95",
+  "article": "66",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "perform other functions given by the Constitution, laws and acts of the President",
+  "quote": "выполняет иные функции, возложенные на него Конституцией, законами и актами Президента"
+ },
+ {
+  "constitution": "k95",
+  "article": "67",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "organise and direct the work of the Government",
+  "quote": "организует и руководит деятельностью Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "67",
+  "holder": "Prime Minister",
+  "modality": "must",
+  "kind": "duty",
+  "action": "be personally responsible for the Government's work",
+  "quote": "персонально отвечает за его работу"
+ },
+ {
+  "constitution": "k95",
+  "article": "67",
+  "holder": "Prime Minister",
+  "modality": "must",
+  "kind": "duty",
+  "action": "present the Government Programme to Parliament within a month of appointment, and again within two months if it is rejected",
+  "quote": "в течение месяца после своего назначения представляет Парламенту доклад о Программе Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "67",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "sign resolutions of the Government",
+  "quote": "3) подписывает постановления Правительства;"
+ },
+ {
+  "constitution": "k95",
+  "article": "67",
+  "holder": "Prime Minister",
+  "modality": "must",
+  "kind": "duty",
+  "action": "report to the President on the main lines of the Government's work and all its key decisions",
+  "quote": "докладывает Президенту об основных направлениях деятельности Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "67",
+  "holder": "Prime Minister",
+  "modality": "must",
+  "kind": "duty",
+  "action": "report to the President and Parliament on the main lines of the Government's work and all its key decisions",
+  "quote": "докладывает Президенту и Парламенту об основных направлениях деятельности Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "67",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "perform other functions of organising and directing the Government",
+  "quote": "выполняет другие функции, связанные с организацией и руководством деятельностью Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "68",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "members are collectively responsible for Government decisions unless they promptly declared disagreement",
+  "quote": "Члены Правительства коллегиально ответственны за решения, принимаемые Правительством"
+ },
+ {
+  "constitution": "k95",
+  "article": "68",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "members decide independently within their competence",
+  "quote": "Члены Правительства самостоятельны в принятии решений в пределах своей компетенции"
+ },
+ {
+  "constitution": "k95",
+  "article": "68",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "members are personally responsible to the Prime Minister for the work of the bodies under them",
+  "quote": "несут персональную ответственность перед Премьер-Министром Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "68",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "a member who disagrees with or does not carry out the Government's policy must resign or be dismissed",
+  "quote": "Член Правительства, не согласный с проводимой Правительством политикой или не проводящий ее, подает в отставку"
+ },
+ {
+  "constitution": "k95",
+  "article": "68",
+  "holder": "Government",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "members may not be deputies of a representative body, hold other paid posts except teaching, research or creative work, run a business or sit on a commercial board",
+  "quote": "Члены Правительства не вправе быть депутатами представительного органа"
+ },
+ {
+  "constitution": "k95",
+  "article": "68",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "limit",
+  "action": "exception: members may hold such posts when it is part of their official duties under law",
+  "quote": "за исключением случаев, когда это является их должностными обязанностями в соответствии с законодательством"
+ },
+ {
+  "constitution": "k95",
+  "article": "69",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue resolutions within its competence, binding throughout the Republic",
+  "quote": "Правительство Республики Казахстан по вопросам своей компетенции издает постановления"
+ },
+ {
+  "constitution": "k95",
+  "article": "69",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue orders binding throughout the Republic",
+  "quote": "Премьер-Министр Республики издает распоряжения"
+ },
+ {
+  "constitution": "k95",
+  "article": "69",
+  "holder": "Government",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "resolutions must not contradict the Constitution, legislative acts, or decrees and orders of the President",
+  "quote": "Постановления Правительства и распоряжения Премьер-Министра не должны противоречить Конституции"
+ },
+ {
+  "constitution": "k95",
+  "article": "69",
+  "holder": "Prime Minister",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "orders must not contradict the Constitution, legislative acts, or decrees and orders of the President",
+  "quote": "Постановления Правительства и распоряжения Премьер-Министра не должны противоречить Конституции"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "resign before a newly elected President",
+  "quote": "Правительство слагает свои полномочия перед вновь избранным Президентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "resign before a newly elected Mazhilis",
+  "quote": "Правительство слагает свои полномочия перед вновь избранным Мажилисом"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "Prime Minister",
+  "modality": "must",
+  "kind": "duty",
+  "action": "put the question of confidence in the Government before a newly elected Mazhilis",
+  "quote": "Перед вновь избранным Мажилисом Парламента Премьер-Министр Республики ставит вопрос о доверии Правительству"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "decide that the Government does not continue even after the new Mazhilis expresses confidence",
+  "quote": "если иное не будет решено Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Government or any member may tender resignation to the President",
+  "quote": "Правительство и любой его член вправе заявить Президенту Республики о своей отставке"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "tender resignation after Parliament votes no confidence",
+  "quote": "Правительство заявляет Президенту Республики об отставке в случае выражения Парламентом вотума недоверия"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "tender resignation after the Mazhilis or Parliament votes no confidence",
+  "quote": "в случае выражения Мажилисом Парламента или Парламентом вотума недоверия"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "accept or reject the resignation of the Government or a member, deciding within ten days",
+  "quote": "Президент Республики в десятидневный срок рассматривает вопрос о принятии или отклонении отставки"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "on rejecting a resignation, instruct the Government or member to continue their duties",
+  "quote": "При отклонении отставки Правительства или его члена Президент поручает ему дальнейшее осуществление его обязанностей"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "dissolve Parliament after rejecting a Government resignation tendered over a no-confidence vote",
+  "quote": "Президент вправе распустить Парламент"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "on own initiative, end the powers of the Government",
+  "quote": "Президент Республики вправе по собственной инициативе принять решение о прекращении полномочий Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "70",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "on own initiative, dismiss any member of the Government",
+  "quote": "освободить от должности любого его члена"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "right",
+  "action": "former Presidents are life members of the Constitutional Council by right",
+  "quote": "Пожизненными членами Конституционного Совета являются по праву экс-Президенты Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the Chairman of the Constitutional Council",
+  "quote": "Председатель Конституционного Совета назначается Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Chairman's vote decides a tie",
+  "quote": "в случае разделения голосов поровну его голос является решающим"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint two members of the Constitutional Council",
+  "quote": "Два члена Конституционного Совета назначаются Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Chairmen of the Senate and the Mazhilis each appoint two members of the Constitutional Council",
+  "quote": "два - Председателем Сената и два - Председателем Мажилиса"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint two members of the Constitutional Council",
+  "quote": "по два члена Конституционного Совета назначаются соответственно Сенатом и Мажилисом"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint two members of the Constitutional Council",
+  "quote": "по два члена Конституционного Совета назначаются соответственно Сенатом и Мажилисом"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Constitutional Council",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "the Chairman and members may not hold a deputy's mandate or other paid posts except teaching, research or creative work, run a business or sit on a commercial board",
+  "quote": "члена Конституционного Совета несовместимы с депутатским мандатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not arrest, detain or prosecute the Chairman or members of the Constitutional Council during their term without Parliament's consent, except when caught in the act or for grave crimes",
+  "quote": "Председатель и члены Конституционного Совета в течение срока своих полномочий не могут быть арестованы"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the arrest or prosecution of members of the Constitutional Council or judges of the Constitutional Court",
+  "quote": "привлечены к уголовной ответственности без согласия Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Constitutional Court",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "no one may be appointed a judge of the Constitutional Court more than twice in a row",
+  "quote": "Одно и то же лицо не может быть назначено судьей Конституционного Суда более двух раз подряд"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Constitutional Court",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "no one may be appointed a judge of the Constitutional Court more than once",
+  "quote": "Одно и то же лицо не может быть назначено судьей Конституционного Суда более одного раза"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "with the Senate's consent, appoint the Chairman of the Constitutional Court",
+  "quote": "Председатель Конституционного Суда назначается Президентом Республики с согласия Сената"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint four judges of the Constitutional Court",
+  "quote": "Четверо судей Конституционного Суда назначаются Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint three judges of the Constitutional Court",
+  "quote": "по трое судей Конституционного Суда назначаются соответственно Сенатом и Мажилисом"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Mazhilis",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint three judges of the Constitutional Court",
+  "quote": "по трое судей Конституционного Суда назначаются соответственно Сенатом и Мажилисом"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the Deputy Chairman of the Constitutional Court from its judges on the Chairman's nomination",
+  "quote": "Заместитель Председателя Конституционного Суда назначается Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "Constitutional Court",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "judges may not hold a deputy's mandate or other paid posts except teaching, research or creative work, run a business or sit on a commercial board",
+  "quote": "Должность судьи Конституционного Суда несовместима с депутатским мандатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "71",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not arrest, detain or prosecute judges of the Constitutional Court during their term without Parliament's consent, except when caught in the act or for grave crimes",
+  "quote": "Судьи Конституционного Суда в течение срока своих полномочий не могут быть арестованы"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "apply to the Constitutional Council or Court on the matters of article 72(1)",
+  "quote": "по обращению Президента Республики Казахстан, Председателя Сената"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Chairmen of the Senate and the Mazhilis may apply to the Constitutional Council or Court on the matters of article 72(1)",
+  "quote": "Председателя Сената, Председателя Мажилиса"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "one fifth of all deputies may apply to the Constitutional Council or Court on the matters of article 72(1)",
+  "quote": "не менее одной пятой части от общего числа депутатов Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "apply to the Constitutional Council or Court on the matters of article 72(1)",
+  "quote": "от общего числа депутатов Парламента, Премьер-Министра"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, decide disputes over the correctness of presidential and parliamentary elections and republican referendums",
+  "quote": "решает в случае спора вопрос о правильности проведения выборов",
+  "context": "Конституционный Совет по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, review laws adopted by Parliament for conformity with the Constitution before the President signs them",
+  "quote": "рассматривает до подписания Президентом принятые Парламентом законы на их соответствие Конституции",
+  "context": "Конституционный Совет по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, review resolutions of Parliament and its chambers for conformity with the Constitution",
+  "quote": "рассматривает на соответствие Конституции Республики принятые Парламентом и его Палатами постановления",
+  "context": "Конституционный Совет по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, review international treaties for conformity with the Constitution before ratification",
+  "quote": "рассматривает до ратификации международные договоры Республики на соответствие их Конституции",
+  "context": "Конституционный Совет по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, give the official interpretation of the Constitution",
+  "quote": "дает официальное толкование норм Конституции",
+  "context": "Конституционный Совет по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, give opinions in the cases of article 47(1) and (2) on the President's removal or incapacity",
+  "quote": "дает заключения в случаях, предусмотренных пунктами 1 и 2 статьи 47 Конституции",
+  "context": "Конституционный Совет по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, decide disputes over the correctness of presidential and parliamentary elections and republican referendums",
+  "quote": "решает в случае спора вопрос о правильности проведения выборов",
+  "context": "Конституционный Суд по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, review laws adopted by Parliament for conformity with the Constitution before the President signs them",
+  "quote": "рассматривает до подписания Президентом принятые Парламентом законы на их соответствие Конституции",
+  "context": "Конституционный Суд по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, review resolutions of Parliament and its chambers for conformity with the Constitution",
+  "quote": "рассматривает на соответствие Конституции Республики принятые Парламентом и его Палатами постановления",
+  "context": "Конституционный Суд по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, review international treaties for conformity with the Constitution before ratification",
+  "quote": "рассматривает до ратификации международные договоры Республики на соответствие их Конституции",
+  "context": "Конституционный Суд по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, give the official interpretation of the Constitution",
+  "quote": "дает официальное толкование норм Конституции",
+  "context": "Конституционный Суд по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on application, give opinions in the cases of article 47(1) and (2) on the President's removal or incapacity",
+  "quote": "дает заключения в случаях, предусмотренных пунктами 1 и 2 статьи 47 Конституции",
+  "context": "Конституционный Суд по обращению"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "consider referrals from courts under article 78",
+  "quote": "Конституционный Совет рассматривает обращения судов"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "consider applications of the President under article 44(10-1)",
+  "quote": "Конституционный Совет рассматривает обращения Президента Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "consider referrals from courts under article 78",
+  "quote": "Совет рассматривает обращения Президента Республики в случаях, предусмотренных подпунктом 10-1) статьи 44 Конституции, а также обращения судов"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "consider applications of the President under article 44(10-1)",
+  "quote": "Конституционный Суд рассматривает обращения Президента Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "consider referrals from courts under article 78",
+  "quote": "Суд рассматривает обращения Президента Республики в случаях, предусмотренных подпунктом 10-1) статьи 44 Конституции, а также обращения судов"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on citizens' applications, review normative acts that directly affect their constitutional rights and freedoms",
+  "quote": "Конституционный Суд по обращениям граждан рассматривает на соответствие Конституции"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "apply to the Constitutional Court about normative acts that directly affect their constitutional rights and freedoms",
+  "quote": "Конституционный Суд по обращениям граждан рассматривает на соответствие Конституции"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on the Prosecutor General's application, review treaties before ratification, interpret the Constitution and review normative acts",
+  "quote": "Конституционный Суд по обращениям Генерального Прокурора Республики рассматривает"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "apply to the Constitutional Court on treaties, interpretation of the Constitution and conformity of normative acts",
+  "quote": "Конституционный Суд по обращениям Генерального Прокурора Республики рассматривает"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "on the Human Rights Commissioner's application, review normative acts affecting constitutional rights and freedoms",
+  "quote": "Конституционный Суд по обращениям Уполномоченного по правам человека рассматривает"
+ },
+ {
+  "constitution": "k95",
+  "article": "72",
+  "holder": "Human Rights Commissioner",
+  "modality": "may",
+  "kind": "power",
+  "action": "apply to the Constitutional Court about normative acts affecting constitutional rights and freedoms",
+  "quote": "Конституционный Суд по обращениям Уполномоченного по правам человека рассматривает"
+ },
+ {
+  "constitution": "k95",
+  "article": "73",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "while an election or referendum dispute is pending, the President's inauguration, registration of deputies or the referendum result are suspended",
+  "quote": "регистрация избранных депутатов Парламента либо подведение итогов республиканского референдума приостанавливаются"
+ },
+ {
+  "constitution": "k95",
+  "article": "73",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "while a law or treaty is under review, the time limits for signing or ratification are suspended",
+  "quote": "течение сроков подписания либо ратификации соответствующих актов приостанавливается"
+ },
+ {
+  "constitution": "k95",
+  "article": "73",
+  "holder": "Constitutional Council",
+  "modality": "must",
+  "kind": "duty",
+  "action": "decide within a month of receiving an application",
+  "quote": "Конституционный Совет выносит свое решение в течение месяца со дня поступления обращения"
+ },
+ {
+  "constitution": "k95",
+  "article": "73",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "require the Constitutional Council to decide an urgent matter within ten days",
+  "quote": "Этот срок по требованию Президента Республики может быть сокращен до десяти дней"
+ },
+ {
+  "constitution": "k95",
+  "article": "73",
+  "holder": "Constitutional Court",
+  "modality": "must",
+  "kind": "duty",
+  "action": "decide within the time limits set by constitutional law",
+  "quote": "Конституционный Суд выносит свое решение в сроки, установленные конституционным законом"
+ },
+ {
+  "constitution": "k95",
+  "article": "73",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "object to a decision of the Constitutional Council in whole or in part; if not overridden, the decision fails",
+  "quote": "На решение Конституционного Совета в целом или в его части могут быть внесены возражения Президента Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "73",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "override the President's objections by two thirds of all members",
+  "quote": "которые преодолеваются двумя третями голосов от общего числа членов Конституционного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "President",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not sign laws found unconstitutional",
+  "quote": "не могут быть подписаны либо, соответственно, ратифицированы"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not ratify international treaties found unconstitutional",
+  "quote": "не могут быть подписаны либо, соответственно, ратифицированы"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "laws and normative acts found to infringe constitutional rights and freedoms are repealed and may not be applied",
+  "quote": "Законы и иные нормативные правовые акты, признанные ущемляющими"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "laws and normative acts found unconstitutional are repealed and may not be applied",
+  "quote": "Законы и иные нормативные правовые акты, признанные неконституционными"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "laws and other legal acts found unconstitutional are repealed and may not be applied",
+  "quote": "Законы и иные правовые акты, признанные неконституционными"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "laws and other legal acts or their provisions found unconstitutional are repealed and may not be applied from the day of the Court's decision or a date it sets",
+  "quote": "Законы и иные правовые акты, их отдельные положения, признанные неконституционными"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "set the date from which acts it finds unconstitutional stop applying",
+  "quote": "со дня принятия Конституционным Судом решения или с даты, им установленной"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue decisions that take effect on adoption, bind everyone throughout the Republic, are final and not subject to appeal",
+  "quote": "Решения Конституционного Совета вступают в силу со дня их принятия"
+ },
+ {
+  "constitution": "k95",
+  "article": "74",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue decisions that take effect on adoption, bind everyone throughout the Republic, are final and not subject to appeal",
+  "quote": "Решения Конституционного Суда вступают в силу со дня их принятия"
+ },
+ {
+  "constitution": "k95",
+  "article": "75",
+  "holder": "Courts",
+  "modality": "may",
+  "kind": "power",
+  "action": "only courts administer justice",
+  "quote": "Правосудие в Республике Казахстан осуществляется только судом"
+ },
+ {
+  "constitution": "k95",
+  "article": "75",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "in cases set by law, hold criminal trials with jurors",
+  "quote": "уголовное судопроизводство осуществляется с участием присяжных заседателей"
+ },
+ {
+  "constitution": "k95",
+  "article": "75",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not create special or extraordinary courts under any name",
+  "quote": "Учреждение специальных и чрезвычайных судов под каким-либо названием не допускается"
+ },
+ {
+  "constitution": "k95",
+  "article": "76",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "exercise judicial power in the name of the Republic to protect rights, freedoms and lawful interests and ensure execution of the Constitution, laws and treaties",
+  "quote": "Судебная власть осуществляется от имени Республики Казахстан и имеет своим назначением защиту прав"
+ },
+ {
+  "constitution": "k95",
+  "article": "76",
+  "holder": "Courts",
+  "modality": "may",
+  "kind": "power",
+  "action": "judicial power extends to all cases and disputes arising under the Constitution, laws, other normative acts and treaties",
+  "quote": "Судебная власть распространяется на все дела и споры"
+ },
+ {
+  "constitution": "k95",
+  "article": "76",
+  "holder": "Courts",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue judgments, sentences and rulings binding throughout the Republic",
+  "quote": "Решения, приговоры и иные постановления судов имеют обязательную силу на всей территории Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "judges are independent in administering justice and obey only the Constitution and the law",
+  "quote": "независим и подчиняется только Конституции и закону"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "no one may interfere with the courts' administration of justice; interference is punishable by law",
+  "quote": "Какое-либо вмешательство в деятельность суда по отправлению правосудия недопустимо"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "judges do not answer to anyone for particular cases",
+  "quote": "По конкретным делам судьи не подотчетны"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "judges must apply the principles listed in article 77(3)",
+  "quote": "При применении закона судья должен руководствоваться следующими принципами"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Everyone",
+  "modality": "may",
+  "kind": "right",
+  "action": "be presumed innocent until found guilty by a final court sentence",
+  "quote": "лицо считается невиновным в совершении преступления, пока его виновность не будет признана"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Everyone",
+  "modality": "may",
+  "kind": "right",
+  "action": "not be held criminally or administratively liable twice for the same offence",
+  "quote": "никто не может быть подвергнут повторно уголовной или административной ответственности за одно и то же правонарушение"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Everyone",
+  "modality": "may",
+  "kind": "right",
+  "action": "not have the court that the law assigns to one's case changed without consent",
+  "quote": "никому не может быть без его согласия изменена подсудность"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Everyone",
+  "modality": "may",
+  "kind": "right",
+  "action": "be heard in court",
+  "quote": "в суде каждый имеет право быть выслушанным"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Everyone",
+  "modality": "may",
+  "kind": "right",
+  "action": "laws creating or increasing liability, imposing new duties on citizens or worsening their position do not apply retroactively",
+  "quote": "возлагающие новые обязанности на граждан или ухудшающие их положение, обратной силы не имеют"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "apply the new law if liability for an offence was abolished or reduced after it was committed",
+  "quote": "Если после совершения правонарушения ответственность за него законом отменена или смягчена, применяется новый закон"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Everyone",
+  "modality": "may",
+  "kind": "right",
+  "action": "an accused person need not prove innocence",
+  "quote": "обвиняемый не обязан доказывать свою невиновность"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Everyone",
+  "modality": "may",
+  "kind": "right",
+  "action": "refuse to testify against oneself, one's spouse or close relatives",
+  "quote": "никто не обязан давать показания против самого себя"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "right",
+  "action": "clergy need not testify against those who confided in them at confession",
+  "quote": "Священнослужители не обязаны свидетельствовать против доверившихся им на исповеди"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "interpret any doubt about guilt in favour of the accused",
+  "quote": "любые сомнения в виновности лица толкуются в пользу обвиняемого"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Courts",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not rely on evidence obtained unlawfully",
+  "quote": "не имеют юридической силы доказательства, полученные незаконным способом"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Courts",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not convict anyone on their own confession alone",
+  "quote": "Никто не может быть осужден лишь на основе его собственного признания"
+ },
+ {
+  "constitution": "k95",
+  "article": "77",
+  "holder": "Courts",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not apply criminal law by analogy",
+  "quote": "применение уголовного закона по аналогии не допускается"
+ },
+ {
+  "constitution": "k95",
+  "article": "78",
+  "holder": "Courts",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not apply laws or normative acts that infringe constitutional rights and freedoms",
+  "quote": "Суды не вправе применять законы и иные нормативные правовые акты"
+ },
+ {
+  "constitution": "k95",
+  "article": "78",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "suspend proceedings and refer to the Constitutional Council a law that seems to infringe constitutional rights",
+  "quote": "обратиться в Конституционный Совет с представлением о признании этого акта неконституционным"
+ },
+ {
+  "constitution": "k95",
+  "article": "78",
+  "holder": "Courts",
+  "modality": "must",
+  "kind": "duty",
+  "action": "suspend proceedings and refer to the Constitutional Court a law that seems to infringe constitutional rights",
+  "quote": "обратиться в Конституционный Суд с представлением о признании этого акта неконституционным"
+ },
+ {
+  "constitution": "k95",
+  "article": "79",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may end or suspend a judge's powers only on grounds set by law",
+  "quote": "Полномочия судьи могут быть прекращены или приостановлены исключительно по основаниям, установленным законом"
+ },
+ {
+  "constitution": "k95",
+  "article": "79",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not arrest, detain or prosecute a judge without the consent required by article 79(2), except when caught in the act or for grave crimes",
+  "quote": "Судья не может быть арестован, подвергнут приводу"
+ },
+ {
+  "constitution": "k95",
+  "article": "79",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent, on the opinion of the Supreme Judicial Council, to the arrest or prosecution of a judge",
+  "quote": "без согласия Президента Республики Казахстан, основанного на заключении Высшего Судебного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "79",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "become a judge if aged 25 with a law degree, two years of legal work and a passed qualification exam",
+  "quote": "Судьями могут быть граждане Республики, достигшие двадцати пяти лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "79",
+  "holder": "Courts",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "judges may not hold a deputy's mandate or other paid posts except teaching, research or creative work, run a business or sit on a commercial board",
+  "quote": "Должность судьи несовместима с депутатским мандатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "80",
+  "holder": "State",
+  "modality": "must",
+  "kind": "duty",
+  "action": "fund the courts and house judges from the republican budget, enough for full and independent justice",
+  "quote": "Финансирование судов, обеспечение судей жильем производится за счет средств республиканского бюджета"
+ },
+ {
+  "constitution": "k95",
+  "article": "81",
+  "holder": "Supreme Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "act as the highest court for civil, criminal and other cases",
+  "quote": "является высшим судебным органом по гражданским, уголовным и иным делам"
+ },
+ {
+  "constitution": "k95",
+  "article": "81",
+  "holder": "Supreme Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "supervise the work of lower courts in procedural forms set by law",
+  "quote": "осуществляет в предусмотренных законом процессуальных формах надзор за их деятельностью"
+ },
+ {
+  "constitution": "k95",
+  "article": "81",
+  "holder": "Supreme Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "hear cases within its jurisdiction in cases set by law",
+  "quote": "в предусмотренных законом случаях рассматривает отнесенные к его подсудности судебные дела"
+ },
+ {
+  "constitution": "k95",
+  "article": "81",
+  "holder": "Supreme Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "give explanations on questions of judicial practice",
+  "quote": "дает разъяснения по вопросам судебной практики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "nominate the Chairman and judges of the Supreme Court to the Senate on the recommendation of the Supreme Judicial Council",
+  "quote": "избираются Сенатом по представлению Президента Республики, основанному на рекомендации Высшего Судебного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "elect the Chairman and judges of the Supreme Court on the President's nomination",
+  "quote": "избираются Сенатом по представлению Президента Республики, основанному на рекомендации Высшего Судебного Совета"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the chairs, collegium chairs and judges of regional courts on the recommendation of the Supreme Judicial Council",
+  "quote": "председатели коллегий и судьи областных и приравненных к ним судов назначаются на должность Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the chairs and judges of other courts on the Minister of Justice's nomination based on the Qualification Collegium's recommendation",
+  "quote": "Председатели и судьи других судов Республики назначаются на должность Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the chairs and judges of local and other courts on the recommendation of the Supreme Judicial Council",
+  "quote": "Председатели и судьи местных и других судов назначаются на должности Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "head the Supreme Judicial Council",
+  "quote": "Высший Судебный Совет возглавляется Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint members of the Supreme Judicial Council",
+  "quote": "депутатов Сената, судей и других лиц, назначаемых Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the Chairman of the Supreme Judicial Council",
+  "quote": "возглавляется Председателем, назначаемым Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the Chairman and members of the Supreme Judicial Council",
+  "quote": "Высший Судебный Совет состоит из Председателя и других лиц, назначаемых Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "82",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "with the Senate's consent, appoint the Chairman of the Supreme Judicial Council",
+  "quote": "Председатель Высшего Судебного Совета назначается Президентом Республики с согласия Сената"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise highest supervision over exact and uniform application of laws, presidential decrees and other normative acts, and over the legality of investigations and enforcement",
+  "quote": "осуществляет высший надзор за точным и единообразным применением законов"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise highest supervision over legality within limits and forms set by law",
+  "quote": "высший надзор за соблюдением законности на территории Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "take measures to detect and remove any violation of legality",
+  "quote": "принимает меры по выявлению и устранению любых нарушений законности"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "protest laws and other legal acts that contradict the Constitution and laws",
+  "quote": "опротестовывает законы и другие правовые акты, противоречащие Конституции"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "represent the interests of the state in court",
+  "quote": "представляет интересы государства в суде"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "carry out criminal prosecution in cases, order and limits set by law",
+  "quote": "в пределах, установленных законом, осуществляет уголовное преследование"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "carry out criminal prosecution on behalf of the state",
+  "quote": "от имени государства осуществляет уголовное преследование"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise its powers independently of other state bodies and officials",
+  "quote": "Она осуществляет свои полномочия независимо от других государственных органов"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "Prosecutor",
+  "modality": "must",
+  "kind": "duty",
+  "action": "be accountable only to the President",
+  "quote": "подотчетна лишь Президенту Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "83",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not arrest, detain or prosecute the Prosecutor General during the term without the Senate's consent, except when caught in the act or for grave crimes",
+  "quote": "в течение срока своих полномочий не может быть арестован"
+ },
+ {
+  "constitution": "k95",
+  "article": "83-1",
+  "holder": "Human Rights Commissioner",
+  "modality": "may",
+  "kind": "power",
+  "action": "help restore violated human and civil rights and freedoms",
+  "quote": "содействует восстановлению нарушенных прав и свобод человека и гражданина"
+ },
+ {
+  "constitution": "k95",
+  "article": "83-1",
+  "holder": "Human Rights Commissioner",
+  "modality": "may",
+  "kind": "power",
+  "action": "promote human and civil rights and freedoms",
+  "quote": "способствует продвижению прав и свобод человека и гражданина"
+ },
+ {
+  "constitution": "k95",
+  "article": "83-1",
+  "holder": "Human Rights Commissioner",
+  "modality": "may",
+  "kind": "power",
+  "action": "act independently, not accountable to state bodies or officials",
+  "quote": "Уполномоченный по правам человека независим и неподотчетен государственным органам"
+ },
+ {
+  "constitution": "k95",
+  "article": "83-1",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not arrest, detain or prosecute the Human Rights Commissioner during the term without the Senate's consent, except when caught in the act or for grave crimes",
+  "quote": "Уполномоченный по правам человека в течение срока своих полномочий не может быть арестован"
+ },
+ {
+  "constitution": "k95",
+  "article": "84",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "inquiry and preliminary investigation of criminal cases are done by special bodies separate from courts and prosecutors",
+  "quote": "Дознание и предварительное расследование по уголовным делам осуществляются специальными органами"
+ },
+ {
+  "constitution": "k95",
+  "article": "85",
+  "holder": "Maslikhats",
+  "modality": "must",
+  "kind": "duty",
+  "action": "local representative and executive bodies carry out local state administration and are responsible for affairs in their territory",
+  "quote": "которые ответственны за состояние дел на соответствующей территории"
+ },
+ {
+  "constitution": "k95",
+  "article": "85",
+  "holder": "Akims",
+  "modality": "must",
+  "kind": "duty",
+  "action": "local representative and executive bodies carry out local state administration and are responsible for affairs in their territory",
+  "quote": "которые ответственны за состояние дел на соответствующей территории"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "express the will of the local population, decide the measures to carry it out and oversee them",
+  "quote": "определяют меры, необходимые для ее реализации, контролируют их осуществление"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "elect maslikhats by universal, equal and direct suffrage by secret ballot",
+  "quote": "Маслихаты избираются населением на основе всеобщего, равного, прямого избирательного права"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "be elected to a maslikhat at age 20",
+  "quote": "Депутатом маслихата может быть избран гражданин Республики Казахстан, достигший двадцати лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Citizens",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may be a deputy of only one maslikhat",
+  "quote": "Гражданин Республики может быть депутатом только одного маслихата"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "approve local development plans and programmes, the local budget and reports on their execution",
+  "quote": "утверждение планов, экономических и социальных программ развития территории, местного бюджета"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "decide local administrative-territorial questions assigned to them",
+  "quote": "решение отнесенных к их ведению вопросов местного административно-территориального устройства"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "consider reports of heads of local executive bodies",
+  "quote": "рассмотрение отчетов руководителей местных исполнительных органов"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "form standing commissions and other working bodies and organise their work",
+  "quote": "образование постоянных комиссий и иных рабочих органов маслихата"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise other powers to secure citizens' rights and lawful interests under the law",
+  "quote": "осуществление в соответствии с законодательством Республики иных полномочий по обеспечению прав"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Senate",
+  "modality": "may",
+  "kind": "power",
+  "action": "end the powers of a maslikhat early on grounds and in the order set by law",
+  "quote": "Полномочия маслихата прекращаются досрочно Сенатом"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "end the powers of a maslikhat early",
+  "quote": "прекращаются досрочно Президентом Республики, а также"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "after consulting the Prime Minister and the chamber chairs, end the powers of a maslikhat early",
+  "quote": "прекращаются досрочно Президентом Республики после консультаций"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "dissolve itself",
+  "quote": "а также в случае принятия решения о самороспуске"
+ },
+ {
+  "constitution": "k95",
+  "article": "86",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "dissolve itself",
+  "quote": "в случае принятия маслихатом решения о самороспуске"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Akims",
+  "modality": "must",
+  "kind": "duty",
+  "action": "local executive bodies carry out national executive policy together with local development needs",
+  "quote": "обеспечивают проведение общегосударственной политики исполнительной власти"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "draft local development plans and programmes and the local budget and ensure their execution",
+  "quote": "разработка планов, экономических и социальных программ развития территории, местного бюджета и обеспечение их исполнения"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint and dismiss heads of local executive bodies and organise their work",
+  "quote": "назначение на должность и освобождение от должности руководителей местных исполнительных органов"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "exercise other powers of local state administration given by law",
+  "quote": "осуществление в интересах местного государственного управления иных полномочий"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "head the local executive body as representative of the President and the Government",
+  "quote": "Местный исполнительный орган возглавляет аким соответствующей административно-территориальной единицы"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint akims of regions, cities of republican significance and the capital on the Prime Minister's nomination",
+  "quote": "назначаются на должность Президентом Республики по представлению Премьер-Министра"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Prime Minister",
+  "modality": "may",
+  "kind": "power",
+  "action": "nominate akims of regions, cities of republican significance and the capital",
+  "quote": "назначаются на должность Президентом Республики по представлению Премьер-Министра"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint akims of regions, cities of republican significance and the capital with the consent of the maslikhats",
+  "quote": "назначаются на должность Президентом Республики с согласия маслихатов"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to the appointment of akims of regions, cities of republican significance and the capital",
+  "quote": "назначаются на должность Президентом Республики с согласия маслихатов"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint akims of regions, cities of republican significance and the capital with the consent of the local maslikhat deputies",
+  "quote": "назначаются на должность Президентом Республики с согласия депутатов маслихатов"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "deputies vote on at least two candidates; the one with most votes gets consent for appointment as akim",
+  "quote": "назначаются на должность Президентом Республики с согласия депутатов маслихатов"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "propose at least two candidates for each akim post put to the maslikhat deputies",
+  "quote": "Президент Республики предлагает не менее двух кандидатур"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "higher akims appoint akims of other administrative-territorial units",
+  "quote": "назначаются вышестоящими по отношению к ним акимами"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "set the order for appointing or electing akims of other administrative-territorial units",
+  "quote": "назначаются или избираются на должность в порядке, определяемом Президентом Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "dismiss any akim at own discretion",
+  "quote": "Президент Республики вправе по своему усмотрению освобождать акимов от должностей"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "dismiss akims of regions, cities of republican significance and the capital at own discretion",
+  "quote": "вправе по своему усмотрению освобождать от должностей акимов областей"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "by two thirds of all deputies, express no confidence in an akim and ask the President or the higher akim to dismiss the akim",
+  "quote": "Маслихат вправе двумя третями голосов от общего числа его депутатов выразить недоверие акиму"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "on the initiative of one fifth of deputies, by a majority of all deputies, express no confidence in an akim and ask the President or the higher akim to dismiss the akim",
+  "quote": "маслихат большинством голосов от общего числа его депутатов вправе выразить недоверие акиму"
+ },
+ {
+  "constitution": "k95",
+  "article": "87",
+  "holder": "Akims",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "the powers of akims of regions, cities of republican significance and the capital end when a newly elected President takes office",
+  "quote": "Полномочия акимов областей, городов республиканского значения и столицы прекращаются при вступлении в должность вновь избранного Президента"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "Maslikhats",
+  "modality": "may",
+  "kind": "power",
+  "action": "adopt decisions on matters within their competence, binding in their territory",
+  "quote": "Маслихаты принимают по вопросам своей компетенции решения"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "issue decisions and orders binding in their territory",
+  "quote": "а акимы - решения и распоряжения, обязательные для исполнения"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "give the positive opinion without which draft maslikhat decisions cutting local revenue or raising spending may not be introduced",
+  "quote": "могут быть внесены на рассмотрение лишь при наличии положительного заключения акима"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "Courts",
+  "modality": "may",
+  "kind": "power",
+  "action": "cancel maslikhat decisions that do not conform to the Constitution and legislation",
+  "quote": "Решения маслихатов, не соответствующие Конституции и законодательству Республики Казахстан, могут быть отменены в судебном порядке"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "cancel decisions and orders of akims",
+  "quote": "могут быть отменены, соответственно, Президентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "cancel decisions and orders of akims",
+  "quote": "Правительством Республики Казахстан либо вышестоящим акимом"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "Akims",
+  "modality": "may",
+  "kind": "power",
+  "action": "higher akims may cancel decisions and orders of lower akims",
+  "quote": "Правительством Республики Казахстан либо вышестоящим акимом"
+ },
+ {
+  "constitution": "k95",
+  "article": "88",
+  "holder": "Courts",
+  "modality": "may",
+  "kind": "power",
+  "action": "cancel decisions and orders of akims",
+  "quote": "либо вышестоящим акимом, а также в судебном порядке"
+ },
+ {
+  "constitution": "k95",
+  "article": "89",
+  "holder": "Local self-government",
+  "modality": "may",
+  "kind": "power",
+  "action": "the population decides questions of local importance on its own through local self-government",
+  "quote": "обеспечивающее самостоятельное решение населением вопросов местного значения"
+ },
+ {
+  "constitution": "k95",
+  "article": "89",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "exercise local self-government directly through elections and through elected and other bodies",
+  "quote": "Местное самоуправление осуществляется населением непосредственно путем выборов"
+ },
+ {
+  "constitution": "k95",
+  "article": "89",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "exercise local self-government directly and through maslikhats and other bodies",
+  "quote": "Местное самоуправление осуществляется населением непосредственно, а также через маслихаты"
+ },
+ {
+  "constitution": "k95",
+  "article": "89",
+  "holder": "Local self-government",
+  "modality": "may",
+  "kind": "power",
+  "action": "state functions may be delegated to local self-government bodies by law",
+  "quote": "Органам местного самоуправления в соответствии с законом может делегироваться осуществление государственных функций"
+ },
+ {
+  "constitution": "k95",
+  "article": "89",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "set the organisation and activity of local self-government bodies themselves within the limits of the law",
+  "quote": "определяется самими гражданами в пределах, установленных законом"
+ },
+ {
+  "constitution": "k95",
+  "article": "89",
+  "holder": "State",
+  "modality": "must",
+  "kind": "duty",
+  "action": "guarantee the independence of local self-government bodies within their legal powers",
+  "quote": "Гарантируется самостоятельность органов местного самоуправления в пределах их полномочий"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "decide to hold a republican referendum on amendments to the Constitution",
+  "quote": "могут быть внесены республиканским референдумом, проводимым по решению Президента Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "propose to the President a referendum on amendments to the Constitution",
+  "quote": "по собственной инициативе, предложению Парламента или Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "propose to the President a referendum on amendments to the Constitution",
+  "quote": "по собственной инициативе, предложению Парламента или Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "send a draft amendment to Parliament instead of a referendum",
+  "quote": "если Президент решит передать его на рассмотрение Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "if the President rejects its proposal for a referendum, adopt the amendment as a law by four fifths of each chamber",
+  "quote": "Парламент вправе большинством не менее четырех пятых голосов от общего числа депутатов каждой из Палат Парламента принять закон"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "sign such a law or put it to a republican referendum",
+  "quote": "В таком случае Президент Республики подписывает этот закон или выносит его на республиканский референдум"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "adopt amendments at a referendum by more than half of those voting, with turnout over half",
+  "quote": "считаются принятыми, если за них проголосовало более половины граждан, принявших участие в голосовании."
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "Citizens",
+  "modality": "may",
+  "kind": "right",
+  "action": "adopt amendments at a referendum by more than half of those voting in at least two thirds of regions, cities of republican significance and the capital",
+  "quote": "не менее чем в двух третях областей, городов республиканского значения и столицы"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not change the unitary state, its territorial integrity or form of government",
+  "quote": "унитарность и территориальная целостность государства, форма правления Республики не могут быть изменены"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not change independence, the unitary state, territorial integrity or form of government",
+  "quote": "Установленные Конституцией независимость государства, унитарность и территориальная целостность Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not change the fundamental principles laid down by the First President, Elbasy, or his status",
+  "quote": "заложенные Основателем независимого Казахстана, Первым Президентом Республики Казахстан – Елбасы, и его статус"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not change the fundamental principles of the Republic's activity",
+  "quote": "форма ее правления, основополагающие принципы деятельности Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "may not change the seven-year presidential term or the rule that no one is elected President more than once",
+  "quote": "положения о том, что Президент Республики избирается сроком на семь лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "give the opinion, required before a referendum or Parliament takes up amendments, that they respect article 91(2)",
+  "quote": "при наличии заключения Конституционного Совета об их соответствии"
+ },
+ {
+  "constitution": "k95",
+  "article": "91",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "give the opinion, required before a referendum or Parliament takes up amendments, that they respect article 91(2)",
+  "quote": "при наличии заключения Конституционного Суда об их соответствии"
+ },
+ {
+  "constitution": "k95",
+  "article": "92",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "adopt the constitutional laws within a year of the Constitution's entry into force",
+  "quote": "Конституционные законы должны быть приняты в течение года со дня вступления Конституции в силу"
+ },
+ {
+  "constitution": "k95",
+  "article": "92",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "adopt the other laws named in the Constitution in the order and time it sets, within two years",
+  "quote": "Иные названные в Конституции законы должны быть приняты в порядке и сроки, определяемые Парламентом"
+ },
+ {
+  "constitution": "k95",
+  "article": "92",
+  "holder": "State",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "presidential decrees with force of law issued under the 1993 delegation may be changed or repealed only as laws are",
+  "quote": "могут быть изменены, дополнены или отменены лишь в порядке, предусмотренном для изменения"
+ },
+ {
+  "constitution": "k95",
+  "article": "92",
+  "holder": "Parliament",
+  "modality": "must_not",
+  "kind": "limit",
+  "action": "certain presidential decrees issued under the 1993 delegation are not subject to Parliament's approval",
+  "quote": "не подлежат утверждению Парламентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "92",
+  "holder": "State",
+  "modality": "must",
+  "kind": "duty",
+  "action": "bring existing legislation into line with the Constitution within two years",
+  "quote": "в течение двух лет со дня принятия Конституции должно быть приведено в соответствие с нею"
+ },
+ {
+  "constitution": "k95",
+  "article": "93",
+  "holder": "Government",
+  "modality": "must",
+  "kind": "duty",
+  "action": "create all conditions for all citizens to learn the state language freely and at no cost",
+  "quote": "обязаны создать все необходимые организационные, материальные и технические условия"
+ },
+ {
+  "constitution": "k95",
+  "article": "93",
+  "holder": "Maslikhats",
+  "modality": "must",
+  "kind": "duty",
+  "action": "create all conditions for all citizens to learn the state language freely and at no cost",
+  "quote": "обязаны создать все необходимые организационные, материальные и технические условия"
+ },
+ {
+  "constitution": "k95",
+  "article": "93",
+  "holder": "Akims",
+  "modality": "must",
+  "kind": "duty",
+  "action": "create all conditions for all citizens to learn the state language freely and at no cost",
+  "quote": "обязаны создать все необходимые организационные, материальные и технические условия"
+ },
+ {
+  "constitution": "k95",
+  "article": "94",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "the President elected under earlier law takes the powers this Constitution gives and holds them for the term set by the referendum of 29 April 1995",
+  "quote": "приобретает установленные ею полномочия Президента Республики Казахстан"
+ },
+ {
+  "constitution": "k95",
+  "article": "94",
+  "holder": "Parliament",
+  "modality": "may",
+  "kind": "power",
+  "action": "with the President's consent, shorten the President's current term by a joint resolution adopted by a majority of each chamber",
+  "quote": "настоящий срок полномочий Президента Республики может быть сокращен постановлением Парламента"
+ },
+ {
+  "constitution": "k95",
+  "article": "94",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "consent to shortening the current presidential term",
+  "quote": "С согласия Президента Республики Казахстан настоящий срок полномочий"
+ },
+ {
+  "constitution": "k95",
+  "article": "94",
+  "holder": "Mazhilis",
+  "modality": "must",
+  "kind": "duty",
+  "action": "if the term is shortened, call presidential elections within one month",
+  "quote": "В таком случае Мажилис Парламента в течение одного месяца назначает выборы Президента"
+ },
+ {
+  "constitution": "k95",
+  "article": "94",
+  "holder": "President",
+  "modality": "must",
+  "kind": "duty",
+  "action": "the President elected at such elections takes the oath within one month of the results",
+  "quote": "приносит присягу в течение одного месяца со дня опубликования итогов выборов"
+ },
+ {
+  "constitution": "k95",
+  "article": "94",
+  "holder": "Vice-President",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Vice-President elected under earlier law keeps the powers until the term expires",
+  "quote": "сохраняет свои полномочия до истечения срока, на который он был избран"
+ },
+ {
+  "constitution": "k95",
+  "article": "94-1",
+  "holder": "President",
+  "modality": "must",
+  "kind": "limit",
+  "action": "the five-year term of article 41(1) applies only from the President elected after the seven-year term of the 2005 election ends",
+  "quote": "применяется к лицу, которое будет избрано Президентом Республики по итогам президентских выборов"
+ },
+ {
+  "constitution": "k95",
+  "article": "94-2",
+  "holder": "President",
+  "modality": "must",
+  "kind": "limit",
+  "action": "the re-election limit of article 42(5) applies to persons elected President at elections held after this norm took effect",
+  "quote": "Положение пункта 5 статьи 42 Конституции применяется к лицам, избранным Президентом Республики"
+ },
+ {
+  "constitution": "k95",
+  "article": "96",
+  "holder": "Government",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Cabinet of Ministers takes on the rights, duties and responsibility of the Government",
+  "quote": "приобретает установленные ею права, обязанности и ответственность Правительства"
+ },
+ {
+  "constitution": "k95",
+  "article": "97",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "for the first Constitutional Council, appoint one member for three years and one for six years",
+  "quote": "Президент Республики, Председатель Сената Парламента и Председатель Мажилиса Парламента назначают"
+ },
+ {
+  "constitution": "k95",
+  "article": "97",
+  "holder": "Other",
+  "modality": "may",
+  "kind": "power",
+  "action": "for the first Constitutional Council, the Chairmen of the Senate and the Mazhilis each appoint one member for three years and one for six years",
+  "quote": "Председатель Сената Парламента и Председатель Мажилиса Парламента назначают по одному из членов"
+ },
+ {
+  "constitution": "k95",
+  "article": "97",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "appoint the Chairman of the first Constitutional Council for six years",
+  "quote": "Председатель Конституционного Совета назначается Президентом Республики сроком на шесть лет"
+ },
+ {
+  "constitution": "k95",
+  "article": "98",
+  "holder": "Courts",
+  "modality": "may",
+  "kind": "power",
+  "action": "existing justice and investigation bodies keep their powers until the bodies the Constitution provides are formed",
+  "quote": "До их образования действующие органы правосудия и следствия сохраняют свои полномочия"
+ },
+ {
+  "constitution": "k95",
+  "article": "98",
+  "holder": "Courts",
+  "modality": "may",
+  "kind": "power",
+  "action": "judges of the Supreme Court, the Supreme Arbitration Court and local courts keep their powers until the new courts are formed",
+  "quote": "Высшего Арбитражного Суда, местных судов Республики Казахстан сохраняют свои полномочия"
+ },
+ {
+  "constitution": "k95",
+  "article": "99",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Chairman and members keep their powers until the Constitutional Court is formed",
+  "quote": "председатели и члены Конституционного Совета и Счетного комитета"
+ },
+ {
+  "constitution": "k95",
+  "article": "99",
+  "holder": "Audit body",
+  "modality": "may",
+  "kind": "power",
+  "action": "the Chairman and members of the Audit Committee keep their powers until the Supreme Audit Chamber is formed",
+  "quote": "Счетного комитета по контролю за исполнением республиканского бюджета сохраняют свои полномочия"
+ },
+ {
+  "constitution": "k95",
+  "article": "99",
+  "holder": "Constitutional Council",
+  "modality": "may",
+  "kind": "power",
+  "action": "perform the Constitutional Court's functions under article 72(1) and (2) until the Court is formed",
+  "quote": "функции Конституционного Суда, предусмотренные пунктами 1 и 2 статьи 72 Конституции, осуществляет Конституционный Совет"
+ },
+ {
+  "constitution": "k95",
+  "article": "99",
+  "holder": "Constitutional Court",
+  "modality": "may",
+  "kind": "power",
+  "action": "review the Constitutional Council's normative resolutions, which apply until then where they do not contradict the Constitution",
+  "quote": "до их пересмотра Конституционным Судом"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "propose amendments to the Constitution to Parliament",
+  "quote": "по предложению Президента Республики Казахстан вносит изменения и дополнения в Конституцию"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "initiate delegation of legislative powers to the President for up to one year",
+  "quote": "по инициативе Президента вправе делегировать ему законодательные полномочия"
+ },
+ {
+  "constitution": "k95",
+  "article": "53",
+  "holder": "President",
+  "modality": "may",
+  "kind": "power",
+  "action": "propose that Parliament decide on using the Armed Forces for international peace and security obligations",
+  "quote": "принимает по предложению Президента Республики решение об использовании Вооруженных Сил"
+ },
+ {
+  "constitution": "k95",
+  "article": "59",
+  "holder": "Parliament",
+  "modality": "must",
+  "kind": "duty",
+  "action": "hold one regular session a year, from the first working day of September to the last working day of June",
+  "quote": "Очередные сессии Парламента проводятся раз в год"
+ },
+ {
+  "constitution": "k95",
+  "article": "79",
+  "holder": "State",
+  "modality": "must",
+  "kind": "duty",
+  "action": "protect the independence of judges by the Constitution and law",
+  "quote": "Суды состоят из постоянных судей, независимость которых защищается Конституцией и законом"
+ }
+]
