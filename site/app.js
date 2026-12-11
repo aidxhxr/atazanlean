@@ -608,7 +608,7 @@ async function viewPowers() {
     P.summary ? h('p', { class: 'muted' }, String(P.summary)) : null,
     h('div', { class: 'row', style: 'margin:18px 0 6px' }, seg([['all', 'All'], ...kinds.map(k => [k, ({ power: 'Powers', duty: 'Duties', right: 'Rights', limit: 'Limits' })[k] || k])], S.kind, v => { S.kind = v; route(); }), holderSel),
     chartBox,
-    h('p', { class: 'note' }, 'Which office a rule belongs to, and its kind, is a reading of the text, not a proof. Lean checks that the quoted words of each rule stand in its article on every day the rule is counted.')),
+    h('p', { class: 'note' }, 'Which office a rule belongs to, and its kind, is a reading of the text, not a proof. Lean checks that the quoted words of each rule stand in its article on every day the rule is counted. The 1995 and 2026 texts were split into rules in separate passes, so compare counts within one constitution: part of the drop at 1 July 2026 is a difference in how finely rules were split.')),
   h('section', null, h('div', { class: 'head' }, h('div', null, h('h2', null, `The ${word}`), h('p', null, `${num(rules.length)} ${word}${S.holder ? ` of the ${S.holder}` : ''} across both constitutions.`))),
     h('div', { class: 'tbl' }, h('table', null, h('thead', null, h('tr', null, h('th', null, 'Holder'), h('th', null, 'Kind'), h('th', null, 'Article'), h('th', null, 'Rule'), h('th', null, 'In force'))),
       h('tbody', null, rules.map(r => h('tr', null, h('td', null, r.h), h('td', null, r.k, r.m ? h('div', { class: 'small muted' }, r.m) : null),
