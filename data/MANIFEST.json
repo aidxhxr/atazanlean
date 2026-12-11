@@ -1,0 +1,1002 @@
+{
+ "K2600000000.eng.2026-03-14.d09d06a5.json": {
+  "url": "https://adilet.zan.kz/api/documents/d09d06a5-4997-4728-9b91-ad5a498b35db?language=eng",
+  "sha256": "3c6afd4df9a7bf6cd219975ba6442b9321d8067b69924303b2415cd988e9aeb4",
+  "bytes": 114639
+ },
+ "K2600000000.eng.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/K2600000000?language=eng",
+  "sha256": "6da8ed4fe1507438929c58e0c18ac63d81e718a30d0c27acc6a390aedff38420",
+  "bytes": 114639
+ },
+ "K2600000000.kaz.2026-03-14.50801ba2.json": {
+  "url": "https://adilet.zan.kz/api/documents/50801ba2-db49-4bb1-8798-e8cc027d7ab9?language=kaz",
+  "sha256": "8c7c073e9747aaa91979c7d6cfd91ce5728afcdd29d6d1e1fc8d0888cc93c305",
+  "bytes": 187485
+ },
+ "K2600000000.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/K2600000000?language=kaz",
+  "sha256": "6c6f16aaed458aaa81900f12dd66d61f49bbf8ed400febe30f8adcb9d7cfd9ae",
+  "bytes": 187485
+ },
+ "K2600000000.rus.2026-03-14.0ed541ca.json": {
+  "url": "https://adilet.zan.kz/api/documents/0ed541ca-84d5-40c3-970e-b2c5f10836be?language=rus",
+  "sha256": "d51cc21e18d4ca8db63f888ee2c235123c19a8fe1f27daf9304c720559e969c3",
+  "bytes": 189230
+ },
+ "K2600000000.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/K2600000000?language=rus",
+  "sha256": "40540bbe8f5026d922038b36cc83359862ccabfcf7b18b3f9384e068dbe593b8",
+  "bytes": 189230
+ },
+ "K950001000_.eng.2019-03-22.c3767a6b.json": {
+  "url": "https://adilet.zan.kz/api/documents/c3767a6b-c3ad-4969-a003-d7cd76a3daf4?language=eng",
+  "sha256": "5358a7da0b0cc1687d0ce47c4a17b318670ff064b81504a6c8e75068e85eca6d",
+  "bytes": 142074
+ },
+ "K950001000_.eng.2022-06-07.a5641efb.json": {
+  "url": "https://adilet.zan.kz/api/documents/a5641efb-4f16-4702-ba35-9f200ea01f49?language=eng",
+  "sha256": "ad0ca1bd2e945b33ef319b06429242ac80f3df6e33af8b5aaa8355aa9670fac1",
+  "bytes": 173729
+ },
+ "K950001000_.eng.2022-09-16.cc1e6baf.json": {
+  "url": "https://adilet.zan.kz/api/documents/cc1e6baf-eb49-4de5-985f-df33aa4377da?language=eng",
+  "sha256": "b2f110b22a88b6e474b589c55472a0d6163c5f92f345ef89ff22d4d955032ba0",
+  "bytes": 180314
+ },
+ "K950001000_.eng.2022-12-31.c5e74358.json": {
+  "url": "https://adilet.zan.kz/api/documents/c5e74358-5f50-44e8-8268-ec09f429b75a?language=eng",
+  "sha256": "addb1cffeb38fb1ef7d5d3afae8a5a544657f39865ba8ff64bbe10d2cc8ca326",
+  "bytes": 155703
+ },
+ "K950001000_.eng.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/K950001000_?language=eng",
+  "sha256": "24887c867e22d2a90e84f113d0b7c66df63cad5763337bf407873f6c4edfc01f",
+  "bytes": 155703
+ },
+ "K950001000_.kaz.1998-10-06.6d79447e.json": {
+  "url": "https://adilet.zan.kz/api/documents/6d79447e-d0a6-4155-b378-3f68bbd1da56?language=kaz",
+  "sha256": "b21e0c83f9c113e7df0cd7927565294cab13b152cb4767a71bc3a154608e4cea",
+  "bytes": 195871
+ },
+ "K950001000_.kaz.2007-05-20.e025acb9.json": {
+  "url": "https://adilet.zan.kz/api/documents/e025acb9-f0b3-42db-869d-aefe5f3641c2?language=kaz",
+  "sha256": "a0d58a8ec029e385efee24374ffc00b1fe1bd5476f301b0e2f699115b5fe41db",
+  "bytes": 203647
+ },
+ "K950001000_.kaz.2011-02-01.6470dc6a.json": {
+  "url": "https://adilet.zan.kz/api/documents/6470dc6a-f5d5-4f22-82f2-a8280ce1e921?language=kaz",
+  "sha256": "f4bafee6c35afbbffec3bf71dfd0847235d82aefc502a68f32b1269eb7bfd491",
+  "bytes": 208813
+ },
+ "K950001000_.kaz.2017-03-09.36493f10.json": {
+  "url": "https://adilet.zan.kz/api/documents/36493f10-a46f-4c84-abcc-d328f7918761?language=kaz",
+  "sha256": "74a2225854eb83f5b61bfc9f686ee1f4c9802232d374b0f6145acc4d6ef94180",
+  "bytes": 218144
+ },
+ "K950001000_.kaz.2019-03-22.645c4859.json": {
+  "url": "https://adilet.zan.kz/api/documents/645c4859-9917-414f-8cf7-1af37a5b9602?language=kaz",
+  "sha256": "09a59e2c8c82536d272b928238236ce7d13a2bbe924a9a50aaea70ae285a2079",
+  "bytes": 218768
+ },
+ "K950001000_.kaz.2022-06-07.88fdb01e.json": {
+  "url": "https://adilet.zan.kz/api/documents/88fdb01e-61fc-4e8e-971f-28fb0b63ead2?language=kaz",
+  "sha256": "8ac2965b00a1eb7c6f187097c8178de2f117337ba956679c4ca20bc18c47f485",
+  "bytes": 268434
+ },
+ "K950001000_.kaz.2022-09-16.a5ece4ee.json": {
+  "url": "https://adilet.zan.kz/api/documents/a5ece4ee-54c4-43fd-96ec-b74c0c49bac3?language=kaz",
+  "sha256": "df18a0c777a7363a799745c37ba1304823f7ba4d26dfd931f06c213248f74a16",
+  "bytes": 268209
+ },
+ "K950001000_.kaz.2022-12-31.0cda5e7f.json": {
+  "url": "https://adilet.zan.kz/api/documents/0cda5e7f-32a7-4f16-8216-12f87b9451e9?language=kaz",
+  "sha256": "925ec59996f726dbfb1e8de3e6ea837f91be97420c8b460910e06a51db503659",
+  "bytes": 259302
+ },
+ "K950001000_.kaz.2026-06-30.4d0b7e27.json": {
+  "url": "https://adilet.zan.kz/api/documents/4d0b7e27-339d-4f41-b8b4-d9b9c1818f49?language=kaz",
+  "sha256": "8a4498a8cd7ddf13c52027eb443591547280da2b2e65cffa919294f09252748e",
+  "bytes": 260216
+ },
+ "K950001000_.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/K950001000_?language=kaz",
+  "sha256": "41a2c939169b419e9d45454c21d802d3988e9c7f6339b04627a43d3544f050a4",
+  "bytes": 260216
+ },
+ "K950001000_.rus.1995-08-29.20be1211.json": {
+  "url": "https://adilet.zan.kz/api/documents/20be1211-4adf-4712-86fc-8dc51354eace?language=rus",
+  "sha256": "308458eb56cad154529737958e6c0001828194fb961a08e70f41a66b1b86ccca",
+  "bytes": 173738
+ },
+ "K950001000_.rus.1998-10-06.1eba1993.json": {
+  "url": "https://adilet.zan.kz/api/documents/1eba1993-695f-47da-b93a-e0ca6f8d7c20?language=rus",
+  "sha256": "b5a0bb0d42e0a827725104a386f6fe2cdb547aaa62aa6c93b4511c935b66e9e4",
+  "bytes": 225061
+ },
+ "K950001000_.rus.2007-05-20.27558f12.json": {
+  "url": "https://adilet.zan.kz/api/documents/27558f12-f36b-428a-810c-128ab5ad494a?language=rus",
+  "sha256": "151031348c788ceed9ef71cca70fd14ba59e4f7ae4ad4132ff4f3653bbfbe0f4",
+  "bytes": 211746
+ },
+ "K950001000_.rus.2011-02-01.62b36813.json": {
+  "url": "https://adilet.zan.kz/api/documents/62b36813-7f84-423b-ad94-1596c4071b68?language=rus",
+  "sha256": "b3dd504a36f52c3406bc65f22f5736df13a7e2e38427fb11296b183a38528b28",
+  "bytes": 209621
+ },
+ "K950001000_.rus.2017-03-09.5ac37de5.json": {
+  "url": "https://adilet.zan.kz/api/documents/5ac37de5-71f2-4daa-85fe-ee30fe615061?language=rus",
+  "sha256": "c0c5bbbd90e2c24d642f19ff78a9f29bbd5ccd3334154502bb71c611ce5ba9a5",
+  "bytes": 220141
+ },
+ "K950001000_.rus.2019-03-22.e94728ab.json": {
+  "url": "https://adilet.zan.kz/api/documents/e94728ab-e196-45ba-a6be-cde65212af92?language=rus",
+  "sha256": "e05023c29552da28d697df81ce15f1ef1937e7c19d1d68c030e1b3019918e91b",
+  "bytes": 219088
+ },
+ "K950001000_.rus.2022-06-07.3f15c8da.json": {
+  "url": "https://adilet.zan.kz/api/documents/3f15c8da-e3df-4354-837f-9fc32cb11adc?language=rus",
+  "sha256": "51f13743387a35733dc38589310b2aba0b2c2014cb8e85e2f26c7ae33893229d",
+  "bytes": 270747
+ },
+ "K950001000_.rus.2022-09-16.8fd4fd3e.json": {
+  "url": "https://adilet.zan.kz/api/documents/8fd4fd3e-de59-4827-8b09-8df73cb22e6a?language=rus",
+  "sha256": "b5645ce6c3dd5e431fe2f3cbbbc8dedd7bd9f723253d4969b63f9dc755e3d305",
+  "bytes": 272902
+ },
+ "K950001000_.rus.2022-12-31.88216f46.json": {
+  "url": "https://adilet.zan.kz/api/documents/88216f46-2f65-4965-b5a1-a45707b9f096?language=rus",
+  "sha256": "9d8ef7d90b7cf48acc758072f572021b412454d0ce7e94f8d2e3a777baf1a9c9",
+  "bytes": 259845
+ },
+ "K950001000_.rus.2026-06-30.65c305fb.json": {
+  "url": "https://adilet.zan.kz/api/documents/65c305fb-f8b0-42e4-8be8-2e4c0e371125?language=rus",
+  "sha256": "9c4369bffac88cf598e77b0e05ae905713f0efba079f0452203dbb21afc290d1",
+  "bytes": 260765
+ },
+ "K950001000_.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/K950001000_?language=rus",
+  "sha256": "cf59f64441d510b0c0e218b8eba887a9a08a3f46fc22a4b8e8ae169ed62b5555",
+  "bytes": 260765
+ },
+ "S070000005_.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S070000005_?language=kaz",
+  "sha256": "ca603dd235f70422f58a14b5836221d13d97a04b7f2203bda0cdd158badc5ccb",
+  "bytes": 42684
+ },
+ "S070000005_.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S070000005_?language=rus",
+  "sha256": "3eee67f4fc881445237293b7f70daa2319e54e3a46376af798f9f3a7adecdd4b",
+  "bytes": 44122
+ },
+ "S2300000002.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000002?language=kaz",
+  "sha256": "35739fda14d7b9182aa768e9d45a9d09ad0474b42f6e7ae679a564237d53dbee",
+  "bytes": 22931
+ },
+ "S2300000002.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000002?language=rus",
+  "sha256": "ea8f34e38fa330546a50a63048674d9bfcdb41f0f3f80aa85e14b4b3e639833d",
+  "bytes": 23682
+ },
+ "S2300000003.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000003?language=kaz",
+  "sha256": "1476f5a483172f1d5ecfc712e3fa8ac9277a1a150ccd27f3a2cab5452215c518",
+  "bytes": 54252
+ },
+ "S2300000003.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000003?language=rus",
+  "sha256": "291d3d478971f9f91cca3aea5a52c8a6c351a43307cb0a191a9e4a6710bafe06",
+  "bytes": 57306
+ },
+ "S2300000004.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000004?language=kaz",
+  "sha256": "ceca5966d2f0df86e684fec58c623e801d214e2723f947c22c82e8592a104b7e",
+  "bytes": 43816
+ },
+ "S2300000004.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000004?language=rus",
+  "sha256": "039fd227b91459f1292181598cd2e966013c08dbdead62fd55b495de2d383a88",
+  "bytes": 44647
+ },
+ "S2300000005.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000005?language=kaz",
+  "sha256": "4f91f564055463c01f8eea1d403b68ec0d7775791a8c579e5a619c7aed209129",
+  "bytes": 32116
+ },
+ "S2300000005.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000005?language=rus",
+  "sha256": "53d01a7db9c004c0b1b2ec09c01b2340edb1a0507219aec5b131a8ae50f9a6f1",
+  "bytes": 33493
+ },
+ "S2300000006.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000006?language=kaz",
+  "sha256": "01d4a2a11b0b0780bcde7151ca8327bd8a0cb6d9f9dac427e6e577292ad4ec3f",
+  "bytes": 45439
+ },
+ "S2300000006.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000006?language=rus",
+  "sha256": "338d630105f4d96d3fa66aad8149519bf4277f741e1389cac6b13362ee3fee15",
+  "bytes": 45846
+ },
+ "S2300000007.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000007?language=kaz",
+  "sha256": "e7d0cd047c941cf3abaf41e3be3e71cdf6440e23cb84bb47b092f9a8de5480f7",
+  "bytes": 44068
+ },
+ "S2300000007.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000007?language=rus",
+  "sha256": "3a875b1eae4b59051cb7506bb71fbaa32c2e1fc2a658ad35e14cae84f8749f55",
+  "bytes": 44460
+ },
+ "S2300000008.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000008?language=kaz",
+  "sha256": "d148f357a9983ca9febfbda21f044ffdcb3805ea4e4d81ea1899fd06acd416f1",
+  "bytes": 67387
+ },
+ "S2300000008.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000008?language=rus",
+  "sha256": "0ad2b5c3567b80e22dea899969e8a58ca980c7bc63cfbe17da82a3af28d5b771",
+  "bytes": 63534
+ },
+ "S2300000009.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000009?language=kaz",
+  "sha256": "486f523724aeb36d8de7f6a203106b278e29836fe4d033707133be81fb04b791",
+  "bytes": 45490
+ },
+ "S2300000009.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000009?language=rus",
+  "sha256": "df750b2c2fd22d90e16cccfccc936e0b4f9b17bd6703863078804fb97ebb99b3",
+  "bytes": 44131
+ },
+ "S2300000010.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000010?language=kaz",
+  "sha256": "51a8f4ffd90e1b4c906d2a08f6eecd44645c9d98fca8b9d2195c21fafe1c3ad1",
+  "bytes": 29081
+ },
+ "S2300000010.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000010?language=rus",
+  "sha256": "734b6b8835feb159c54109c2ffd695529e44416de7b329a2c1cc2e27606f5724",
+  "bytes": 32011
+ },
+ "S2300000011.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000011?language=kaz",
+  "sha256": "cc255aa095a0e1292a93c000ae241a1f02e498e178fbe8d99010fdd181df033c",
+  "bytes": 44064
+ },
+ "S2300000011.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000011?language=rus",
+  "sha256": "d31d13af452dde0f9a0516658fb722be54707f7b4a164472b5a06010e5911a14",
+  "bytes": 47567
+ },
+ "S2300000012.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000012?language=kaz",
+  "sha256": "d684b710614a05ec1b78dd31646aca9bf2a9793f17e37ec31bc8a88fb5238ce6",
+  "bytes": 53763
+ },
+ "S2300000012.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000012?language=rus",
+  "sha256": "b3336dc087fd71522567c8c06b3207e2a676e558db74081728ea47730cb754c1",
+  "bytes": 55818
+ },
+ "S2300000013.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000013?language=kaz",
+  "sha256": "01c5ec1c29434bf83f99e687d8b2a2559c9ce87660959dcf06014d2055863e16",
+  "bytes": 55620
+ },
+ "S2300000013.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000013?language=rus",
+  "sha256": "640a4e001d7e73a7e9f865c08227897049c9b6341c6b2b2734fe0ccbe1763591",
+  "bytes": 56130
+ },
+ "S2300000014.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000014?language=kaz",
+  "sha256": "f88201881d31f7ad3b4e622e0aaf6c92faf4560e8270021dc218e98bc0e9fe17",
+  "bytes": 42125
+ },
+ "S2300000014.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000014?language=rus",
+  "sha256": "0e3cb0604ea1e290a487f64e64f88b8baab84af304bbb3ae48bed994141a32a8",
+  "bytes": 43500
+ },
+ "S2300000015.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000015?language=kaz",
+  "sha256": "bdb9a9e4ef38598b3f4e007d3b0b520c3e44a8d256479f910ce2bf282ad4d8f1",
+  "bytes": 34380
+ },
+ "S2300000015.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000015?language=rus",
+  "sha256": "f9c3cdc604d15ccc72900a1e64f4cbf4cbb09b98729c3a7941e9645d9c25ac20",
+  "bytes": 37453
+ },
+ "S2300000016.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000016?language=kaz",
+  "sha256": "25496976ead4d0a69295eec1507de11f46446b73c5e9be13a5d8f463ba0a1132",
+  "bytes": 38971
+ },
+ "S2300000016.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000016?language=rus",
+  "sha256": "be695f5e0563d549867a9ac62a56f16761e211a783736fa1fb80147261980c94",
+  "bytes": 40142
+ },
+ "S2300000017.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000017?language=kaz",
+  "sha256": "87ca55f6951358e433ca53bcb176d319b9942af90e72ef8303a1674d0147e1f2",
+  "bytes": 36867
+ },
+ "S2300000017.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000017?language=rus",
+  "sha256": "be90b2cc01c3492522f86f8ccd3d8a861bbdd831d5fab2710190748641e07dd9",
+  "bytes": 39276
+ },
+ "S2300000018.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000018?language=kaz",
+  "sha256": "c2785b8242e6d2341b40ccd38be6826b2353601e1cee20de97107fdaaac50b4c",
+  "bytes": 50818
+ },
+ "S2300000018.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000018?language=rus",
+  "sha256": "3fae26252fb902c7cb36259cf6a7e319e7a6e8754bc8d538754585126480c30e",
+  "bytes": 52870
+ },
+ "S2300000019.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000019?language=kaz",
+  "sha256": "7472243950a5aa6ae62a9af58c2851675db41fa9c1188a1cbbd41464e0b990e2",
+  "bytes": 53851
+ },
+ "S2300000019.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000019?language=rus",
+  "sha256": "3c429ad0f28552d549695237895838e15e86071f8344707767cc57de333d683d",
+  "bytes": 58739
+ },
+ "S2300000020.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000020?language=kaz",
+  "sha256": "dcffe52706d5ec5ea49e2485e109af385e4b3ae833bcaaf63d242a05ea8d3670",
+  "bytes": 52069
+ },
+ "S2300000020.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000020?language=rus",
+  "sha256": "dfd2c35a1779163459877c2a8de57c31f3948c806ff782338727a191ccdb0dce",
+  "bytes": 51853
+ },
+ "S2300000021.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000021?language=kaz",
+  "sha256": "608cc91b71f43fcb8235220d3d7554273270e7fa352288e4f2fca76af5616883",
+  "bytes": 38451
+ },
+ "S2300000021.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000021?language=rus",
+  "sha256": "4b0ba01f718a88b08589d03e895c9e81103ed970d2eabc70162fc344006a6371",
+  "bytes": 41095
+ },
+ "S2300000022.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000022?language=kaz",
+  "sha256": "942349a5748164aac9477ccfce589af7e2c0c69d530691359f2fb422aaabeab4",
+  "bytes": 41742
+ },
+ "S2300000022.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000022?language=rus",
+  "sha256": "84966c7d0acc63f9ea19a47e6c2b67c0bf7a84cf42a1b9e3fccbaa79eb808f25",
+  "bytes": 46485
+ },
+ "S2300000023.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000023?language=kaz",
+  "sha256": "896b98eea3a525707df96c4bc594b801475daf3eff82b35222a9660aa9e3ad38",
+  "bytes": 44208
+ },
+ "S2300000023.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000023?language=rus",
+  "sha256": "feda7cfb80aad15df38d1cad176c0037c85be2ecc4220a911712cb86cfd8a40e",
+  "bytes": 45689
+ },
+ "S2300000024.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000024?language=kaz",
+  "sha256": "0c4c052c9d97c1b603a5b1a1aff5f7c81319c617141638866a4d8f8ed82cd76c",
+  "bytes": 29371
+ },
+ "S2300000024.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000024?language=rus",
+  "sha256": "61f2354d4ab5e96feb02611bf9b4ed7329e6e4c1f71bffc97a94c6e9a789ddd4",
+  "bytes": 32173
+ },
+ "S2300000025.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000025?language=kaz",
+  "sha256": "dc090412ebb7d6722d387654d933d21ecc687180b0c184ff7e14ca69773aa4a9",
+  "bytes": 33545
+ },
+ "S2300000025.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000025?language=rus",
+  "sha256": "97035c16974c2b293588549f9e4f766e74859e926dcd4622294c20b5375648c9",
+  "bytes": 35277
+ },
+ "S2300000026.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000026?language=kaz",
+  "sha256": "8d72e0e111a838d61f8fc0adc9dae0d49ea262feb83d0f254556da1452fec359",
+  "bytes": 58908
+ },
+ "S2300000026.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000026?language=rus",
+  "sha256": "290d6c241d154c56caf93d3d796f0e52f918784a9867095e68794c183eece151",
+  "bytes": 60797
+ },
+ "S2300000027.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000027?language=kaz",
+  "sha256": "028f4d2b296e3f14c99372ac6e6203c8e341a6bf2b4b397c4ef22485089cac6c",
+  "bytes": 51099
+ },
+ "S2300000027.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000027?language=rus",
+  "sha256": "f826646f968939494751dda6ce64e1b48e53111bc93ca1ef358f8e7533596a88",
+  "bytes": 55620
+ },
+ "S2300000028.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000028?language=kaz",
+  "sha256": "537218c42d5d9d911ef8bb7f304a6e753de3dadebda89cdf7b746790579c6458",
+  "bytes": 37412
+ },
+ "S2300000028.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000028?language=rus",
+  "sha256": "da23a7bc9e7285a717b0abc875e98f2efdc5b88e1a2b48424b8f645b0feed798",
+  "bytes": 42329
+ },
+ "S2300000029.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000029?language=kaz",
+  "sha256": "ca4d5c6bfe3fb3f6916e3e30b07fb203440a45424b9424fe7ab3c7a1c875035c",
+  "bytes": 53888
+ },
+ "S2300000029.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000029?language=rus",
+  "sha256": "9cbba3b0dad30fe13bc3f6f157912bc855e1c208104696d0e82007788c458f87",
+  "bytes": 57992
+ },
+ "S2300000030.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000030?language=kaz",
+  "sha256": "9b5a38e217ba4fed88514dc3fb2593b6b6803bc69f2a7cfc576477ac253779d6",
+  "bytes": 48860
+ },
+ "S2300000030.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000030?language=rus",
+  "sha256": "2a348e4a17fc36590ba8250aea5de5df4210ba63b3d2be237e747a7b34ce02e5",
+  "bytes": 52545
+ },
+ "S2300000031.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000031?language=kaz",
+  "sha256": "6fbe25374ff692fe7451e1703bfb378a8f05ab2d9e688fd43f4ad14aeb606dbc",
+  "bytes": 41060
+ },
+ "S2300000031.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000031?language=rus",
+  "sha256": "820af6669e0f4ea6c174d310b739e6f77b707c3a49dbb4231c0738450031348f",
+  "bytes": 45140
+ },
+ "S2300000032.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000032?language=kaz",
+  "sha256": "571685dd960c911271031f31e07910e76292088496b077ba5b430698843b397e",
+  "bytes": 36042
+ },
+ "S2300000032.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000032?language=rus",
+  "sha256": "468185b94eefca950a02ba61a01918bcc25c9ec24fff756f58e5b18ea32e9fa7",
+  "bytes": 36233
+ },
+ "S2300000033.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000033?language=kaz",
+  "sha256": "2ede5502dfa9a483ac9e430be494a3708be77f05f165d536888905743afbb23a",
+  "bytes": 53777
+ },
+ "S2300000033.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000033?language=rus",
+  "sha256": "90414f2429fd3ff1bd4e4602d6857d95f3a82a10a448b2376819c8c5951fae95",
+  "bytes": 55604
+ },
+ "S2300000034.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000034?language=kaz",
+  "sha256": "ca3c822a45e2afa916344618c2575acabe120cd7134a9ac2b42e6c59f83ae22e",
+  "bytes": 60298
+ },
+ "S2300000034.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000034?language=rus",
+  "sha256": "a15ce828e37f4e8b13cc46e67ae346c1252b81e3e0ffee9dd265b2530e4bbbcd",
+  "bytes": 62935
+ },
+ "S2300000035.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000035?language=kaz",
+  "sha256": "c4724661c6375cb6e76cc21328a308a1fa64622d9f1542ccd2cf635df3ae982e",
+  "bytes": 35426
+ },
+ "S2300000035.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000035?language=rus",
+  "sha256": "c88f6e047a3f03528666fe48cc88dc8f327e6f671dbc043ea7190882e32305e2",
+  "bytes": 38740
+ },
+ "S2300000036.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000036?language=kaz",
+  "sha256": "c32dfdc2e183e7ad4da4dca73772329e87cbb03286fa884dd22fdfe59f7809b9",
+  "bytes": 28825
+ },
+ "S2300000036.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000036?language=rus",
+  "sha256": "4c958fc5682055256a749f9afdf436c08073af503b209dfcd8e4c6d9272116a1",
+  "bytes": 30483
+ },
+ "S2300000037.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000037?language=kaz",
+  "sha256": "8bea0fb8970eec33346614d15359c2e58d6ca93c6aa225b2c506261563ae0da5",
+  "bytes": 47033
+ },
+ "S2300000037.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000037?language=rus",
+  "sha256": "3a4a92bc8e1ff72892b4620091cd168dc59057bc6d80bda9c076e13d6c625417",
+  "bytes": 47612
+ },
+ "S2300000038.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000038?language=kaz",
+  "sha256": "5cc294a55903cfa13a6ecc3d45d06d15f6efe92baf1a6b09ff64e2844c7d9d25",
+  "bytes": 40197
+ },
+ "S2300000038.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000038?language=rus",
+  "sha256": "c015cb1d48d864f4f457d19e0936c2702c54f29cb68c806878a7e32d1fa9ba18",
+  "bytes": 42274
+ },
+ "S2300000039.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000039?language=kaz",
+  "sha256": "f1c60894db16740efc28eed3eb5764bf1ce0c447e8ad512951f6e3fb9b543c88",
+  "bytes": 43583
+ },
+ "S2300000039.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2300000039?language=rus",
+  "sha256": "898064e652f1c34f09f619a69f68818a56498beadfaeec1ae01b5eba4ba3960a",
+  "bytes": 46775
+ },
+ "S2400000040.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000040?language=kaz",
+  "sha256": "67012e914bc958503b0502bab5af095cd033de1e60d4b8a4f6b0f5c9caa65cc4",
+  "bytes": 56123
+ },
+ "S2400000040.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000040?language=rus",
+  "sha256": "d4c2e84ae38c26af1e8518903e08a2ee5001884c8a0421ffdfe2bce4245722c8",
+  "bytes": 56713
+ },
+ "S2400000041.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000041?language=kaz",
+  "sha256": "1fa15f8a58da92c18ad9f41275126d54169fbfe37147892d6808aaa7fde2474a",
+  "bytes": 81809
+ },
+ "S2400000041.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000041?language=rus",
+  "sha256": "b7b0bc9fa664a448d38ee2cab808571566c6d95c02965b8ea3841d52e4d68250",
+  "bytes": 87514
+ },
+ "S2400000042.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000042?language=kaz",
+  "sha256": "e0cbab928b4c3e1bbe51bb455733f6b4ccb55675c4ade326c7b36153724b1885",
+  "bytes": 40342
+ },
+ "S2400000042.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000042?language=rus",
+  "sha256": "0baf0bd72676c5b1695519dd28b9c44e89f435aad46b1e05e6267be69a503156",
+  "bytes": 43518
+ },
+ "S2400000043.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000043?language=kaz",
+  "sha256": "f3da09f92ea68a20512e76f8ff0d9a7e5e61f1f557e12797832bb1023c9183f8",
+  "bytes": 46296
+ },
+ "S2400000043.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000043?language=rus",
+  "sha256": "0d207d7f97fd97d247e8a598f52943d3c4f464ddfd821cb15d27598d21bac1cb",
+  "bytes": 46420
+ },
+ "S2400000044.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000044?language=kaz",
+  "sha256": "62ab8f0f6bc5a579fe6f3d2c356a537f49de70fdd9b0814196d01c5f568343d7",
+  "bytes": 43751
+ },
+ "S2400000044.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000044?language=rus",
+  "sha256": "4d49d2f986550ee4dd48111352909cd6a6aab0eeaf96b340aedc3c57f1aa7805",
+  "bytes": 45291
+ },
+ "S2400000045.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000045?language=kaz",
+  "sha256": "06aad3ef79c432af835cd386e893e4869e7a3eaba9ee81c92afbf24f3611e4b4",
+  "bytes": 73351
+ },
+ "S2400000045.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000045?language=rus",
+  "sha256": "4a75e01f51920cd648ca36b1b8cd207fefaff20468ad0ecefa4a594f0289aa90",
+  "bytes": 75091
+ },
+ "S2400000046.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000046?language=kaz",
+  "sha256": "2880fdd5c6ae0c7615beaafb0f384e2e822acf3313f5ee3ddbdc2d5f08edb0c9",
+  "bytes": 35524
+ },
+ "S2400000046.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000046?language=rus",
+  "sha256": "882dd06938363e4d5554e2a6d9e01842964f2f53b89aff2fd409da9c3ee7601a",
+  "bytes": 37920
+ },
+ "S2400000047.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000047?language=kaz",
+  "sha256": "f85cd59ebfcddb6c4220fa3e186cb5f9d7cd69d735c9295f7e9adfe40ed3b61a",
+  "bytes": 49769
+ },
+ "S2400000047.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000047?language=rus",
+  "sha256": "de8092fcf1aeaa315de07476425361f6e1434db201c9a8c1a3bd7ee98b5a1a9c",
+  "bytes": 54434
+ },
+ "S2400000048.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000048?language=kaz",
+  "sha256": "620da3a332e7257a08bec634a57f1c383010c191aacc97ce97414cfd27838fb1",
+  "bytes": 42526
+ },
+ "S2400000048.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000048?language=rus",
+  "sha256": "0d1efa7d40dc4891b785dff9aad59221984bab761936d26c611addcf33c62250",
+  "bytes": 45240
+ },
+ "S2400000049.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000049?language=kaz",
+  "sha256": "3c6656b0ad7850d6796c791a49ea0d60df42fc2963ec48fb9aeace261460e29e",
+  "bytes": 41092
+ },
+ "S2400000049.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000049?language=rus",
+  "sha256": "c77a800a1b2ff25346a0e55ae278732a0330f52d151f80d682dcd816b2bd5455",
+  "bytes": 43641
+ },
+ "S2400000050.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000050?language=kaz",
+  "sha256": "642ce9213d9375d191f245f6ec51d83ec1896198e7577871d7b5e1d147031e44",
+  "bytes": 48313
+ },
+ "S2400000050.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000050?language=rus",
+  "sha256": "50ff7cdda468daab077e70c7a738a1a1438a573bce94e659bb64bec12be67ed8",
+  "bytes": 48156
+ },
+ "S2400000051.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000051?language=kaz",
+  "sha256": "aa4f490c1f34e4229d69fbdb9f19b9d1dfd02a76ff6fc0c7a0c6727801e31091",
+  "bytes": 36680
+ },
+ "S2400000051.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000051?language=rus",
+  "sha256": "551ff3246d8ef350090f72c0b50aa6413d835e15bfc898ff24efa78de29029c3",
+  "bytes": 37861
+ },
+ "S2400000052.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000052?language=kaz",
+  "sha256": "c4cac616567ab3471f526c8d0399e12632e90bdac414d5b8fba455030e8dd2ed",
+  "bytes": 47995
+ },
+ "S2400000052.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000052?language=rus",
+  "sha256": "3c560cc8565680a6cc3da28e5d0790bfc738081b8f112542d6ff385ddc9ec94f",
+  "bytes": 50145
+ },
+ "S2400000053.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000053?language=kaz",
+  "sha256": "1154501c052c4bbc5ac1b61a38e0a178644e7c2e2a495ba4615a6f859395aa53",
+  "bytes": 53494
+ },
+ "S2400000053.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000053?language=rus",
+  "sha256": "25391ed7ad6b8f09e30b0d8b339d1422e50b14ef6d30dcbbb94596896ac767d4",
+  "bytes": 56556
+ },
+ "S2400000054.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000054?language=kaz",
+  "sha256": "98c797510c07d4d6af1fa9fbb67a34a509abd1fc25a5ff99501cfed2e25a3e61",
+  "bytes": 66570
+ },
+ "S2400000054.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000054?language=rus",
+  "sha256": "88f4fb748ba218f0cc004544b1aa01c1079b7d6bfbfd8c7aab47548f7ad8a990",
+  "bytes": 71930
+ },
+ "S2400000055.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000055?language=kaz",
+  "sha256": "2f3eacdfce7aab4bd6027e5074a1ccebacaee192ddf5550403dc849654dc8c8b",
+  "bytes": 35553
+ },
+ "S2400000055.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000055?language=rus",
+  "sha256": "72d230b150c8226aa9ba8b51643738b8c010a3b6c25362b1e51513ddf44e6661",
+  "bytes": 34885
+ },
+ "S2400000056.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000056?language=kaz",
+  "sha256": "cd5e2aa6d730e2ad5d703a4ddcbd621b8e036b3444bf5200f7125e12d689828c",
+  "bytes": 36833
+ },
+ "S2400000056.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000056?language=rus",
+  "sha256": "d61f210cc91c97b5373a9dc940076eb1d80bb8cdddb36970b4712670f96a40f6",
+  "bytes": 36343
+ },
+ "S2400000057.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000057?language=kaz",
+  "sha256": "05b4e235f477d4403b070750aa453017c15469deeff9d096456555a88529b196",
+  "bytes": 60390
+ },
+ "S2400000057.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000057?language=rus",
+  "sha256": "ef018405e17dac3774581a32921541df3b71d631f2bcf0563c8634db124d669d",
+  "bytes": 66783
+ },
+ "S2400000058.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000058?language=kaz",
+  "sha256": "68cbfe13839f6e3848128c7e474fd7fe9947ed9b75f89d1a89799562c4baab9f",
+  "bytes": 37933
+ },
+ "S2400000058.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000058?language=rus",
+  "sha256": "977b4d39c35f61585a7d887dc0ef041c62b5e37a98e8aab231c0dddfa5dc2c22",
+  "bytes": 36542
+ },
+ "S2400000059.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000059?language=kaz",
+  "sha256": "630ac018eebdf7d173a703ab8c9809565ad153e6b4b11d3a3b5bfcae18b9b0d1",
+  "bytes": 43008
+ },
+ "S2400000059.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000059?language=rus",
+  "sha256": "585f7de1f6445df938883dd519386809758e7b34c8b0fca9df6823cd7e4de706",
+  "bytes": 44759
+ },
+ "S2400000060.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000060?language=kaz",
+  "sha256": "e12b97a841546a104acc882ea17a9166de4ef3424266b08f16073d325060be13",
+  "bytes": 51686
+ },
+ "S2400000060.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2400000060?language=rus",
+  "sha256": "e0c7a95999e23f12003d07c1ba7614bd917179bbb75cd725810b0b76093e3751",
+  "bytes": 55760
+ },
+ "S2500000061.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000061?language=kaz",
+  "sha256": "fe7a0faf8897613273073b83d581341f156ade551fca0c009e5b4a21facafebd",
+  "bytes": 53822
+ },
+ "S2500000061.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000061?language=rus",
+  "sha256": "338c1b727e15e335ae170df06e9df2f03cdf197e0cd8e8de31e09afd9d163bb0",
+  "bytes": 54680
+ },
+ "S2500000062.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000062?language=kaz",
+  "sha256": "31a791d2416ccc0de30db338369beadebf904879fa53361ad3680047558410b3",
+  "bytes": 62971
+ },
+ "S2500000062.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000062?language=rus",
+  "sha256": "1cca85847917385f3eba15a15520742ff7b4301905959af9221eb0fa117baa96",
+  "bytes": 68119
+ },
+ "S2500000063.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000063?language=kaz",
+  "sha256": "7205445d468cbf08a1b222e7eaac83888751896b4b9c95d4f19df63f7fafd796",
+  "bytes": 58699
+ },
+ "S2500000063.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000063?language=rus",
+  "sha256": "56d5a4e66b59598b6698ba8ca896811a41a06440c70ea0740c94ca752bfd1155",
+  "bytes": 62226
+ },
+ "S2500000064.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000064?language=kaz",
+  "sha256": "c1aeaad6aec55e84e8cb68eb4b7564db8e81b59f734e7e153dfa0d0fe7dc9e72",
+  "bytes": 57307
+ },
+ "S2500000064.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000064?language=rus",
+  "sha256": "0d6ca0e2e4661b0c5cedb0a626748be33bfa3f48c8e227e0b2bc978aef3717cf",
+  "bytes": 59325
+ },
+ "S2500000065.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000065?language=kaz",
+  "sha256": "d617064f601e480f2059a4925996cb1f695fde3065897e6e0263071c256df99f",
+  "bytes": 45389
+ },
+ "S2500000065.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000065?language=rus",
+  "sha256": "d423dd17ffc1c838774ed8a4a4b04f68ee120c797ccf1c9f41442b6d9199cb07",
+  "bytes": 46551
+ },
+ "S2500000066.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000066?language=kaz",
+  "sha256": "b51d5a9290e4a10ea4db07504419ffc2e482df1fb1d3dd66c0dec1a991afe5c3",
+  "bytes": 32722
+ },
+ "S2500000066.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000066?language=rus",
+  "sha256": "4888b20c22a96012bf4d33df6834a736cf0382e24f52087fcb380fde8a495e32",
+  "bytes": 33553
+ },
+ "S2500000067.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000067?language=kaz",
+  "sha256": "f38beccce73e09e5069a248e6cbbced406db9a693c54043284692adec646be7b",
+  "bytes": 82901
+ },
+ "S2500000067.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000067?language=rus",
+  "sha256": "546da5540f4c1f7db71e6015e5c15957838070ade8564ea57867254ba3168d7f",
+  "bytes": 86863
+ },
+ "S2500000068.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000068?language=kaz",
+  "sha256": "d51c1879a871511da787b76cd928a00c47aeb1f989e2e6f9eddc9c8fb5dbfa68",
+  "bytes": 51297
+ },
+ "S2500000068.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000068?language=rus",
+  "sha256": "33938d02037059ec471e343a1ddb4f7e850747172a7146b2944f2d51a9b0d944",
+  "bytes": 52301
+ },
+ "S2500000069.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000069?language=kaz",
+  "sha256": "725eb5ac94b60ce92500e279aa5f7cde7ebc9d50dad50f9eed0b34c744443aab",
+  "bytes": 51041
+ },
+ "S2500000069.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000069?language=rus",
+  "sha256": "e3dcdf9c684197601143ed182a628df6283b89f548b55b99e7fbcfdeaa978fd4",
+  "bytes": 53078
+ },
+ "S2500000070.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000070?language=kaz",
+  "sha256": "cd682bbabc98897cd9b49115cf4a77131bba4a7ec0f56c8e11338bcbcaa406c6",
+  "bytes": 55909
+ },
+ "S2500000070.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000070?language=rus",
+  "sha256": "5819fb13b511a94bc71a166dd43ff6f7cb445cbb2ad40537488fbed4b64379d5",
+  "bytes": 59288
+ },
+ "S2500000071.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000071?language=kaz",
+  "sha256": "bc7012c408dc0ce26da70a06c77cd222ec0e5a7ef624b2ed912f880b9b7d1d31",
+  "bytes": 37244
+ },
+ "S2500000071.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000071?language=rus",
+  "sha256": "d46126b7873557c8fa8d95489be515c359c4546901a929ca972a9838ca389f3d",
+  "bytes": 37887
+ },
+ "S2500000072.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000072?language=kaz",
+  "sha256": "f26e833cdbb08ab9c033ea8a98682064cb01ed9a850859612ead11ec34dea38d",
+  "bytes": 50165
+ },
+ "S2500000072.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000072?language=rus",
+  "sha256": "7baffd885a614d419e7b7a6b811220f1437f9e7658b28e7113c93bf532bf8de4",
+  "bytes": 50284
+ },
+ "S2500000073.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000073?language=kaz",
+  "sha256": "4a5f80c2b132e4bc32fe7353f6273125eee856bcd2f32e6a7d6eaecf4fc2bd44",
+  "bytes": 44029
+ },
+ "S2500000073.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000073?language=rus",
+  "sha256": "b491ac65b66b3f822370ccab230cf64a3910abfb2f281226777626c4c96109d6",
+  "bytes": 45463
+ },
+ "S2500000074.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000074?language=kaz",
+  "sha256": "e33cfbd50d058350229d10e938a9e37d2c44e52bd173a9712afbb712d034131c",
+  "bytes": 32547
+ },
+ "S2500000074.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000074?language=rus",
+  "sha256": "446f502d73ffce62926d8eb0ef3e4e0ac1075226e58def758d68b61bb72eb24f",
+  "bytes": 32950
+ },
+ "S2500000075.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000075?language=kaz",
+  "sha256": "82442f58692b0dbde02070014df642b0cde052c5fc4eb3709a3e4aa9d4f21f74",
+  "bytes": 35708
+ },
+ "S2500000075.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2500000075?language=rus",
+  "sha256": "4bc9beebe8e974bc5ce5058ab4c8cd15a63d2987819be572ac19891cf4c9887a",
+  "bytes": 39032
+ },
+ "S2600000089.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2600000089?language=kaz",
+  "sha256": "d4cf16fc75127d4efef36549565702b1f51481a985449c1f1ecc03b57bd007d2",
+  "bytes": 23366
+ },
+ "S2600000089.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2600000089?language=rus",
+  "sha256": "6e4b5d8431e2a6b976c51d9bbdfc85f6f64a2107583053a685395cb206f52fa7",
+  "bytes": 23284
+ },
+ "S2600000091.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2600000091?language=kaz",
+  "sha256": "ed6b034310164bb69e73395975d40691b5d9fb3a0759a2f659125a322a4da7aa",
+  "bytes": 27421
+ },
+ "S2600000091.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/S2600000091?language=rus",
+  "sha256": "c1c1a9b4aaab284b1eeca90670ac01163d38032d7391745c47a9bd99af2dcaa9",
+  "bytes": 26784
+ },
+ "Z070000254_.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z070000254_?language=kaz",
+  "sha256": "566cb3169caf536d393cf4fd1c9c0367551c23898d463305a3d286c4c4b186d3",
+  "bytes": 56661
+ },
+ "Z070000254_.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z070000254_?language=rus",
+  "sha256": "16fb3cd6bbbcb53268f409749c7220c6f78be30c0b12c8e5ae4ebe4149787a41",
+  "bytes": 55820
+ },
+ "Z1100000403.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z1100000403?language=kaz",
+  "sha256": "e2d69a9c16a0c8574e746d53e21c131015bb7f7715ed99d56bd6794dc6d3d98d",
+  "bytes": 7353
+ },
+ "Z1100000403.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z1100000403?language=rus",
+  "sha256": "42dc4a94ee812d8c6ba0b56ac4420ced26a3b65c6043ab8e88123e0874b7d6ef",
+  "bytes": 7114
+ },
+ "Z1700000051.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z1700000051?language=kaz",
+  "sha256": "883450cb288a080cc60481ee826703a983d617e3ccd4b54d4a454fa5d7c24df2",
+  "bytes": 28632
+ },
+ "Z1700000051.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z1700000051?language=rus",
+  "sha256": "7e7605b57c7cc36f6afb8d0899c294c6e43f1d50f4ea136d37a18ad221429e7c",
+  "bytes": 27320
+ },
+ "Z1900000238.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z1900000238?language=kaz",
+  "sha256": "e9cf2727aed1f94158338a69a2d5f5dc4f9a555385118c995c408ecc064b6931",
+  "bytes": 7941
+ },
+ "Z1900000238.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z1900000238?language=rus",
+  "sha256": "b39f94e08487145905ffc4a71bf6a4cba2cec4c32a003f9642f4bf217848afd6",
+  "bytes": 7479
+ },
+ "Z220000001K.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z220000001K?language=kaz",
+  "sha256": "efe38cbd0744d1dfe6a9ad9a213511fcd74a9d8dd600e4bcc0d644bd829fe97e",
+  "bytes": 52452
+ },
+ "Z220000001K.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z220000001K?language=rus",
+  "sha256": "c2baefa9a926db4f00b2f03aee4b8a8dc843664cf0fb96258515d557b35c04a9",
+  "bytes": 52387
+ },
+ "Z2200000142.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z2200000142?language=kaz",
+  "sha256": "8d0e14075128c8a5012d282c0694b4aabac621ffba3c9a7a4ed8f2730d87b8ff",
+  "bytes": 10165
+ },
+ "Z2200000142.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z2200000142?language=rus",
+  "sha256": "23a5531712b28de7bc6a4a212f7a143ba959f7fc9d868e3a2528e506330bd752",
+  "bytes": 10039
+ },
+ "Z980000284_.kaz.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z980000284_?language=kaz",
+  "sha256": "8c05d3216455b02109a5d801397cac763c23660af305ca57f4352e13e3ad8bc5",
+  "bytes": 20914
+ },
+ "Z980000284_.rus.json": {
+  "url": "https://adilet.zan.kz/api/documents/by-ngr/Z980000284_?language=rus",
+  "sha256": "cb219e76a070a2b18c662fee799460c4d49ab3a93c998f8e199fd05441d55dc4",
+  "bytes": 21284
+ }
+}
