@@ -5,7 +5,7 @@ SITE = Path(__file__).absolute().parent
 ROOT = SITE.parent
 DATA = ROOT / "data"
 DIST = SITE / "dist"
-ORDER = ["1995", "1998", "2007", "2011", "2017", "2019", "2022a", "2022b"]
+ORDER = ["1995", "1998", "2007", "2011", "2017", "2019", "2022a", "2022b", "2026"]
 RANK = {a: i for i, a in enumerate(ORDER)}
 WORD = re.compile(r"\w+")
 LANG = {"rus": "ru", "kaz": "kk", "eng": "en"}
@@ -90,7 +90,7 @@ def authors(runs):
 
 
 def replay(arts, days, picture):
-    reader, hist, pic = [], [], {d: [] for d in days}
+    reader, hist, pic, last = [], [], {d: [] for d in days}, {}
     for art in arts:
         t = art["first"]
         runs = [[t, "1995"]] if t is not None and picture else None
@@ -135,8 +135,40 @@ def replay(arts, days, picture):
             out.append(r)
             hist.append(h)
         assert t == art["last"], art["id"]
+        if runs:
+            last[art["id"]] = runs
         reader.append({"id": art["id"], "sec": art["section"], "f": art["first"], "e": out})
-    return reader, hist, pic
+    return reader, hist, pic, last
+
+
+def rle(xs):
+    out = []
+    for x in xs:
+        if out and out[-2] == x:
+            out[-1] += 1
+        else:
+            out += [x, 1]
+    return out
+
+
+def carried(k26, kept, last):
+    own = {}
+    for i, runs in last.items():
+        own[i] = [RANK[a] for t, a in runs for _ in t]
+        last[i] = "".join(t for t, _ in runs)
+    out = []
+    for art in k26:
+        t = art["first"]
+        who, src = [RANK["2026"]] * len(t), [""] * len(t)
+        for r in (kept.get(art["id"]) or {}).get("runs", []):
+            f = str(r["from"])
+            assert t[r["start"]:r["end"]] == last[f][r["fromStart"]:r["fromEnd"]], (art["id"], r)
+            for k in range(r["end"] - r["start"]):
+                who[r["start"] + k], src[r["start"] + k] = own[f][r["fromStart"] + k], f
+        ms = list(WORD.finditer(t))
+        out.append([art["id"], art["section"], rle([max(who[m.start():m.end()]) for m in ms]),
+                    rle([src[m.start()] for m in ms])])
+    return out
 
 
 def eng_texts(ngr):
@@ -259,11 +291,11 @@ def main():
     pic = None
     edits = {}
     for lang in ("rus", "kaz"):
-        r, h, p = replay(hist["k95"][lang], days, lang == "rus")
+        r, h, p, fin = replay(hist["k95"][lang], days, lang == "rus")
         k95[LANG[lang]] = r
         edits[lang] = h
         if lang == "rus":
-            pic = p
+            pic, last = p, fin
         k26[LANG[lang]] = {a["id"]: a["first"] for a in hist["k26"][lang]}
     en95, sec95en = eng_texts("K950001000_")
     en26, sec26en = eng_texts("K2600000000")
@@ -307,13 +339,25 @@ def main():
     cmp = compare_out(compare, hist)
     pw = powers_out(load("powers.json"))
 
+    frames = [{"day": d, "arts": pic[d]} for d in days]
+    tl = [[d, sum(e.get("add", 0) for e in edits["rus"] if e["d"] == d), sum(e.get("rem", 0) for e in edits["rus"] if e["d"] == d),
+           len({e["id"] for e in edits["rus"] if e["d"] == d})] for d in days]
+    tl[0][1:] = [sum(n for a in pic[days[0]] for n in a[2][1::2]), 0, len(pic[days[0]])]
+    if compare:
+        new = carried(hist["k26"]["rus"], compare["kept"]["rus"]["articles"], last)
+        frames.append({"day": 20260701, "arts": new})
+        fresh = sum(n for a in new for k, n in zip(a[2][::2], a[2][1::2]) if k == RANK["2026"])
+        tl.append([20260701, fresh, sum(n for a in pic[days[-1]] for n in a[2][1::2]), len(new)])
+    cloth = {"frames": frames, "k95": [{"id": a["id"], "f": a["f"], "e": a["e"]} for a in k95["ru"]], "k26": k26["ru"]}
+
     stats = {"arts95": sum(1 for i in ids95 if i != "preamble"), "arts26": sum(1 for a in hist["k26"]["rus"] if a["id"] != "preamble"),
              "redactions": len(days), "edits": n_ru, "editsKk": n_kk, "own": own_ru, "ownKk": own_kk,
              "passages": passages, "tests": len(charter) or None, "findings": len(findings) or None,
-             "theorems": sum(len(f.get("lean", [])) for f in findings) or None, "rules": len(pw["rules"]) if pw else None}
+             "theorems": sum(len(f.get("lean", [])) for f in findings) or None, "rules": len(pw["rules"]) if pw else None,
+             "unexplained": sum(1 for e in edits["rus"] if e["s"] == "none" and e.get("op") != "x"), **(load("audit.json") or {})}
     boot = {"stats": stats, "days": days, "red": red,
             "acts": [{k: a[k] for k in ("id", "ngr", "name", "day", "days")} for a in actlist],
-            "pic": [{"day": d, "arts": pic[d]} for d in days], "findings": findings,
+            "tl": tl, "findings": findings,
             "has": {"compare": compare is not None, "powers": pw is not None, "charter": bool(charter)},
             "enDays": sorted({d for v in en95.values() for d, _ in v}),
             "toc": {"k95": toc(hist["k95"]["rus"], sec95en or hist["sections"]["k95.rus"]),
@@ -329,6 +373,7 @@ def main():
     dump("k95", k95out)
     dump("k26", k26out)
     dump("acts", actlist)
+    dump("cloth", cloth)
     dump("compare", cmp)
     if pw:
         dump("powers", pw)
@@ -337,8 +382,9 @@ def main():
     html = (SITE / "index.html").read_text()
     blob = json.dumps(boot, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     (DIST / "index.html").write_text(html.replace("__BOOT__", blob))
-    for f in ("app.js", "style.css"):
-        shutil.copy(SITE / f, DIST / f)
+    for f in ("app.js", "style.css", "card.png"):
+        if (SITE / f).exists():
+            shutil.copy(SITE / f, DIST / f)
     for f in sorted(DIST.rglob("*")):
         if f.is_file():
             print(f"{f.stat().st_size:>9,}  {f.relative_to(DIST)}")
