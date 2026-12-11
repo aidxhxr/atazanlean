@@ -4,3 +4,9 @@ import AtaZan.K95
 import AtaZan.K26
 import AtaZan.Acts
 import AtaZan.Passages
+import AtaZan.Compare
+import AtaZan.Rules
+import AtaZan.Lang
+import AtaZan.Charter
+import AtaZan.Bills
+import AtaZan.Tests.Mutation
