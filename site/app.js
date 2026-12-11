@@ -2,17 +2,35 @@
 const B = JSON.parse(document.getElementById('boot').textContent);
 const main = document.getElementById('main');
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const ORDER = ['1995', '1998', '2007', '2011', '2017', '2019', '2022a', '2022b'];
+const ORDER = ['1995', '1998', '2007', '2011', '2017', '2019', '2022a', '2022b', '2026'];
+const SLOT = [0, 1, 2, 7, 3, 7, 4, 5, 6];
+const KEYS = [[0, '1995 original'], [1, '1998 law'], [2, '2007 law'], [3, '2017 law'], [4, '2022 referendum'], [5, 'Sept 2022 law'], [6, 'new in 2026'], [7, '2011 and 2019 laws']];
+const WROTE = ['Written in 1995', 'Inserted by the 1998 law', 'Inserted by the 2007 law', 'Inserted by the 2011 law', 'Inserted by the 2017 law', 'Inserted by the 2019 law', 'Inserted by the June 2022 referendum', 'Inserted by the September 2022 law', 'New in 2026'];
+const EVENT = {
+  19950830: t => `Adopted by referendum on 30 August 1995, with ${t[3] - 1} articles and a preamble.`,
+  19981007: () => 'The President’s term goes from five years to seven, and the upper age limit of 65 is dropped.',
+  20070521: () => 'The term returns to five years. The two-term limit stops applying to the First President, and the text names Astana as the capital.',
+  20110202: t => `${t[1]} new words let the President call an early presidential election.`,
+  20170310: t => `The 2017 law changes ${t[3]} articles and adds the First President’s status to the things that may never change.`,
+  20190323: () => 'The capital is renamed. “Астана” becomes “Нур-Султан”.',
+  20220608: () => 'After the referendum of 5 June 2022 the First President leaves the text. The death penalty is forbidden, and land belongs to the people.',
+  20220917: () => 'One seven-year term with no re-election, and the capital is “Астана” again.',
+  20230101: () => 'The deferred part of the referendum takes effect. The Constitutional Council becomes the Constitutional Court.',
+  20260701: (t, f) => f ? `A new Constitution replaces the old one. ${num(f.total[6])} of its ${num(f.len.length)} words are new, and the rest are carried over from the 1995 text.` : 'A new Constitution replaces the old one.',
+};
 const LABEL = { 1995: '1995 original', 1998: '1998 law', 2007: '2007 law', 2011: '2011 law', 2017: '2017 law', 2019: '2019 law', '2022a': '2022 referendum', '2022b': 'September 2022 law' };
 const ACT = Object.fromEntries(B.acts.map(a => [a.id, a]));
 const LANGS = { ru: 'Русский', kk: 'Қазақша', en: 'English' };
 const LANGNAME = { ru: 'Russian', kk: 'Kazakh', en: 'English' };
 const DOC = { k95: '1995 Constitution', k26: '2026 Constitution' };
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const LAST = B.days[B.days.length - 1];
 const S = { lang: 'ru', day: LAST, hl: null, hlang: 'ru', clang: 'ru', kind: null, holder: null, warticle: null };
 
 const fmt = d => { const s = String(d); return `${+s.slice(6)} ${MON[+s.slice(4, 6) - 1]} ${s.slice(0, 4)}`; };
+const longDate = d => { const s = String(d); return `${+s.slice(6)} ${MONTH[+s.slice(4, 6) - 1]} ${s.slice(0, 4)}`; };
+const yr = d => { const s = String(d); return +s.slice(0, 4) + (+s.slice(4, 6) - 1) / 12 + (+s.slice(6) - 1) / 365; };
 const num = n => Number(n).toLocaleString('en-US');
 const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '0%';
 const adilet = ngr => `https://adilet.zan.kz/rus/docs/${ngr}`;
@@ -42,7 +60,6 @@ const svg = (tag, a) => { const el = document.createElementNS('http://www.w3.org
 const cache = {};
 const load = n => cache[n] || (cache[n] = fetch(`d/${n}.json`).then(r => { if (!r.ok) throw new Error(`d/${n}.json ${r.status}`); return r.json(); }));
 const cssv = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const colors = () => ORDER.map((_, i) => cssv(`--c${i}`));
 
 function seg(opts, cur, on) {
   return h('div', { class: 'seg', role: 'group' }, opts.map(([v, label, dis]) =>
@@ -124,140 +141,279 @@ document.addEventListener('click', e => {
 });
 
 function viewHome() {
-  const s = B.stats, out = [];
-  const tiles = [
-    ['Articles', num(s.arts95 + s.arts26), `${s.arts95} in the 1995 text, ${s.arts26} in 2026`],
-    ['Redactions', s.redactions, 'of the 1995 text, from 1995 to 2023'],
-    ['Edits replayed', num(s.edits), `in Russian; ${num(s.editsKk)} in Kazakh`],
-    ['Found word for word in their act', pct(s.own, s.edits), `${s.own} of ${s.edits} Russian edits`],
-    s.passages && ['Passages proved', num(s.passages), 'inserted words shown in both article and act'],
-    s.tests && ['Charter tests', num(s.tests), 'run on the 2026 text'],
+  const s = B.stats;
+  const figs = [
+    [num(s.arts95 + s.arts26), `articles: ${s.arts95} in the 1995 text, ${s.arts26} in 2026`],
+    [s.redactions, 'redactions of the 1995 text, 1995 to 2023'],
+    [num(s.edits), `edits replayed in Russian, ${num(s.editsKk)} in Kazakh`],
+    [pct(s.own, s.edits), 'of those edits found word for word in their own act'],
+    s.proved && [num(s.proved), 'theorems checked by Lean, with no gaps'],
+    s.rules && [num(s.rules), 'rules read and checked against the text'],
   ].filter(Boolean);
-  out.push(h('section', null,
-    h('h1', null, 'Kazakhstan’s Constitution as code a computer can check'),
-    h('p', { class: 'lede' }, 'The 1995 Constitution in all nine of its redactions and the 2026 Constitution, in Russian and Kazakh, written in Lean. Every amendment is replayed letter by letter, and every change is looked up in the act that made it.'),
-    h('div', { class: 'stats' }, tiles.map(([l, v, n]) => h('div', { class: 'stat' }, h('div', { class: 'l' }, l), h('div', { class: 'v' }, v), h('div', { class: 'n' }, n))))));
-  out.push(picture());
+  const out = [cloth(), h('section', { class: 'intro' },
+    h('p', null, 'Both of Kazakhstan’s constitutions as code a computer can check: the 1995 text with every law that amended it, and the 2026 text that replaced it, in Russian and Kazakh. Replaying every change letter by letter showed that ',
+      h('a', { href: '#finding-four-words' }, 'four words in the 2026 text restart the count of presidential terms'), ', that ',
+      h('a', { href: '#finding-unchangeable-not-self' }, 'the clause that makes a rule unchangeable does not protect itself'), ', and that ',
+      h('a', { href: '#history' }, `${s.unexplained} changes to the official text have no law behind them`), '.'),
+    h('div', { class: 'go' }, h('a', { class: 'btn solid big', href: '#write' }, 'Write an amendment'), h('a', { class: 'btn big', href: '#method' }, 'How it works'), h('a', { class: 'btn big', href: '#articles' }, 'Read the articles')),
+    h('div', { class: 'figs' }, figs.map(([v, l]) => h('div', { class: 'fig' }, h('b', null, v), h('span', null, l)))))];
   if (B.findings.length) out.push(findings());
   return out;
 }
 
-function picture() {
-  const n = B.pic.length;
-  let idx = n - 1, layout = null, hover = null, timer = null;
-  const canvas = h('canvas', { role: 'img', 'aria-label': 'Every word of the 1995 Constitution, one mark per word, coloured by the act that wrote it' });
-  const range = h('input', { type: 'range', min: 0, max: n - 1, step: 1, value: idx, 'aria-label': 'Redaction' });
-  const play = h('button', { type: 'button', class: 'btn' }, 'Replay');
-  const cap = h('div', { class: 'cap' });
-  const legend = h('div', { class: 'legend' });
-  const ticks = h('div', { class: 'ticks', 'aria-hidden': 'true' }, B.pic.map((p, i) =>
-    h('span', { class: i && i < n - 1 ? 'mid' : null, style: `left:calc(8px + ${i / (n - 1)} * (100% - 16px))` }, tickLabel(p.day))));
+function cloth() {
+  const N = B.tl.length, T0 = 1995, T1 = 2027.3, DIM = .3;
+  const when = B.tl.map(t => yr(t[0]));
+  const q0 = B.tl.findIndex(t => String(t[0]) === new URLSearchParams(location.search).get('day'));
+  let C = null, F = null, L = null, idx = q0 < 0 ? N - 1 : q0, pos = when[idx], hover = -1, flashAt = 0, raf = 0, timer = 0, playing = false, dragging = false, tapped = -1;
+  const canvas = h('canvas', { role: 'img', 'aria-label': 'Every word of the Constitution as one mark, in reading order, coloured by the law that wrote it' });
   const box = h('div', { class: 'pic' }, canvas);
-  const totals = B.pic.map(p => { const c = new Array(ORDER.length).fill(0); for (const a of p.arts) for (let i = 0; i < a[2].length; i += 2) c[a[2][i]] += a[2][i + 1]; return c; });
+  const strip = svg('svg', { 'aria-hidden': 'true' });
+  const range = h('input', { type: 'range', min: 0, max: N - 1, step: 1, value: idx, 'aria-label': 'Redaction of the Constitution', style: 'pointer-events:none' });
+  const handLabel = h('b');
+  const hand = h('div', { class: 'hand' }, handLabel);
+  const tl = h('div', { class: 'tl' }, strip, range, hand);
+  const ICON = { play: 'M6 3.5v13l11-6.5z', pause: 'M5 3.5h3.6v13H5zM11.4 3.5H15v13h-3.6z' };
+  const icon = svg('path', { d: ICON.play });
+  const playSvg = svg('svg', { viewBox: '0 0 20 20', 'aria-hidden': 'true' });
+  playSvg.append(icon);
+  const play = h('button', { type: 'button', class: 'play', 'aria-label': 'Play from 1995 to 2026', title: 'Play from 1995 to 2026' }, playSvg);
+  const dayEl = h('b'), countEl = h('span'), evEl = h('p', { class: 'ev', 'aria-live': 'polite' }), keys = h('div', { class: 'keys' });
+  const slotOf = d => d >= 20260701 ? 6 : SLOT[ORDER.indexOf(B.red[d])];
 
-  function build(width) {
-    const cols = width >= 900 ? 3 : width >= 560 ? 2 : 1, gap = 28;
-    const pitch = width >= 560 ? 3 : 2, mark = width >= 560 ? 2 : 1.5, rowH = width >= 560 ? 7 : 6;
-    const colW = (width - (cols - 1) * gap) / cols, cap = Math.floor(colW / pitch);
-    const per = B.pic.map(p => {
-      const rows = [];
-      let sec;
-      p.arts.forEach((a, ai) => {
-        if (rows.length && a[1] !== sec) rows.push(null);
-        sec = a[1];
-        const w = a[2].reduce((s, v, i) => i % 2 ? s + v : s, 0);
-        for (let k = 0; k < Math.max(w, 1); k += cap) rows.push([ai, k, Math.min(cap, w - k)]);
+  function prepare() {
+    const k95 = Object.fromEntries(C.k95.map(a => [a.id, a]));
+    F = C.frames.map((f, fi) => {
+      const k26 = f.day >= 20260701, own = k26 ? 8 : ORDER.indexOf(B.red[f.day]);
+      const arts = [], len = [], rank = [], art = [], st = [], en = [], fresh = [], line = [];
+      f.arts.forEach(([id, sec, rle, src], ai) => {
+        const r = k26 ? { text: C.k26[id], ins: [] } : textAt(k95[id], f.day);
+        const text = r.text || '', ms = [...text.matchAll(WORD)], who = [], from = [];
+        for (let i = 0; i < rle.length; i += 2) for (let k = 0; k < rle[i + 1]; k++) who.push(rle[i]);
+        for (let i = 0; src && i < src.length; i += 2) for (let k = 0; k < src[i + 1]; k++) from.push(src[i]);
+        if (who.length !== ms.length) console.warn('word count differs', f.day, id, who.length, ms.length);
+        arts.push({ id, sec, text, at: len.length, from });
+        ms.forEach((m, k) => {
+          const a = m.index, b = a + m[0].length, w = who[k] ?? 0;
+          line.push(k > 0 && text.slice(en[en.length - 1], a).includes('\n') ? 1 : 0);
+          len.push(Math.min(m[0].length, 24)); rank.push(w); art.push(ai); st.push(a); en.push(b);
+          fresh.push(fi > 0 && w === own && (k26 || (r.ins || []).some(([p, q]) => a < q && b > p)) ? 1 : 0);
+        });
       });
-      return rows;
+      const total = new Array(8).fill(0), by = Array.from({ length: 8 }, () => []);
+      rank.forEach((w, i) => { total[SLOT[w]]++; by[SLOT[w]].push(i); });
+      return { day: f.day, k26, arts, len, rank, art, st, en, fresh, line, total, by, letters: len.reduce((a, b) => a + b, 0) };
     });
-    const maxRows = Math.max(...per.map(r => Math.ceil(r.length / cols)));
-    return { cols, gap, pitch, mark, rowH, colW, cap, per, perCol: maxRows, height: maxRows * rowH };
   }
-  function place(rows, L) {
-    const perCol = Math.ceil(rows.length / L.cols);
-    return rows.map((r, i) => r && { r, x: Math.floor(i / perCol) * (L.colW + L.gap), y: (i % perCol) * L.rowH });
+
+  function flow(fr, u, W, P, out) {
+    let x = 0, row = 0, start = 0;
+    const n = fr.len.length;
+    for (let i = 0; i < n; i++) {
+      const w = Math.max(P.min, fr.len[i] * u);
+      let gap = i === 0 ? 0 : fr.art[i] !== fr.art[i - 1] ? P.G : fr.line[i] ? P.p : P.g;
+      if (x > 0 && x + gap + w > W) { if (out) out.rows.push([start, i, x]); row++; x = 0; gap = 0; start = i; }
+      x += gap;
+      if (out) { out.x[i] = x; out.w[i] = w; out.row[i] = row; }
+      x += w;
+    }
+    if (out) out.rows.push([start, n, 0]);
+    return row + 1;
   }
+  function place(fr) {
+    const n = fr.len.length, out = { x: new Float32Array(n), w: new Float32Array(n), row: new Uint16Array(n), rows: [] };
+    flow(fr, L.u, L.W, L.P, out);
+    for (const [a, b, used] of out.rows) {
+      if (!used || used < L.W * .8) continue;
+      const k = L.W / used;
+      for (let i = a; i < b; i++) { out.x[i] *= k; out.w[i] *= k; }
+    }
+    out.runs = Array.from({ length: 8 }, () => []);
+    for (let i = 0, j; i < n; i = j) {
+      for (j = i + 1; j < n && fr.rank[j] === fr.rank[i] && out.row[j] === out.row[i] && fr.art[j] === fr.art[i] && !fr.line[j]; j++);
+      out.runs[SLOT[fr.rank[i]]].push([out.x[i], out.x[j - 1] + out.w[j - 1], out.row[i], fr.art[i]]);
+    }
+    return out;
+  }
+  function measure(W) {
+    const P = W >= 900 ? { bar: 6, pitch: 10, g: 1.5, p: 3, G: 9, min: 1.5 } : W >= 560 ? { bar: 5, pitch: 8, g: 1, p: 2, G: 6, min: 1 } : { bar: 4, pitch: 6, g: 0, p: 1.5, G: 4, min: .5 };
+    const want = document.documentElement.dataset.card ? 400 : W >= 560 ? Math.max(260, Math.min(600, innerHeight - 480)) : 384;
+    const rows = Math.round(want / P.pitch), big = F.reduce((a, b) => b.letters > a.letters ? b : a);
+    let lo = .05, hi = 8;
+    for (let i = 0; i < 24; i++) { const mid = (lo + hi) / 2; if (flow(big, mid, W, P) <= rows) lo = mid; else hi = mid; }
+    return { W, P, u: lo, rows, height: rows * P.pitch - (P.pitch - P.bar), frames: [], col: KEYS.map(k => cssv(`--k${k[0]}`)), ink: cssv('--ink') };
+  }
+
   function draw() {
-    const width = box.clientWidth;
-    if (!width) return;
-    if (!layout || layout.width !== width) { layout = build(width); layout.width = width; }
-    const L = layout, dpr = devicePixelRatio || 1, ctx = canvas.getContext('2d');
-    canvas.width = Math.round(width * dpr); canvas.height = Math.round(L.height * dpr); canvas.style.height = L.height + 'px';
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, width, L.height);
-    const col = colors(), p = B.pic[idx], placed = place(L.per[idx], L);
-    L.placed = placed;
-    for (const it of placed) {
-      if (!it) continue;
-      const [ai, k0, cnt] = it.r, rle = p.arts[ai][2];
-      let k = 0;
-      for (let i = 0; i < rle.length; i += 2) {
-        const a = Math.max(k, k0), b = Math.min(k + rle[i + 1], k0 + cnt);
-        if (b > a) { ctx.fillStyle = col[rle[i]]; for (let j = a; j < b; j++) ctx.fillRect(it.x + (j - k0) * L.pitch, it.y, L.mark, L.rowH - 2); }
-        k += rle[i + 1];
+    const W = box.clientWidth;
+    if (!W || !F) return;
+    if (!L || L.W !== W) L = measure(W);
+    const fr = F[idx], lay = L.frames[idx] || (L.frames[idx] = place(fr)), P = L.P, dpr = devicePixelRatio || 1, ctx = canvas.getContext('2d');
+    const cw = Math.round(W * dpr), ch = Math.round(L.height * dpr);
+    if (canvas.width !== cw || canvas.height !== ch) { canvas.width = cw; canvas.height = ch; canvas.style.height = L.height + 'px'; }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, L.height);
+    for (let s = 0; s < 8; s++) {
+      if (!lay.runs[s].length) continue;
+      ctx.fillStyle = L.col[s];
+      for (const lit of hover < 0 ? [0] : [0, 1]) {
+        ctx.globalAlpha = hover < 0 || lit ? 1 : DIM; ctx.beginPath();
+        for (const r of lay.runs[s]) if (hover < 0 || (r[3] === hover) === !!lit) ctx.rect(r[0], r[2] * P.pitch, r[1] - r[0], P.bar);
+        ctx.fill();
       }
-      if (hover === ai) { ctx.fillStyle = cssv('--gold'); ctx.fillRect(it.x, it.y + L.rowH - 2, cnt * L.pitch - 1, 1.5); }
     }
-    const t = totals[idx], words = t.reduce((a, b) => a + b, 0);
-    cap.replaceChildren(h('b', null, fmt(p.day)), ` · ${redLabel(p.day)} · ${num(words)} words`);
-    legend.replaceChildren(...ORDER.map((a, i) => h('span', { class: t[i] ? null : 'off' }, h('i', { style: `background:${col[i]}` }), LABEL[a], ' ', h('b', null, num(t[i])))));
-    range.value = idx;
+    ctx.globalAlpha = 1;
+    const k = flashAt ? (performance.now() - flashAt) / 1100 : 1;
+    if (k < 1) {
+      ctx.fillStyle = L.ink; ctx.globalAlpha = .9 * (1 - k) ** 2; ctx.beginPath();
+      for (let i = 0; i < fr.fresh.length; i++) if (fr.fresh[i]) ctx.rect(lay.x[i] - 1, lay.row[i] * P.pitch - 1, lay.w[i] + 2, P.bar + 2);
+      ctx.fill(); ctx.globalAlpha = 1;
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(draw);
+    } else flashAt = 0;
+    canvas.classList.add('in');
   }
-  function hit(ev) {
-    if (!layout || !layout.placed) return null;
-    const r = canvas.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top, L = layout;
-    for (const it of L.placed) if (it && y >= it.y && y < it.y + L.rowH && x >= it.x && x < it.x + L.colW) {
-      const k = Math.floor((x - it.x) / L.pitch);
-      return k < it.r[2] + 2 ? it.r[0] : null;
+
+  function caption() {
+    const t = B.tl[idx], fr = F && F[idx], d = t[0];
+    dayEl.textContent = longDate(d);
+    const arts = fr ? fr.arts.filter(a => a.id !== 'preamble').length : t[3], words = fr ? fr.len.length : null;
+    countEl.textContent = `${d >= 20260701 ? '2026' : '1995'} Constitution · ${arts} articles${words ? ` · ${num(words)} words` : ''}`;
+    evEl.textContent = EVENT[d] ? EVENT[d](t, fr) : '';
+    put(keys, KEYS.map(([s, label]) => h('span', { class: fr && !fr.total[s] ? 'off' : null }, h('i', { style: `background:var(--k${s})` }), label, fr ? h('b', null, num(fr.total[s])) : null)));
+    range.value = idx;
+    range.setAttribute('aria-valuetext', longDate(d));
+  }
+  const tx = t => 8 + (t - T0) / (T1 - T0) * (tl.clientWidth - 16);
+  function placeHand() { hand.style.left = tx(pos) + 'px'; handLabel.textContent = Math.floor(pos + 1e-6); }
+  function drawStrip() {
+    const W = tl.clientWidth, H = 84, base = H - 26;
+    if (!W) return;
+    strip.setAttribute('viewBox', `0 0 ${W} ${H}`); strip.replaceChildren();
+    strip.append(svg('line', { x1: 0, x2: W, y1: base + .5, y2: base + .5, stroke: cssv('--hair'), 'stroke-width': 1 }));
+    for (let y = 1995; y <= 2025; y += 5) {
+      const x = tx(y), t = svg('text', { x, y: H - 4, 'text-anchor': y === 1995 ? 'start' : 'middle', class: y % 10 ? 'mid' : '' });
+      t.textContent = y;
+      strip.append(svg('line', { x1: x, x2: x, y1: base, y2: base + 5, stroke: cssv('--line'), 'stroke-width': 1 }), t);
     }
-    return null;
+    const max = Math.max(...B.tl.map(t => t[1] + t[2]));
+    B.tl.forEach((t, i) => {
+      const hgt = 7 + 45 * Math.sqrt((t[1] + t[2]) / max), x = tx(when[i]);
+      strip.append(svg('rect', { x: x - 2, y: base - hgt, width: 4, height: hgt, fill: cssv(`--k${slotOf(t[0])}`) }));
+    });
+    placeHand();
+  }
+  function setFrame(i, lit) {
+    idx = i; hover = -1; tapped = -1; hideTip();
+    flashAt = lit && !RM && F && F[i].fresh.some(Boolean) ? performance.now() : 0;
+    caption(); draw();
+  }
+  const frameAt = t => { let i = 0; while (i < N - 1 && when[i + 1] <= t + 1e-9) i++; return i; };
+  function stop() { playing = false; clearTimeout(timer); cancelAnimationFrame(raf); icon.setAttribute('d', ICON.play); play.setAttribute('aria-label', 'Play from 1995 to 2026'); if (flashAt) draw(); }
+  function step() {
+    if (idx >= N - 1) return stop();
+    const from = pos, to = when[idx + 1], t0 = performance.now(), dur = RM ? 1 : 700;
+    const tick = now => {
+      const k = Math.min(1, (now - t0) / dur);
+      pos = from + (to - from) * (k < .5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2); placeHand();
+      if (k < 1) { raf = requestAnimationFrame(tick); return; }
+      setFrame(idx + 1, true);
+      timer = setTimeout(step, 1700);
+    };
+    raf = requestAnimationFrame(tick);
+  }
+  play.onclick = () => {
+    if (playing) return stop();
+    playing = true; icon.setAttribute('d', ICON.pause); play.setAttribute('aria-label', 'Pause');
+    if (idx >= N - 1) { pos = when[0]; placeHand(); setFrame(0); timer = setTimeout(step, 1100); } else step();
+  };
+  function drag(ev) {
+    const r = tl.getBoundingClientRect(), x = ev.clientX - r.left;
+    let t = Math.max(when[0], Math.min(T1 - .3, T0 + (x - 8) / (r.width - 16) * (T1 - T0)));
+    const near = when.reduce((a, b) => Math.abs(tx(b) - x) < Math.abs(tx(a) - x) ? b : a);
+    if (Math.abs(tx(near) - x) < 7) t = near;
+    pos = t; placeHand();
+    const i = frameAt(t);
+    if (i !== idx) setFrame(i, i === idx + 1);
+  }
+  tl.addEventListener('pointerdown', ev => { stop(); dragging = true; tl.setPointerCapture(ev.pointerId); drag(ev); });
+  tl.addEventListener('pointermove', ev => { if (dragging) drag(ev); });
+  tl.addEventListener('pointerup', () => { dragging = false; });
+  tl.addEventListener('pointercancel', () => { dragging = false; });
+  range.addEventListener('input', () => { stop(); pos = when[+range.value]; placeHand(); setFrame(+range.value, +range.value === idx + 1); });
+
+  function hit(ev) {
+    if (!L || !L.frames[idx]) return -1;
+    const lay = L.frames[idx], r = canvas.getBoundingClientRect(), x = ev.clientX - r.left, y = ev.clientY - r.top;
+    const row = lay.rows[Math.floor(y / L.P.pitch)];
+    if (!row) return -1;
+    let best = -1, d = 6;
+    for (let i = row[0]; i < row[1]; i++) {
+      const dx = x < lay.x[i] ? lay.x[i] - x : x > lay.x[i] + lay.w[i] ? x - lay.x[i] - lay.w[i] : 0;
+      if (dx < d) { d = dx; best = i; }
+    }
+    return best;
+  }
+  function phrase(fr, i, back, fwd) {
+    const a = fr.arts[fr.art[i]], t = a.text, end = a.at + (fr.arts[fr.art[i] + 1] ? fr.arts[fr.art[i] + 1].at - a.at : fr.len.length - a.at);
+    const l0 = t.lastIndexOf('\n', fr.st[i] - 1) + 1, l1 = t.indexOf('\n', fr.en[i]) < 0 ? t.length : t.indexOf('\n', fr.en[i]);
+    let p = i, q = i;
+    while (p > a.at && i - p < back && fr.st[p - 1] >= l0) p--;
+    while (q < end - 1 && q - i < fwd && fr.en[q + 1] <= l1) q++;
+    return { a, before: t.slice(fr.st[p], fr.st[i]), word: t.slice(fr.st[i], fr.en[i]), after: t.slice(fr.en[i], fr.en[q]), more0: fr.st[p] > l0, more1: fr.en[q] < l1 - 1 };
+  }
+  function tipFor(ev, i) {
+    const fr = F[idx], ph = phrase(fr, i, 5, 6), a = ph.a, w = fr.rank[i], doc = fr.k26 ? 'k26' : 'k95';
+    const sec = (B.toc[doc].find(t => t[2].includes(a.id)) || [])[1], src = a.from[i - a.at];
+    const wrote = fr.k26 && w < 8 ? `Carried over from ${src === 'preamble' ? 'the preamble' : 'article ' + src} of the 1995 text. ${WROTE[w]}.` : WROTE[w];
+    showTip(ev.clientX, ev.clientY,
+      h('div', { class: 'h' }, artName(a.id), sec && a.id !== 'preamble' ? ` · ${sec}` : ''),
+      h('div', { class: 'q', lang: 'ru' }, ph.more0 ? '… ' : '', ph.before, h('b', { style: `text-decoration-color:var(--k${SLOT[w]})` }, ph.word), ph.after, ph.more1 ? ' …' : ''),
+      h('div', { class: 'f' }, h('i', { style: `background:var(--k${SLOT[w]})` }), wrote));
+  }
+  function open(i) {
+    const fr = F[idx], ph = phrase(fr, i, 2, 2);
+    S.day = fr.k26 ? S.day : fr.day; S.lang = 'ru'; S.hl = (ph.before + ph.word + ph.after).trim();
+    location.hash = `article-${fr.k26 ? 'k26' : 'k95'}-${ph.a.id}`;
   }
   canvas.addEventListener('pointermove', ev => {
-    const ai = hit(ev);
-    if (ai !== hover) { hover = ai; draw(); }
-    if (ai == null) { hideTip(); return; }
-    const a = B.pic[idx].arts[ai], c = {};
-    for (let i = 0; i < a[2].length; i += 2) c[a[2][i]] = (c[a[2][i]] || 0) + a[2][i + 1];
-    const col = colors();
-    showTip(ev.clientX, ev.clientY, h('div', null, h('b', null, artName(a[0])), a[1] ? ` · Section ${a[1]}` : ''),
-      Object.keys(c).sort((x, y) => x - y).map(k => h('div', { class: 'r' }, h('span', null, h('i', { style: `background:${col[k]};height:8px;width:8px;border-radius:2px` }), LABEL[ORDER[k]]), h('b', null, num(c[k])))),
-      h('div', { class: 'muted', style: 'margin-top:4px' }, 'Click to read this article on this day'));
+    if (ev.pointerType === 'touch' || !F) return;
+    const i = hit(ev), a = i < 0 ? -1 : F[idx].art[i];
+    if (a !== hover) { hover = a; draw(); }
+    if (i < 0) hideTip(); else tipFor(ev, i);
   });
-  canvas.addEventListener('pointerleave', () => { hover = null; hideTip(); draw(); });
+  canvas.addEventListener('pointerleave', () => { if (hover >= 0) { hover = -1; draw(); } hideTip(); });
   canvas.addEventListener('click', ev => {
-    const ai = hit(ev);
-    if (ai == null) return;
-    S.day = B.pic[idx].day; S.lang = 'ru'; S.hl = null;
-    location.hash = `article-k95-${B.pic[idx].arts[ai][0]}`;
+    const i = hit(ev);
+    if (i < 0 || !F) { hover = tapped = -1; hideTip(); draw(); return; }
+    if (matchMedia('(hover: none)').matches && tapped !== F[idx].art[i]) { tapped = hover = F[idx].art[i]; draw(); tipFor(ev, i); return; }
+    stop(); open(i);
   });
-  range.addEventListener('input', () => { stop(); idx = +range.value; draw(); });
-  function stop() { if (timer) { clearInterval(timer); timer = null; play.textContent = 'Replay'; } }
-  play.onclick = () => {
-    if (timer) return stop();
-    idx = 0; draw(); play.textContent = 'Stop';
-    timer = setInterval(() => { if (idx >= n - 1) return stop(); idx++; draw(); }, 700);
-  };
-  let lastW = 0, raf = 0;
-  const ro = new ResizeObserver(es => { const w = Math.round(es[0].contentRect.width); if (w === lastW) return; lastW = w; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { layout = null; draw(); }); });
+
+  let lastW = 0, rz = 0;
+  const ro = new ResizeObserver(es => { const w = Math.round(es[0].contentRect.width); if (w === lastW) return; lastW = w; cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { L = null; draw(); drawStrip(); }); });
   ro.observe(box);
-  const mo = new MutationObserver(draw);
+  const mo = new MutationObserver(() => { L = null; draw(); drawStrip(); });
   mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   route.cleanup = () => { stop(); ro.disconnect(); mo.disconnect(); };
-  return h('section', null,
-    h('div', { class: 'head' }, h('div', null, h('h2', null, 'Every word of the 1995 Constitution, by the act that wrote it'),
-      h('p', null, 'One mark per word, one row per article, in Russian. Grey words date from 1995; each shade of blue is a later act. Move the slider to replay the nine redactions; hover a row to see its article.'))),
-    box, h('div', { class: 'scrub' }, RM ? h('span') : play, h('div', null, range, ticks)), cap, legend);
+  caption();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { L = null; draw(); drawStrip(); });
+  load('cloth').then(d => { C = d; prepare(); caption(); draw(); drawStrip(); }).catch(e => { box.replaceChildren(h('p', { class: 'empty' }, 'The picture could not load its data. ', String(e.message || e))); });
+  return h('section', { class: 'hero' },
+    h('h1', null, 'Kazakhstan’s Constitution, written in Lean'),
+    h('p', { class: 'sub' }, 'Every word of it from 1995 to 2026, and the law that wrote it.'),
+    box, tl, h('div', { class: 'now' }, play, h('div', { class: 'd' }, dayEl, countEl), evEl), keys);
 }
 
 function findings() {
   return h('section', { id: 'findings' },
-    h('div', { class: 'head' }, h('div', null, h('h2', null, 'Findings'),
-      h('p', null, 'What the checks show. Each quotation below is a Lean theorem: the file compiles only if those words stand in that article on that day.'))),
-    h('div', { class: 'cards' }, B.findings.map(f => h('article', { class: 'card finding', id: `finding-${f.id}` },
-      h('h3', null, f.title), f.summary ? h('p', { class: 'sum' }, f.summary) : null,
-      (f.quotes || []).map(q => h('div', { class: 'quote' }, h('div', { class: 't' }, q.lang === 'en' ? '“' + q.text + '”' : q.text),
+    h('div', { class: 'head' }, h('div', null, h('h2', null, 'What the checks found'),
+      h('p', null, 'Each quotation below is a Lean theorem. The file compiles only if those words stand in that article on that day.'))),
+    h('div', { class: 'finds' }, B.findings.map((f, i) => h('article', { id: `finding-${f.id}` },
+      h('div', null, h('div', { class: 'no' }, String(i + 1).padStart(2, '0')), h('h3', null, f.title), f.summary ? h('p', { class: 'sum' }, f.summary) : null),
+      h('div', null, (f.quotes || []).map(q => h('div', { class: 'quote' }, h('div', { class: 't', lang: q.lang }, q.lang === 'en' ? '“' + q.text + '”' : q.text),
         h('div', { class: 'm' }, h('a', { href: `#article-${q.doc}-${q.article}`, 'data-day': q.day && q.doc === 'k95' ? nearestDay(q.day) : null, 'data-lang': q.lang, 'data-hl': q.text },
           `${DOC[q.doc]}, ${artName(q.article).toLowerCase()}`), `, ${LANGNAME[q.lang]}${q.day ? ', ' + fmt(q.day) : ''}${q.lang === 'en' ? ', unofficial translation' : ''}`))),
-      (f.lean && f.lean.length) || f.file ? h('div', { class: 'chips' }, (f.lean || []).map(t => h('span', { class: 'chip' }, t)), f.file ? h('span', { class: 'chip muted' }, f.file) : null) : null))));
+        f.lean && f.lean.length ? h('details', { class: 'lean' }, h('summary', null, `${f.lean.length} theorem${f.lean.length > 1 ? 's' : ''}${f.file ? ` in ${f.file}` : ''}`),
+          h('div', { class: 'chips' }, f.lean.map(t => h('span', { class: 'chip' }, t.replace(/^AtaZan\.Model\./, ''))))) : null)))));
 }
 const tickLabel = d => { const y = String(d).slice(0, 4); return B.days.filter(x => String(x).startsWith(y)).length > 1 ? `${MON[+String(d).slice(4, 6) - 1]} ${y}` : y; };
 const nearestDay = d => B.days.filter(x => x <= d).pop() || B.days[0];
@@ -268,7 +424,7 @@ async function viewHistory(sel) {
   const rows = acts.map(a => {
     const L = a[lang], own = L.edits.filter(e => e.s === 'own').length;
     return h('tr', { class: 'pick' + (act && a.id === act.id ? ' on' : ''), onclick: () => { location.hash = `history-${a.id}`; } },
-      h('td', { style: 'min-width:200px' }, h('a', { href: `#history-${a.id}` }, LABEL[a.id]), h('div', { class: 'small muted' }, a.name)),
+      h('td', { style: 'min-width:200px' }, h('i', { class: 'sw', style: `background:var(--k${SLOT[ORDER.indexOf(a.id)]})` }), h('a', { href: `#history-${a.id}` }, LABEL[a.id]), h('div', { class: 'small muted' }, a.name)),
       h('td', { class: 'num' }, a.days.map(fmt).join(', ')),
       h('td', { class: 'num' }, L.arts.length), h('td', { class: 'num' }, num(L.add)), h('td', { class: 'num' }, num(L.rem)),
       h('td', { class: 'num' }, L.edits.length), h('td', { class: 'num' }, pct(own, L.edits.length)));
@@ -470,7 +626,7 @@ async function viewArticle([doc, id]) {
         r.text && lang !== 'en' ? [citePre, h('div', { class: 'row' }, h('span', { class: 'note' }, 'Select words in the text to cite them. The line compiles only if they stand there on that day.'), copyBtn(() => citePre.textContent, 'Copy cite'))]
           : h('div', { class: 'note' }, lang === 'en' ? 'Cites work on the Russian and Kazakh texts; the English translation is not in Lean.' : 'No text to cite on this day.')),
       edits.length ? h('div', null, h('h2', { style: 'margin:30px 0 12px' }, 'Changes to this article'), h('div', { class: 'edits' }, edits.map(e => h('div', { class: 'edit' },
-        h('div', { class: 'meta' }, h('a', { href: `#history-${e.a}` }, LABEL[e.a]), h('button', { type: 'button', class: 'btn', style: 'padding:2px 8px;font-size:12.5px', onclick: () => { S.day = e.d; render(); scrollTo(0, 0); } }, fmt(e.d)), badge(e)),
+        h('div', { class: 'meta' }, h('a', { href: `#history-${e.a}` }, LABEL[e.a]), h('button', { type: 'button', class: 'btn sm', onclick: () => { S.day = e.d; render(); scrollTo(0, 0); } }, fmt(e.d)), badge(e)),
         diffText(e.op === 'c' ? { op: 'c', n: e.n.length > 300 ? e.n.slice(0, 300) + ' …' : e.n } : e.op === 'x' ? { op: 'x', rem: 0 } : { o: e.o, n: e.n }))))) : null,
       h('div', { class: 'row', style: 'margin-top:28px' }, nav));
   }
@@ -541,8 +697,8 @@ async function viewPowers() {
   if (S.holder === null && pres) S.holder = pres.h;
   const val = (H, i) => S.kind === 'all' ? Object.values(H.c).reduce((s, v) => s + (v[i] || 0), 0) : (H.c[S.kind] || [])[i] || 0;
   const chartBox = h('div', { class: 'chart' });
-  const yearOf = d => { const s = String(d); return +s.slice(0, 4) + (+s.slice(4, 6) - 1) / 12 + (+s.slice(6) - 1) / 365; };
-  const lineColor = ho => ho === pres ? cssv('--accent') : ho.h === S.holder ? cssv('--ink') : cssv('--line2');
+  const yearOf = yr;
+  const lineColor = ho => ho === pres ? cssv('--k6') : ho.h === S.holder ? cssv('--ink') : cssv('--k7');
   function drawChart() {
     const W = Math.max(280, chartBox.clientWidth), H = W < 560 ? 260 : 340, m = { l: 36, r: 30, t: 22, b: 26 };
     const x0 = 1995, x1 = 2027, x = y => m.l + (y - x0) / (x1 - x0) * (W - m.l - m.r);
@@ -551,10 +707,10 @@ async function viewPowers() {
     const step = max > 100 ? 50 : max > 40 ? 20 : max > 16 ? 10 : max > 8 ? 4 : 2, top = Math.ceil(max / step) * step;
     const y = v => m.t + (1 - v / top) * (H - m.t - m.b);
     const s = svg('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img', 'aria-label': 'Rules per holder on each redaction day, 1995 to 2026' });
-    for (let v = 0; v <= top; v += step) { s.append(svg('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: cssv('--line'), 'stroke-width': 1 })); const t = svg('text', { x: m.l - 6, y: y(v) + 4, 'text-anchor': 'end' }); t.textContent = v; s.append(t); }
+    for (let v = 0; v <= top; v += step) { s.append(svg('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: cssv('--hair'), 'stroke-width': 1 })); const t = svg('text', { x: m.l - 6, y: y(v) + 4, 'text-anchor': 'end' }); t.textContent = v; s.append(t); }
     for (const yr of W < 560 ? [1995, 2005, 2015, 2026] : [1995, 2000, 2005, 2010, 2015, 2020, 2026]) { const t = svg('text', { x: x(yr), y: H - 6, 'text-anchor': 'middle' }); t.textContent = yr; s.append(t); }
     const ch = x(yearOf(20260701));
-    s.append(svg('line', { x1: ch, x2: ch, y1: m.t - 10, y2: H - m.b, stroke: cssv('--ink3'), 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }));
+    s.append(svg('line', { x1: ch, x2: ch, y1: m.t - 10, y2: H - m.b, stroke: cssv('--faint'), 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }));
     const lab = svg('text', { x: ch - 6, y: m.t - 12, 'text-anchor': 'end' }); lab.textContent = '2026 Constitution'; s.append(lab);
     const end = yearOf(20261210);
     const path = ho => P.days.map((d, i) => `${i ? 'H' : 'M'}${x(yearOf(d)).toFixed(1)}${i ? 'V' : ','}${y(val(ho, i)).toFixed(1)}`).join('') + `H${x(end).toFixed(1)}`;
@@ -567,7 +723,7 @@ async function viewPowers() {
       const e = svg('text', { x: x(end) + 4, y: y(val(ho, li)) + 4, style: `fill:${cssv('--ink')};font-weight:600` });
       e.textContent = val(ho, li); s.append(e);
     }
-    const cross = svg('line', { y1: m.t, y2: H - m.b, stroke: cssv('--ink3'), 'stroke-width': 1, visibility: 'hidden' });
+    const cross = svg('line', { y1: m.t, y2: H - m.b, stroke: cssv('--faint'), 'stroke-width': 1, visibility: 'hidden' });
     s.append(cross);
     s.addEventListener('pointermove', ev => {
       const r = s.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
@@ -604,7 +760,7 @@ async function viewPowers() {
   };
   const word = { power: 'powers', duty: 'duties', right: 'rights', limit: 'limits', all: 'rules' }[S.kind] || 'rules';
   return [h('section', null, h('h1', null, 'Who holds which powers'),
-    h('p', { class: 'lede' }, `Each rule of both constitutions was read and filed under the office it binds or empowers, as a power, a duty, a right or a limit. The chart counts ${word} on each redaction day; the President is in blue. The dashed line is the 2026 Constitution.`),
+    h('p', { class: 'lede' }, `Each rule of both constitutions was read and filed under the office it binds or empowers, as a power, a duty, a right or a limit. The chart counts ${word} on each redaction day; the President is the blue line. The dashed line is the 2026 Constitution.`),
     P.summary ? h('p', { class: 'muted' }, String(P.summary)) : null,
     h('div', { class: 'row', style: 'margin:18px 0 6px' }, seg([['all', 'All'], ...kinds.map(k => [k, ({ power: 'Powers', duty: 'Duties', right: 'Rights', limit: 'Limits' })[k] || k])], S.kind, v => { S.kind = v; route(); }), holderSel),
     chartBox,
@@ -674,7 +830,7 @@ async function viewWrite() {
   const others = tests.length - mine.length;
   const ta = h('textarea', { spellcheck: 'false', 'aria-label': `Russian text of ${artName(id).toLowerCase()}` });
   ta.value = S.wtext && S.wtext[0] === id ? S.wtext[1] : orig;
-  const title = h('input', { type: 'text', value: `Amend ${artName(id).toLowerCase()}`, 'aria-label': 'Bill title', style: 'border:1px solid var(--line2);border-radius:8px;padding:6px 10px;background:var(--bg);flex:1;min-width:0' });
+  const title = h('input', { type: 'text', value: `Amend ${artName(id).toLowerCase()}`, 'aria-label': 'Bill title', style: 'flex:1' });
   const results = h('div'), billPre = h('pre', { class: 'code' }), billNote = h('p', { class: 'note' });
   function update() {
     const text = ta.value;
@@ -751,5 +907,18 @@ document.getElementById('theme').addEventListener('click', () => {
   document.documentElement.dataset.theme = next;
   try { localStorage.setItem('theme', next); } catch (e) { }
 });
+(async () => {
+  const el = document.getElementById('stars');
+  try {
+    let n = sessionStorage.getItem('stars');
+    if (n == null) {
+      const r = await fetch('https://api.github.com/repos/aidxhxr/atazanlean');
+      if (!r.ok) return;
+      n = (await r.json()).stargazers_count;
+      sessionStorage.setItem('stars', n);
+    }
+    if (Number.isFinite(+n)) { el.textContent = num(n); el.hidden = false; }
+  } catch (e) { }
+})();
 addEventListener('hashchange', route);
 route();
