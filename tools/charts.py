@@ -14,11 +14,11 @@ DATA = ROOT / "data"
 
 THEMES = {
     "light": {"bg": "#ffffff", "text": "#1f2328", "muted": "#59636e", "grid": "#d8dee4",
-              "acts": ["#2a2c31", "#3f4fb5", "#c98f0a", "#a3a6ac", "#1f8560", "#a3a6ac", "#c2401f", "#d95fa0"],
-              "one": "#1b9fd0", "two": "#c98f0a"},
+              "acts": ["#23252c", "#2f66bf", "#0e8a6c", "#9aa0a8", "#c98a00", "#9aa0a8", "#8a47f2", "#dc78af"],
+              "one": "#2f66bf", "two": "#c98a00"},
     "dark": {"bg": "#0d1117", "text": "#e6edf3", "muted": "#9198a1", "grid": "#30363d",
-             "acts": ["#dcd9d0", "#6869cd", "#c39308", "#6c7078", "#208b67", "#6c7078", "#cf4a2a", "#d870a8"],
-             "one": "#22a9dc", "two": "#c39308"},
+             "acts": ["#dcdad3", "#47a0ee", "#1fa88a", "#7b808a", "#cc921b", "#7b808a", "#8f66e5", "#aa3d8c"],
+             "one": "#47a0ee", "two": "#cc921b"},
 }
 ACTS = ["1995", "1998", "2007", "2011", "2017", "2019", "2022a", "2022b"]
 NAMES = {"1995": "1995 original", "1998": "1998 law", "2007": "2007 law", "2011": "2011 law", "2017": "2017 law",
@@ -66,7 +66,7 @@ def words(days, pic, theme):
     counts = []
     for d in days:
         c = [0] * len(ACTS)
-        for _, _, rle in pic[d]:
+        for _, _, rle, *_ in pic[d]:
             for r, n in zip(rle[::2], rle[1::2]):
                 c[r] += n
         counts.append(c)
