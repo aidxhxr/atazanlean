@@ -1,0 +1,392 @@
+[
+ {
+  "name": "secular_state",
+  "doc": "Kazakhstan is a democratic, secular, law-governed and social state.",
+  "article": "1",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Республика Казахстан – демократическое, светское, правовое и социальное государство."
+ },
+ {
+  "name": "unitary_presidential",
+  "doc": "Kazakhstan is a unitary state and a presidential republic.",
+  "article": "2",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Республика Казахстан – унитарное государство. Форма правления – президентская республика."
+ },
+ {
+  "name": "foundations_unchangeable",
+  "doc": "Sovereignty, independence, unitarity, territorial integrity and the form of government are declared unchangeable.",
+  "article": "2",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Суверенитет, Независимость, унитарность, территориальная целостность, форма правления Республики Казахстан неизменны."
+ },
+ {
+  "name": "foundations_unchangeable_kk",
+  "doc": "The Kazakh text declares the same five things unchangeable.",
+  "article": "2",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "Қазақстан Республикасының Егемендігі, Тәуелсіздігі, унитарлығы, аумақтық тұтастығы мен басқару үлгісі өзгермейді."
+ },
+ {
+  "name": "capital_astana",
+  "doc": "The capital is Astana.",
+  "article": "2",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Столица Республики Казахстан – город Астана."
+ },
+ {
+  "name": "separation_of_powers",
+  "doc": "State power is divided into legislative, executive and judicial branches.",
+  "article": "4",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "в соответствии с принципом ее разделения на законодательную, исполнительную, судебную ветви"
+ },
+ {
+  "name": "religion_separate",
+  "doc": "Religion is separate from the state.",
+  "article": "7",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Религия отделена от государства."
+ },
+ {
+  "name": "land_belongs_to_people",
+  "doc": "Land, subsoil, water, plants, animals and other natural resources belong to the people.",
+  "article": "8",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Земля и ее недра, воды, растительный и животный мир, другие природные ресурсы принадлежат народу."
+ },
+ {
+  "name": "land_belongs_to_people_kk",
+  "doc": "The Kazakh text also says the land and natural resources belong to the people.",
+  "article": "8",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "Жер және оның қойнауы, су көздері, өсімдіктер мен жануарлар дүниесі, басқа да табиғи ресурстар халыққа тиесілі."
+ },
+ {
+  "name": "state_language",
+  "doc": "Kazakh is the state language.",
+  "article": "9",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Государственный язык Республики Казахстан – казахский язык."
+ },
+ {
+  "name": "state_language_kk",
+  "doc": "The Kazakh text also names Kazakh as the state language.",
+  "article": "9",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "Қазақстан Республикасының мемлекеттік тілі – қазақ тілі."
+ },
+ {
+  "name": "russian_official",
+  "doc": "Russian is used officially alongside Kazakh in state bodies.",
+  "article": "9",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "наряду с казахским официально употребляется русский язык"
+ },
+ {
+  "name": "no_exile",
+  "doc": "A citizen cannot be expelled from Kazakhstan.",
+  "article": "13",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "не может быть изгнан за пределы Казахстана"
+ },
+ {
+  "name": "equality",
+  "doc": "Everyone is equal before the law and the courts.",
+  "article": "16",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Все равны перед законом и судом."
+ },
+ {
+  "name": "death_penalty_prohibited",
+  "doc": "The death penalty is prohibited.",
+  "article": "17",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Смертная казнь запрещена."
+ },
+ {
+  "name": "death_penalty_prohibited_kk",
+  "doc": "The Kazakh text also prohibits the death penalty.",
+  "article": "17",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "Өлім жазасына тыйым салынған."
+ },
+ {
+  "name": "no_torture",
+  "doc": "No one may be tortured.",
+  "article": "20",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Никто не должен подвергаться пыткам"
+ },
+ {
+  "name": "presumption_of_innocence",
+  "doc": "A person is innocent until a court verdict in force finds otherwise.",
+  "article": "19",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Человек считается невиновным в совершении уголовного правонарушения, пока его виновность не будет признана вступившим в законную силу приговором суда."
+ },
+ {
+  "name": "censorship_prohibited",
+  "doc": "Censorship is prohibited.",
+  "article": "23",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Цензура запрещена."
+ },
+ {
+  "name": "rights_never_limited",
+  "doc": "The rights in articles 12, 14, 16, 17, 20, 22 and 25 may never be limited.",
+  "article": "41",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Ни в каких случаях не подлежат ограничению права и свободы, предусмотренные статьями 12, 14, 16, 17, 20, 22, 25 Конституции Республики Казахстан."
+ },
+ {
+  "name": "rights_never_limited_kk",
+  "doc": "The Kazakh text lists the same rights that may never be limited.",
+  "article": "41",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "Қазақстан Республикасы Конституциясының 12, 14, 16, 17, 20, 22, 25-баптарында көзделген құқықтар мен бостандықтар ешбір жағдайда шектелмеуге тиіс."
+ },
+ {
+  "name": "life_never_limited",
+  "doc": "The right to life, article 17, is among the rights that may never be limited.",
+  "article": "41",
+  "lang": "ru",
+  "kind": "between_says",
+  "quote": " 17,",
+  "from": "предусмотренные статьями",
+  "to": "Конституции"
+ },
+ {
+  "name": "speech_can_be_limited",
+  "doc": "Freedom of speech, article 23, is not among the rights that may never be limited.",
+  "article": "41",
+  "lang": "ru",
+  "kind": "between_not_says",
+  "quote": "23",
+  "from": "предусмотренные статьями",
+  "to": "Конституции"
+ },
+ {
+  "name": "seven_year_term",
+  "doc": "The President is elected for seven years.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "при тайном голосовании сроком на семь лет."
+ },
+ {
+  "name": "seven_year_term_kk",
+  "doc": "The Kazakh text also gives the President seven years.",
+  "article": "43",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "жеті жыл мерзімге сайлайды."
+ },
+ {
+  "name": "one_term",
+  "doc": "No one may be elected President more than once.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Одно и то же лицо не может быть в соответствии с Конституцией избрано Президентом Республики Казахстан более одного раза."
+ },
+ {
+  "name": "one_term_kk",
+  "doc": "The Kazakh text also allows one election as President.",
+  "article": "43",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "Конституцияға сәйкес бір адам бір реттен артық Қазақстан Республикасының Президенті болып сайлана алмайды."
+ },
+ {
+  "name": "one_term_unchangeable",
+  "doc": "Paragraph 1 of article 43, which holds the one-term rule, is declared unchangeable.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "5. Положения пункта 1 настоящей статьи неизменны."
+ },
+ {
+  "name": "one_term_unchangeable_kk",
+  "doc": "The Kazakh text also declares paragraph 1 of article 43 unchangeable.",
+  "article": "43",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "5. Осы баптың 1-тармағының ережелері өзгермейді."
+ },
+ {
+  "name": "no_first_president_exception",
+  "doc": "The one-term rule makes no exception for a First President.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "not_says",
+  "quote": "Первого Президента"
+ },
+ {
+  "name": "president_age_forty",
+  "doc": "A President must be at least forty years old.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "не моложе сорока лет"
+ },
+ {
+  "name": "president_age_forty_kk",
+  "doc": "The Kazakh text also sets the age at forty.",
+  "article": "43",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "қырық жасқа толған"
+ },
+ {
+  "name": "president_citizen_by_birth",
+  "doc": "A President must be a citizen by birth.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "гражданин Республики Казахстан по рождению"
+ },
+ {
+  "name": "president_residence",
+  "doc": "A President must have lived in Kazakhstan for the last fifteen years.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "проживающий в Казахстане последние пятнадцать лет"
+ },
+ {
+  "name": "president_language",
+  "doc": "A President must speak the state language fluently.",
+  "article": "43",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "свободно владеющий государственным языком"
+ },
+ {
+  "name": "president_no_party",
+  "doc": "The President may not belong to a political party while in office.",
+  "article": "45",
+  "lang": "ru",
+  "kind": "between_says",
+  "quote": "состоять в политической партии",
+  "from": "1. ",
+  "to": "\n"
+ },
+ {
+  "name": "vice_president",
+  "doc": "The President appoints a Vice-President with the consent of the Kurultai.",
+  "article": "49",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Вице-Президент Республики Казахстан назначается на должность Президентом Республики Казахстан с согласия Курултая Республики Казахстан"
+ },
+ {
+  "name": "acting_president_no_amendments",
+  "doc": "A person acting as President may not propose amendments to the Constitution.",
+  "article": "51",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "не вправе инициировать изменения и дополнения в Конституцию"
+ },
+ {
+  "name": "kurultai_size",
+  "doc": "The Kurultai has one hundred and forty-five deputies.",
+  "article": "53",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Курултай состоит из ста сорока пяти депутатов"
+ },
+ {
+  "name": "kurultai_size_kk",
+  "doc": "The Kazakh text also gives the Kurultai one hundred and forty-five deputies.",
+  "article": "53",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "бір жүз қырық бес депутаттан тұрады"
+ },
+ {
+  "name": "kurultai_term",
+  "doc": "Deputies of the Kurultai serve five years.",
+  "article": "53",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Срок полномочий депутатов Курултая – пять лет."
+ },
+ {
+  "name": "court_size_term",
+  "doc": "The Constitutional Court has a Chair and ten judges, who serve eight years.",
+  "article": "72",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Конституционный Суд состоит из Председателя и десяти судей. Срок их полномочий – восемь лет."
+ },
+ {
+  "name": "no_special_courts",
+  "doc": "Special and extraordinary courts may not be set up.",
+  "article": "76",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Учреждение специальных и чрезвычайных судов под каким-либо названием не допускается."
+ },
+ {
+  "name": "judges_independent",
+  "doc": "A judge is independent and answers only to the Constitution and the law.",
+  "article": "78",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Судья при отправлении правосудия независим и подчиняется только Конституции и закону."
+ },
+ {
+  "name": "referendum_only",
+  "doc": "The Constitution is amended only by a nationwide referendum.",
+  "article": "92",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "Изменения и дополнения в Конституцию Республики Казахстан вносятся всенародным референдумом"
+ },
+ {
+  "name": "referendum_regions",
+  "doc": "An amendment needs more than half of those voting in at least two thirds of the regions, major cities and the capital.",
+  "article": "92",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "более половины граждан Республики Казахстан, принявших участие в голосовании, не менее чем в двух третях областей, городов республиканского значения и столицы"
+ },
+ {
+  "name": "court_check",
+  "doc": "An amendment goes to a referendum only after the Constitutional Court finds it consistent with article 2(7) and article 43(5).",
+  "article": "93",
+  "lang": "ru",
+  "kind": "says",
+  "quote": "при наличии заключения Конституционного Суда об их соответствии требованиям пункта 7 статьи 2 и пункта 5 статьи 43 Конституции"
+ },
+ {
+  "name": "court_check_kk",
+  "doc": "The Kazakh text sets the same Court check.",
+  "article": "93",
+  "lang": "kk",
+  "kind": "says",
+  "quote": "Конституцияның 2-бабы 7-тармағының және 43-бабы 5-тармағының талаптарына сәйкестігі туралы Конституциялық Сот қорытындысы болған жағдайда"
+ }
+]
