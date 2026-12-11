@@ -14,11 +14,11 @@ DATA = ROOT / "data"
 
 THEMES = {
     "light": {"bg": "#ffffff", "text": "#1f2328", "muted": "#59636e", "grid": "#d8dee4",
-              "ramp": ["#79b8ed", "#64a2d5", "#4e8cbe", "#3977a8", "#236292", "#064e7c", "#003b67", "#002853"],
-              "one": "#257de0", "two": "#f2a600"},
+              "acts": ["#2a2c31", "#3f4fb5", "#c98f0a", "#a3a6ac", "#1f8560", "#a3a6ac", "#c2401f", "#d95fa0"],
+              "one": "#1b9fd0", "two": "#c98f0a"},
     "dark": {"bg": "#0d1117", "text": "#e6edf3", "muted": "#9198a1", "grid": "#30363d",
-             "ramp": ["#1c547e", "#326893", "#467da9", "#5b92bf", "#70a8d6", "#86beee", "#9cd5ff", "#b2ecff"],
-             "one": "#338ced", "two": "#d28e05"},
+             "acts": ["#dcd9d0", "#6869cd", "#c39308", "#6c7078", "#208b67", "#6c7078", "#cf4a2a", "#d870a8"],
+             "one": "#22a9dc", "two": "#c39308"},
 }
 ACTS = ["1995", "1998", "2007", "2011", "2017", "2019", "2022a", "2022b"]
 NAMES = {"1995": "1995 original", "1998": "1998 law", "2007": "2007 law", "2011": "2011 law", "2017": "2017 law",
@@ -57,7 +57,7 @@ def save(fig, name, theme):
 def replayed():
     hist = site.load("history.json")
     days = sorted({a["since"] for a in hist["k95"]["rus"]} | {e["day"] for a in hist["k95"]["rus"] for e in a["edits"]})
-    _, edits, pic = site.replay(hist["k95"]["rus"], days, True)
+    _, edits, pic, _ = site.replay(hist["k95"]["rus"], days, True)
     return days, edits, pic
 
 
@@ -76,7 +76,7 @@ def words(days, pic, theme):
     base = [0] * len(days)
     for i, a in enumerate(ACTS):
         h = [c[i] for c in counts]
-        ax.bar(x, h, bottom=base, width=0.62, color=t["ramp"][i], edgecolor=t["bg"], linewidth=1.2)
+        ax.bar(x, h, bottom=base, width=0.62, color=t["acts"][i], edgecolor=t["bg"], linewidth=1.2)
         base = [b + v for b, v in zip(base, h)]
     for xi, total in zip(x, base):
         ax.text(xi, total + 120, f"{total:,}", ha="center", va="bottom", fontsize=9, color=t["muted"])
@@ -89,7 +89,7 @@ def words(days, pic, theme):
     for i, a in reversed(list(enumerate(ACTS))):
         y = 0.86 - (len(ACTS) - 1 - i) * 0.085
         fig.patches.append(matplotlib.patches.FancyBboxPatch((0.765, y + 0.004), 0.014, 0.028, boxstyle="round,pad=0,rounding_size=0.003",
-                                                             transform=fig.transFigure, color=t["ramp"][i], figure=fig))
+                                                             transform=fig.transFigure, color=t["acts"][i], figure=fig))
         fig.text(0.788, y + 0.018, NAMES[a], fontsize=10, color=t["text"], va="center")
         fig.text(0.985, y + 0.018, f"{last[i]:,}", fontsize=10, color=t["muted"], va="center", ha="right")
     fig.text(0.765, 0.86 + 0.085, "Words on 1 Jan 2023", fontsize=9, color=t["muted"], va="center")
