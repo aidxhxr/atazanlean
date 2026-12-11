@@ -10,3 +10,4 @@ import AtaZan.Lang
 import AtaZan.Charter
 import AtaZan.Bills
 import AtaZan.Tests.Mutation
+import AtaZan.Model
