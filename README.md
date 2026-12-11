@@ -1,4 +1,4 @@
-<p align="center"><a href="https://atazan.aidxhxr.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.gif"><img src="docs/hero-light.gif" alt="Every word of Kazakhstan's Constitution as a coloured mark, replayed from 1995 to 2026. Off-white words date from 1995, each other colour is a later law, and sky blue is new in 2026." width="100%"></picture></a></p>
+<p align="center"><a href="https://atazan.aidxhxr.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.gif"><img src="docs/hero-light.gif" alt="Every word of Kazakhstan's Constitution as a coloured mark, replayed from 1995 to 2026. Words in the neutral shade date from 1995, each colour is a later law, and red is new in 2026." width="100%"></picture></a></p>
 
 <h1 align="center">Ата Заң in Lean</h1>
 
@@ -6,18 +6,18 @@
 The 1995 text in all nine of its redactions and the 2026 text that replaced it, in Russian and Kazakh, written in Lean 4.</p>
 
 <p align="center">
-<a href="https://atazan.aidxhxr.com"><img alt="Site" src="https://img.shields.io/badge/site-atazan.aidxhxr.com-22a9dc?style=flat-square"></a>
-<img alt="Lean 4.36" src="https://img.shields.io/badge/Lean-4.36-6869cd?style=flat-square">
-<img alt="1,134 theorems, 0 sorry" src="https://img.shields.io/badge/theorems-1%2C134%2C%200%20sorry-208b67?style=flat-square">
-<img alt="3,463 of 3,463 broken edits rejected" src="https://img.shields.io/badge/broken%20edits%20rejected-3%2C463%20of%203%2C463-c39308?style=flat-square">
-<a href="https://github.com/aidxhxr/atazanlean/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/aidxhxr/atazanlean?style=flat-square&color=cf4a2a"></a>
+<a href="https://atazan.aidxhxr.com"><img alt="Site" src="https://img.shields.io/badge/site-atazan.aidxhxr.com-47a0ee?style=flat-square"></a>
+<img alt="Lean 4.36" src="https://img.shields.io/badge/Lean-4.36-8f66e5?style=flat-square">
+<img alt="318 theorems, tests and citations, 0 sorry" src="https://img.shields.io/badge/theorems%2C%20tests%2C%20citations-318%2C%200%20sorry-1fa88a?style=flat-square">
+<img alt="3,463 of 3,463 broken edits rejected" src="https://img.shields.io/badge/broken%20edits%20rejected-3%2C463%20of%203%2C463-cc921b?style=flat-square">
+<a href="https://github.com/aidxhxr/atazanlean/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/aidxhxr/atazanlean?style=flat-square&color=e24d4a"></a>
 </p>
 
 <p align="center">
 <a href="https://atazan.aidxhxr.com">Play it from 1995 to 2026</a> ·
 <a href="https://atazan.aidxhxr.com/#findings">Read the findings</a> ·
 <a href="https://atazan.aidxhxr.com/#write">Write an amendment</a> ·
-<a href="https://atazan.aidxhxr.com/#articles">Read any article on any day</a> ·
+<a href="https://atazan.aidxhxr.com/#explore">Read any article on any day</a> ·
 <a href="#build">Use the Lean</a>
 </p>
 
@@ -53,7 +53,7 @@ Kazakhstan has two official languages, a text that was rewritten in place nine t
 
 **Russian and Kazakh agree almost everywhere.** Across every article on every redaction day, the numbers, paragraph labels and cross-references of the two texts match. The one difference is article 3(3), which Kazakh splits into two lines from 1998 to 2026.
 
-**Some changes have no act behind them.** 27 of the 445 Russian edits are not found in any amending act. 17 of those change only punctuation, spacing or case. The other 10 change words. For example, article 91's "выносится" became "вносится" in 1998 and changed back in 2011.
+**Some changes are in no amending act.** 23 of the 445 Russian edits are not found in any amending act. 17 of those change only punctuation, spacing or case. The other 6 change words: five swap a letter or two, and one adds "на них" to article 59. For example, article 91's "выносится" became "вносится" in 1998 and changed back in 2011.
 
 ## The text in four charts
 
@@ -103,7 +103,8 @@ The 2026 text gives the President 78 powers by the same count. The 2026 text was
 | Articles | 198 (102 in the 1995 text, 96 in 2026) |
 | Redactions of the 1995 text | 9, from 30 Aug 1995 to 1 Jan 2023 |
 | Edits replayed | 445 in Russian, 446 in Kazakh |
-| Theorems | 1,134, all using only Lean's standard axioms |
+| Theorems, citations, tests and bills | 318 written in the source: 196 theorems, 69 citations, 48 tests, 5 bills |
+| Theorems the audit checks | 1,134, which adds the lemmas Lean generates for them. All use only Lean's standard axioms |
 | Quotations of inserted words proved in both article and act | 817 |
 | Rules read and checked against the text | 1,392 |
 | Tests of the 2026 text | 48 |
@@ -128,7 +129,7 @@ def a42 : Article where
       ...
 ```
 
-**Edits checked against their acts.** The edits come from comparing redactions word by word, so they are only as good as that comparison. Each edit is looked up in the amending act that made it: the inserted words, or the restated paragraph, or the deleted words, or a deletion by number. In Russian, 398 edits are found word for word in their own act, 6 are deletions by paragraph number, 13 are found in a different act, one is the removal of article 84, which the 2007 act orders by number, and 27 are not found. `Passages.lean` proves 817 of these lookups in Lean, across both languages, each one showing the words both in the article on that day and in the act.
+**Edits checked against their acts.** The edits come from comparing redactions word by word, so they are only as good as that comparison. Each edit is looked up in the amending act that made it: the inserted words, or the restated paragraph, or the deleted words, or a deletion by number. In Russian, 398 edits are found word for word in their own act, 10 are deletions the act orders by number, 13 are found in a different act, one is the removal of article 84, which the 2007 act also orders by number, and 23 are not found. `Passages.lean` proves 817 of these lookups in Lean, across both languages, each one showing the words both in the article on that day and in the act.
 
 **Quoting the law.** `cite` fails to compile unless the words are in the article on that day:
 
@@ -155,9 +156,9 @@ bill TwoTerms "The President may be elected twice" on StrikeFive where
 
 ## The site
 
-The site is at [atazan.aidxhxr.com](https://atazan.aidxhxr.com). `site/` builds it as static files from the data: findings with their quotations, every amendment with its status, any article on any day in Russian, Kazakh or English (English is adilet's unofficial translation), the 1995 to 2026 comparison, who holds which powers, and an editor where you change a 2026 article and watch the tests and the Lean bill update.
+The site is at [atazan.aidxhxr.com](https://atazan.aidxhxr.com). `site/` builds it as one static page from the data. At the top is the whole text as a picture you can play from 1995 to 2026. Below it are the findings with their figures and quotations, how the checks work, any article on any day in Russian, Kazakh or English (English is adilet's unofficial translation), an editor where you change a 2026 article and watch the tests and the Lean bill update, and every theorem by file.
 
-<a href="https://atazan.aidxhxr.com/#article-k95-42"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/site-article-dark.png"><img src="docs/site-article-light.png" alt="Article 42 of the 1995 Constitution, with a button for each redaction day" width="49%"></picture></a> <a href="https://atazan.aidxhxr.com/#write"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/site-write-dark.png"><img src="docs/site-write-light.png" alt="Editing article 43 of the 2026 Constitution, with its tests beside it" width="49%"></picture></a>
+<a href="https://atazan.aidxhxr.com/#art-k95-42@20220917"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/site-article-dark.png"><img src="docs/site-article-light.png" alt="Article 42 of the 1995 Constitution on 17 September 2022, with a slider for the date and words underlined in the colour of the law that wrote them" width="49%"></picture></a> <a href="https://atazan.aidxhxr.com/#write"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/site-write-dark.png"><img src="docs/site-write-light.png" alt="Editing article 43 of the 2026 Constitution, with its tests beside it" width="49%"></picture></a>
 
 ```sh
 python3 site/build.py                 # writes site/dist
