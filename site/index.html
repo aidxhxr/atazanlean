@@ -3,34 +3,42 @@
 <head>
 <meta charset="utf-8">
 <title>Ата Заң in Lean</title>
+<meta name="description" content="Every word of Kazakhstan's Constitution from 1995 to 2026, and the law that wrote it. Both constitutions written in Lean, with every amendment replayed letter by letter.">
 <meta name="claude:search" content="AtaZan writes Kazakhstan's 1995 and 2026 Constitutions as Lean code that a computer checks. The site replays every redaction of the 1995 text from 1995 to 2023 and shows which act wrote each word and whether each change can be found word for word in its act. You can read any article in Russian, Kazakh or English, compare 2026 with 1995, and draft an amendment as a Lean bill against the charter tests.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) { document.documentElement.dataset.theme = 'light'; }</script>
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Ата Заң in Lean">
+<meta property="og:description" content="Every word of Kazakhstan's Constitution from 1995 to 2026, and the law that wrote it.">
+<meta property="og:image" content="https://atazan.aidxhxr.com/card.png">
+<meta property="og:url" content="https://atazan.aidxhxr.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d0e10'/%3E%3Cpath d='M6 10h13M21 10h5M6 16h4M12 16h14M6 22h9M17 22h9' stroke='%23ebe9e3' stroke-width='3'/%3E%3Cpath d='M21 10h5M12 16h6' stroke='%2322a9dc' stroke-width='3'/%3E%3Cpath d='M17 22h5' stroke='%23c39308' stroke-width='3'/%3E%3C/svg%3E">
+<script>try { var t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('theme'); document.documentElement.dataset.theme = t === 'light' ? 'light' : 'dark'; if (new URLSearchParams(location.search).has('card')) document.documentElement.dataset.card = 1; } catch (e) { document.documentElement.dataset.theme = 'dark'; }</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap">
+<link rel="preload" href="d/cloth.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap bar">
-    <a class="mark" href="#home"><span class="flagdot" aria-hidden="true"></span>Ата Заң <span class="sub">in Lean</span></a>
-    <nav id="nav">
-      <a href="#home" data-v="home">Findings</a>
-      <a href="#history" data-v="history">History</a>
-      <a href="#articles" data-v="articles">Articles</a>
-      <a href="#compare" data-v="compare">1995 to 2026</a>
-      <a href="#powers" data-v="powers">Powers</a>
-      <a href="#write" data-v="write">Write an amendment</a>
-      <a href="#method" data-v="method">Method</a>
-    </nav>
-    <button id="theme" class="icon" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 1 0 0 15z" fill="currentColor"/><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-  </div>
+<header class="top w">
+  <a class="brand" href="#home">Ата Заң <span>in Lean</span></a>
+  <nav id="nav" aria-label="Sections">
+    <a href="#home" data-v="home">Findings</a>
+    <a href="#history" data-v="history">History</a>
+    <a href="#articles" data-v="articles">Articles</a>
+    <a href="#compare" data-v="compare">1995 to 2026</a>
+    <a href="#powers" data-v="powers">Powers</a>
+    <a href="#write" data-v="write">Write an amendment</a>
+    <a href="#method" data-v="method">Method</a>
+  </nav>
+  <button id="theme" class="ic" type="button" aria-label="Switch between dark and light" title="Dark or light"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 1 0 0 15z" fill="currentColor"/><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  <a class="gh" href="https://github.com/aidxhxr/atazanlean" aria-label="Star this project on GitHub" title="Star it on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.5 5 .7-3.6 3.5.9 4.9L8 12.2l-4.5 2.3.9-4.9L.8 6.1l5-.7z"/></svg><span>Star</span><b id="stars" hidden></b></a>
 </header>
-<main id="main" class="wrap"></main>
-<footer class="wrap foot">
-  <p>Not an official text and not legal advice. Russian and Kazakh texts come from <a href="https://adilet.zan.kz/rus/docs/K950001000_">adilet.zan.kz</a>, the state register of legal acts; English is adilet's unofficial translation. Dates are redaction dates. The Lean source, data and tools are on <a href="https://github.com/aidxhxr/atazanlean">GitHub</a>.</p>
+<main id="main" class="w"></main>
+<footer class="foot w">
+  <p>Not an official text and not legal advice. The Russian and Kazakh texts come from <a href="https://adilet.zan.kz/rus/docs/K950001000_">adilet.zan.kz</a>, the state register of legal acts. English is adilet’s unofficial translation. Dates are redaction dates.</p>
+  <p>The Lean source, the data and the tools are on <a href="https://github.com/aidxhxr/atazanlean">GitHub</a>. Inspired by <a href="https://leanvidhan.kuber.studio">Leanvidhan</a>, which did this for the Constitution of India.</p>
 </footer>
 <script id="boot" type="application/json">__BOOT__</script>
 <script src="app.js"></script>
