@@ -120,22 +120,72 @@ def lines_found(text, texts):
     return None
 
 
-LABEL = re.compile(r"^\s*[;.]?\s*\n?(\d+(?:-\d+)?)([.)])")
+LABEL = re.compile(r"^[\s;.]*(\d+(?:-\d+)?)([.)])")
+NUM = r"\d+(?:-\d+)?"
+ORD = "первое|второе|третье|четвертое|пятое|первую|вторую|третью|четвертую|пятую|бірінші|екінші|үшінші|төртінші|бесінші"
 
 
-def by_reference(old, texts):
-    m = LABEL.match(old)
-    if not m:
-        return None
-    n, mark = m.groups()
-    pats = [f"пункт {n} исключить", f"подпункт {n}) исключить", f"{n}-тармақ алып тасталсын", f"{n})-тармақша алып тасталсын", f"{n}) тармақша алып тасталсын"]
+def blocks(act, art):
+    out, cur = [], None
+    for line in act.split("\n"):
+        if re.match(r"\d+\. ", line):
+            head = line.split('"')[0]
+            m = re.search(rf"стать(?:е|и|ю|я) ({NUM})", head) or re.search(rf"({NUM})-бап", head)
+            cur = [] if m and m[1] == art else None
+            if cur is not None:
+                out.append(cur)
+        if cur is not None:
+            cur.append(line)
+    return out
+
+
+def orders(line, n, mark, whole):
+    t = line.split('"')[0].strip(" ;.")
+    if '"' in line or not re.search(r"исключить$|алып тасталсын$", t):
+        return False
+    t = re.sub(rf"^{NUM}[.)] ", "", t)
+    lst = rf"((?:{NUM}\)?(?:, | и | және )?)+)"
+    if not whole:
+        return bool(re.search(rf"(?:{ORD}) предложение пункта {n}(?: статьи {NUM})? исключить$|часть (?:{ORD}) пункта {n}(?: статьи {NUM})? исключить$"
+                              rf"|{n}-тармақтың (?:{ORD}) (?:сөйлемі|бөлігі) алып тасталсын$", t))
+    if mark == ".":
+        m = re.search(rf"^(?:[Пп]ункты?) {lst}(?: статьи {NUM})? исключить$", t) or re.search(rf"^(?:{NUM}-баптың )?{lst}-(?:тармақ|тармағы|тармақтар|тармақтары) алып тасталсын$", t)
+        return bool(m) and n in re.findall(NUM, m[1])
+    m = re.search(rf"^(?:[Пп]одпункты?) {lst}(?: пункта {NUM})?(?: статьи {NUM})? исключить$", t) or re.search(rf"^(?:{NUM}-баптың )?(?:{NUM}-тармағының )?{lst}[ -]?(?:тармақша|тармақшасы|тармақшалар|тармақшалары) алып тасталсын$", t)
+    return bool(m) and n in re.findall(NUM, m[1])
+
+
+def slides(before, pos, old):
+    p, n = len(before.encode()[:pos].decode()), len(old)
+    q = p
+    while q + n < len(before) and before[q] == before[q + n]:
+        q += 1
+        yield before[q:q + n]
+    q = p
+    while q > 0 and before[q - 1] == before[q + n - 1]:
+        q -= 1
+        yield before[q:q + n]
+
+
+def by_reference(e, before, art, texts):
+    m = LABEL.match(e["old"]) or next((x for x in (LABEL.match(o) for o in slides(before, e["pos"], e["old"]) if o.startswith("\n")) if x), None)
+    if m:
+        n, mark, whole = m[1], m[2], True
+    else:
+        head = before.encode()[:e["pos"]].decode()
+        ns = re.findall(rf"(?:^|\n)({NUM})\. ", head)
+        if not ns:
+            return None
+        n, mark, whole = ns[-1], ".", False
     for aid, t in texts:
-        if any(p in t for p in pats):
-            return [{"act": aid, "kind": "reference", "quote": next(p for p in pats if p in t)}]
+        for block in blocks(t, art):
+            for line in block:
+                if orders(line, n, mark, whole):
+                    return [{"act": aid, "kind": "reference", "quote": line.strip(" ;.")}]
     return None
 
 
-def check(e, before, after, texts):
+def check(e, before, after, texts, art):
     if e["new"].strip():
         c = locate("inserted", e["new"], texts)
         if c:
@@ -150,7 +200,7 @@ def check(e, before, after, texts):
         c = locate("deleted", e["old"], texts) or locate("deleted", e["old"].strip(" ;,.:\n"), texts)
         if c:
             return [c]
-        return by_reference(e["old"], texts)
+        return by_reference(e, before, art, texts)
     return None
 
 
@@ -195,7 +245,7 @@ def history(lang, acts):
                 for s in splices(cur, new):
                     e = {"act": aid, "day": eday, "op": "splice", **s}
                     e["typo"] = fold(s["old"]) == fold(s["new"])
-                    e["check"] = check(e, t, new, order_acts)
+                    e["check"] = check(e, t, new, order_acts, k)
                     edits.append(e)
                     t = apply(t, e)
                 assert t == new, k
