@@ -1,0 +1,521 @@
+[
+ {
+  "id": "four-words",
+  "title": "The four words",
+  "summary": "From 17 September 2022 the 1995 Constitution allowed one person to be elected President only once, counted elections held after that day, and listed this rule among the provisions that may never change. The 2026 Constitution keeps the one-term rule but adds the words \"в соответствии с Конституцией\" (in accordance with the Constitution), and on 7 July 2026 the Constitutional Court read them so that only elections under the 2026 Constitution count. Under the 1995 text a person elected after 17 September 2022 could never be elected again; on the Court's reading the same person may be elected once more. With seven-year terms served in full, someone who took office in 2022 could then hold it until 2036, where counting every election would end their time in 2029.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "42",
+    "lang": "ru",
+    "day": 20220917,
+    "text": "Одно и то же лицо не может быть избрано Президентом Республики более одного раза."
+   },
+   {
+    "constitution": "k95",
+    "article": "94-2",
+    "lang": "ru",
+    "day": 20220917,
+    "text": "Положение пункта 5 статьи 42 Конституции применяется к лицам, избранным Президентом Республики по итогам президентских выборов, проведенных после вступления в силу данной нормы Конституции."
+   },
+   {
+    "constitution": "k95",
+    "article": "91",
+    "lang": "ru",
+    "day": 20220917,
+    "text": "положения о том, что Президент Республики избирается сроком на семь лет и одно и то же лицо не может быть избрано Президентом Республики более одного раза, являются неизменными"
+   },
+   {
+    "constitution": "k26",
+    "article": "43",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "Одно и то же лицо не может быть в соответствии с Конституцией избрано Президентом Республики Казахстан более одного раза."
+   },
+   {
+    "constitution": "k26",
+    "article": "43",
+    "lang": "kk",
+    "day": 20261210,
+    "text": "Конституцияға сәйкес бір адам бір реттен артық Қазақстан Республикасының Президенті болып сайлана алмайды."
+   }
+  ],
+  "ruling": {
+   "source": "S2600000089",
+   "name": "Нормативное постановление Конституционного Суда Республики Казахстан от 7 июля 2026 года № 89-НП",
+   "lang": "ru",
+   "text": "1. Пункт 1 статьи 43, пункты 2 и 3 статьи 72, пункт 1 статьи 83 и пункт 3 статьи 84 Конституции Республики Казахстан от 15 марта 2026 года следует понимать таким образом, что лица, которые в соответствии с Конституцией Республики Казахстан от 30 августа 1995 года занимают должности, указанные в данных конституционных нормах, могут быть избраны или назначены на соответствующие должности после вступления в силу Конституции Республики Казахстан от 15 марта 2026 года. Для целей применения установленных указанными конституционными нормами ограничений избрание или назначение таких лиц на соответствующие должности после вступления в силу Конституции Республики Казахстан от 15 марта 2026 года рассматривается как осуществленное впервые в соответствии с Конституцией Республики Казахстан."
+  },
+  "lean": [
+   "AtaZan.Model.until2036",
+   "AtaZan.Model.k95_never_again",
+   "AtaZan.Model.court_once_more",
+   "AtaZan.Model.every_bars",
+   "AtaZan.Model.k26_once",
+   "AtaZan.Model.r2026_fits",
+   "AtaZan.Model.once2022",
+   "AtaZan.Model.after2022",
+   "AtaZan.Model.onceUnchangeable",
+   "AtaZan.Model.fourWords",
+   "AtaZan.Model.fourWordsKk"
+  ],
+  "file": "AtaZan/Model/Terms.lean"
+ },
+ {
+  "id": "four-words-elsewhere",
+  "title": "The same words for judges and the Prosecutor General",
+  "summary": "The 2026 Constitution uses the same words, \"в соответствии с Конституцией\", in four more one-term rules: for judges and the Chair of the Constitutional Court, the Chair of the Supreme Court and the Prosecutor General. The Court's reading of 7 July 2026 covers all of them. The only article of the 2026 text that mentions the 1995 Constitution is the transitional article 95, which names it in full.",
+  "quotes": [
+   {
+    "constitution": "k26",
+    "article": "72",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "Одно и то же лицо не может быть назначено в соответствии с Конституцией судьей Конституционного Суда более одного раза."
+   },
+   {
+    "constitution": "k26",
+    "article": "72",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "Одно и то же лицо не может быть назначено в соответствии с Конституцией Председателем Конституционного Суда более одного раза."
+   },
+   {
+    "constitution": "k26",
+    "article": "83",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "Одно и то же лицо не может быть назначено в соответствии с Конституцией Председателем Верховного Суда более одного раза."
+   },
+   {
+    "constitution": "k26",
+    "article": "84",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "Одно и то же лицо не может быть назначено в соответствии с Конституцией Генеральным Прокурором более одного раза."
+   },
+   {
+    "constitution": "k26",
+    "article": "95",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "избранные (назначенные) в соответствии с Конституцией Республики Казахстан от 30 августа 1995 года, сохраняют свои полномочия"
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.judgesOnce",
+   "AtaZan.Model.courtChairOnce",
+   "AtaZan.Model.supremeChairOnce",
+   "AtaZan.Model.prosecutorOnce",
+   "AtaZan.Model.judgesOnceKk",
+   "AtaZan.Model.courtChairOnceKk",
+   "AtaZan.Model.supremeChairOnceKk",
+   "AtaZan.Model.prosecutorOnceKk",
+   "AtaZan.Model.only95",
+   "AtaZan.Model.named1995"
+  ],
+  "file": "AtaZan/Model/Terms.lean"
+ },
+ {
+  "id": "unchangeable-not-self",
+  "title": "The unchangeable clause does not protect itself",
+  "summary": "Art 43(5) of the 2026 Constitution says paragraph 1 of art 43 may never change, and art 93 has the Constitutional Court check every amendment against art 2(7) and 43(5). No provision says that 2(7), 43(5) or 93 may not change; in the whole 2026 text the word \"неизменн\" stands in two places only, art 2(7) and art 43(5). A general theorem shows that a provision survives every chain of amendments that each respect the protections in force at the time exactly when it belongs to a set of provisions each protected by a member of the same set. So one referendum could delete 43(5), which leaves paragraph 1 word for word as it is, and a second could then change 43(1).",
+  "quotes": [
+   {
+    "constitution": "k26",
+    "article": "43",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "5. Положения пункта 1 настоящей статьи неизменны."
+   },
+   {
+    "constitution": "k26",
+    "article": "2",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "7. Суверенитет, Независимость, унитарность, территориальная целостность, форма правления Республики Казахстан неизменны."
+   },
+   {
+    "constitution": "k26",
+    "article": "93",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "Изменения и дополнения в Конституцию Республики Казахстан выносятся на всенародный референдум при наличии заключения Конституционного Суда об их соответствии требованиям пункта 7 статьи 2 и пункта 5 статьи 43 Конституции."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.Frame.survives_iff",
+   "AtaZan.Model.Frame.falls",
+   "AtaZan.Model.p43_1_falls",
+   "AtaZan.Model.two_steps",
+   "AtaZan.Model.delete5",
+   "AtaZan.Model.guarded26",
+   "AtaZan.Model.two_clauses",
+   "AtaZan.Model.eternal43",
+   "AtaZan.Model.eternal2026",
+   "AtaZan.Model.courtCheck"
+  ],
+  "file": "AtaZan/Model/Unchangeable.lean"
+ },
+ {
+  "id": "status-removed",
+  "title": "A referendum removed words the Constitution called unchangeable",
+  "summary": "From 2017 art 91(2) of the 1995 Constitution called unchangeable the founding principles laid down by the First President, Elbasy, and his status. On 7 June 2022 it still did, and art 46(4) and 42(5) still gave the First President a status and an exemption from the limit on re-election. On 8 June 2022 the law adopted at the referendum of 5 June 2022 took effect and these words were gone from all three articles, in Russian and in Kazakh; the same act rewrote art 91(2) itself.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "91",
+    "lang": "ru",
+    "day": 20220607,
+    "text": "основополагающие принципы деятельности Республики, заложенные Основателем независимого Казахстана, Первым Президентом Республики Казахстан – Елбасы, и его статус являются неизменными."
+   },
+   {
+    "constitution": "k95",
+    "article": "91",
+    "lang": "kk",
+    "day": 20220607,
+    "text": "Қазақстан Республикасының Тұңғыш Президенті – Елбасының мәртебесі өзгермейді."
+   },
+   {
+    "constitution": "k95",
+    "article": "46",
+    "lang": "ru",
+    "day": 20220607,
+    "text": "4. Статус и полномочия Первого Президента Казахстана определяются Конституцией Республики и конституционным законом."
+   },
+   {
+    "constitution": "k95",
+    "article": "42",
+    "lang": "ru",
+    "day": 20220607,
+    "text": "Настоящее ограничение не распространяется на Первого Президента Республики Казахстан."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.statusUnchangeable",
+   "AtaZan.Model.statusUnchangeableKk",
+   "AtaZan.Model.statusRule",
+   "AtaZan.Model.statusRuleKk",
+   "AtaZan.Model.exemptionRule",
+   "AtaZan.Model.status_removed",
+   "AtaZan.Model.removed_by_2022a"
+  ],
+  "file": "AtaZan/Model/Unchangeable.lean"
+ },
+ {
+  "id": "first-president-exempt",
+  "title": "The First President was exempt from the limit, 2007 to 2022",
+  "summary": "From 21 May 2007 to 7 June 2022 art 42(5) limited a President to two terms in a row but added that the limit did not apply to the First President. On every one of those days the text held the exemption, so the rule allowed the First President any number of terms in a row while anyone else was held to two. The exemption was removed on 8 June 2022.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "42",
+    "lang": "ru",
+    "day": 20070521,
+    "text": "Настоящее ограничение не распространяется на Первого Президента Республики Казахстан."
+   },
+   {
+    "constitution": "k95",
+    "article": "42",
+    "lang": "kk",
+    "day": 20070521,
+    "text": "Бұл шектеу Қазақстан Республикасының Тұңғыш Президентіне қолданылмайды."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.first_exempt",
+   "AtaZan.Model.others_held",
+   "AtaZan.Model.exemption_gone",
+   "AtaZan.Model.exemption2007",
+   "AtaZan.Model.exemption2007Kk"
+  ],
+  "file": "AtaZan/Model/Terms.lean"
+ },
+ {
+  "id": "term-rules",
+  "title": "Term and re-election rules in every redaction",
+  "summary": "The President's term was five years in 1995, seven from 1998, five from 2007 and seven again from 17 September 2022; the 2026 Constitution keeps seven. Until September 2022 one person could not be elected more than twice in a row, so the longest unbroken time in office was 10, 14 or 10 years; from then on, and in 2026, it is one term of seven years. The original 1995 text also required a candidate to be 35 to 65, which with elections every five years caps a lifetime at 25 years; from 1998 there was no upper age, and two terms in a row followed by a break could repeat without end. In 2007 the five-year term was set to apply only after the seven-year term of the President elected on 4 December 2005.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "41",
+    "lang": "ru",
+    "day": 19950830,
+    "text": "не моложе тридцати пяти лет и не старше шестидесяти пяти лет"
+   },
+   {
+    "constitution": "k95",
+    "article": "42",
+    "lang": "ru",
+    "day": 19950830,
+    "text": "Одно и то же лицо не может быть избрано Президентом Республики более двух раз подряд."
+   },
+   {
+    "constitution": "k95",
+    "article": "94-1",
+    "lang": "ru",
+    "day": 20070521,
+    "text": "применяется к лицу, которое будет избрано Президентом Республики по итогам президентских выборов, проведенных в связи с истечением семилетнего срока полномочий Президента Республики, избранного на выборах 4 декабря 2005 года"
+   },
+   {
+    "constitution": "k26",
+    "article": "43",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "сроком на семь лет"
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.rule95_fits",
+   "AtaZan.Model.rule95_fitsKk",
+   "AtaZan.Model.r2026_fits",
+   "AtaZan.Model.unbroken",
+   "AtaZan.Model.no_lifetime_limit",
+   "AtaZan.Model.lifetime1995",
+   "AtaZan.Model.once_only",
+   "AtaZan.Model.inARow_allows",
+   "AtaZan.Model.inARow_forbids",
+   "AtaZan.Model.sevenYears2005"
+  ],
+  "file": "AtaZan/Model/Terms.lean"
+ },
+ {
+  "id": "protected-each-day",
+  "title": "What may never change, day by day",
+  "summary": "Art 91(2) of the 1995 Constitution first protected the unitary state, its territorial integrity and the form of government. In 2017 it added independence, the founding principles laid down by the First President and his status; in June 2022 the First President's part was removed; in September 2022 the seven-year term and the one-term rule were added. The model states exactly what the clause protected on every day, and the Russian and Kazakh texts agree.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "91",
+    "lang": "ru",
+    "day": 19950830,
+    "text": "2. Установленные Конституцией унитарность и территориальная целостность государства, форма правления Республики не могут быть изменены."
+   },
+   {
+    "constitution": "k95",
+    "article": "91",
+    "lang": "ru",
+    "day": 20230101,
+    "text": "3. Изменения и дополнения в Конституцию Республики выносятся на республиканский референдум или на рассмотрение Парламента Республики при наличии заключения Конституционного Суда об их соответствии требованиям, установленным пунктом 2 настоящей статьи."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.guarded95_fits",
+   "AtaZan.Model.guarded95_fitsKk",
+   "AtaZan.Model.eternal1995",
+   "AtaZan.Model.courtCheck1995"
+  ],
+  "file": "AtaZan/Model/Unchangeable.lean"
+ },
+ {
+  "id": "capital",
+  "title": "The capital: none named, Astana, Nur-Sultan, Astana",
+  "summary": "The original 1995 text left the place of the capital to a law. From 21 May 2007 it named Astana, from 23 March 2019 Nur-Sultan, and from 17 September 2022 Astana again, restoring the 2017 wording of paragraphs 3 and 3-1 word for word in both languages. In Kazakh even the noun for capital changed with the name: \"елорда\" beside Astana, \"астана\" beside Nur-Sultan. The 2026 Constitution names Astana.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "2",
+    "lang": "ru",
+    "day": 19950830,
+    "text": "местонахождение и статус ее столицы определяются законом"
+   },
+   {
+    "constitution": "k95",
+    "article": "2",
+    "lang": "ru",
+    "day": 20190323,
+    "text": "Столицей Казахстана является город Нур-Султан."
+   },
+   {
+    "constitution": "k95",
+    "article": "2",
+    "lang": "kk",
+    "day": 20190323,
+    "text": "Қазақстанның астанасы Нұр-Сұлтан қаласы болып табылады."
+   },
+   {
+    "constitution": "k95",
+    "article": "2",
+    "lang": "kk",
+    "day": 20220917,
+    "text": "Қазақстанның елордасы Астана қаласы болып табылады."
+   },
+   {
+    "constitution": "k26",
+    "article": "2",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "4. Столица Республики Казахстан – город Астана."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.capital95_fits",
+   "AtaZan.Model.capital95_fitsKk",
+   "AtaZan.Model.astana_restored",
+   "AtaZan.Model.astana2022",
+   "AtaZan.Model.astana2026"
+  ],
+  "file": "AtaZan/Model/Capital.lean"
+ },
+ {
+  "id": "seats",
+  "title": "Seats in Parliament and the Kurultai",
+  "summary": "The Senate always had two deputies from each region, plus 7 appointed by the President (1995 and 1998), 15 (2007) and 10 (2023), five of them on the proposal of the Assembly of People of Kazakhstan. The Mazhilis had 67 seats (1995), 77 (1998, ten of them by party lists), 107 (2007, nine of them elected by the Assembly) and 98 (2023). The 2026 Kurultai has one chamber of 145 deputies elected by party lists in one nationwide district, so a two-thirds vote takes 97 deputies and a three-quarters vote 109.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "50",
+    "lang": "ru",
+    "day": 20070521,
+    "text": "Мажилис состоит из ста семи депутатов"
+   },
+   {
+    "constitution": "k95",
+    "article": "51",
+    "lang": "ru",
+    "day": 20070521,
+    "text": "Девять депутатов Мажилиса избираются Ассамблеей народа Казахстана."
+   },
+   {
+    "constitution": "k95",
+    "article": "50",
+    "lang": "ru",
+    "day": 20230101,
+    "text": "Десять депутатов Сената назначаются Президентом Республики, пять из которых – по предложению Ассамблеи народа Казахстана."
+   },
+   {
+    "constitution": "k26",
+    "article": "53",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "1. Курултай состоит из ста сорока пяти депутатов, избираемых в порядке, установленном конституционным законом, по системе пропорционального представительства по территории единого общенационального избирательного округа."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.seats95_fits",
+   "AtaZan.Model.totals",
+   "AtaZan.Model.assembly",
+   "AtaZan.Model.kurultai_vs_2023",
+   "AtaZan.Model.kurultai_word",
+   "AtaZan.Model.thresholds",
+   "AtaZan.Model.kurultaiSeats",
+   "AtaZan.Model.kurultaiSeatsKk"
+  ],
+  "file": "AtaZan/Model/Parliament.lean"
+ },
+ {
+  "id": "deadlines",
+  "title": "Deadlines of the 2026 transition",
+  "summary": "The 2026 Constitution took effect on 1 July 2026. Counting a month to the day with the same number, the Kurultai elections had to be called by 1 August 2026 and held by 1 September 2026, and six officials, among them the Chair of the Supreme Court and the Prosecutor General, appointed by 1 September 2026. The Vice-President, the Constitutional Court and the election and audit bodies were due within two months of the Kurultai's first session, which must open within thirty days of the election results.",
+  "quotes": [
+   {
+    "constitution": "k26",
+    "article": "95",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "Выборы в Курултай должны быть объявлены Президентом Республики Казахстан в течение месяца и проведены в течение двух месяцев со дня вступления Конституции в силу."
+   },
+   {
+    "constitution": "k26",
+    "article": "95",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "2. В течение двух месяцев со дня открытия первой сессии Курултая первого созыва Президент Республики Казахстан должен назначить Вице-Президента с согласия Курултая."
+   },
+   {
+    "constitution": "k26",
+    "article": "58",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "2. Первая сессия Курултая созывается Президентом Республики Казахстан не позднее тридцати дней со дня опубликования итогов выборов."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.from_changeover",
+   "AtaZan.Model.september_chain",
+   "AtaZan.Model.changeover_written",
+   "AtaZan.Model.addMonths_valid",
+   "AtaZan.Model.not_additive",
+   "AtaZan.Model.elections",
+   "AtaZan.Model.vicePresident",
+   "AtaZan.Model.firstSession"
+  ],
+  "file": "AtaZan/Model/Deadlines.lean"
+ },
+ {
+  "id": "death-penalty",
+  "title": "The death penalty, allowed until 2022",
+  "summary": "Until 7 June 2022 art 15(2) of the 1995 Constitution let a law set the death penalty, from 2007 only for terrorist crimes causing deaths and grave crimes in wartime. From 8 June 2022 the article said the death penalty is forbidden, and the 2026 Constitution says the same in art 17(3).",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "15",
+    "lang": "ru",
+    "day": 19950830,
+    "text": "Смертная казнь устанавливается законом как исключительная мера наказания за особо тяжкие преступления с предоставлением приговоренному права ходатайствовать о помиловании."
+   },
+   {
+    "constitution": "k95",
+    "article": "15",
+    "lang": "ru",
+    "day": 20220608,
+    "text": "Смертная казнь запрещается."
+   },
+   {
+    "constitution": "k26",
+    "article": "17",
+    "lang": "ru",
+    "day": 20261210,
+    "text": "3. Смертная казнь запрещена."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.death_allowed",
+   "AtaZan.Model.death_forbidden",
+   "AtaZan.Model.death2007",
+   "AtaZan.Model.death2022Kk",
+   "AtaZan.Model.death2026"
+  ],
+  "file": "AtaZan/Model/Other.lean"
+ },
+ {
+  "id": "land",
+  "title": "Land: from the state to the people",
+  "summary": "Until 7 June 2022 art 6(3) put land, its subsoil, waters and other natural resources in state ownership. From 8 June 2022 they belong to the people, and the state exercises ownership on the people's behalf. The 2026 Constitution repeats that paragraph word for word in Russian; the Kazakh text drops one word.",
+  "quotes": [
+   {
+    "constitution": "k95",
+    "article": "6",
+    "lang": "ru",
+    "day": 19950830,
+    "text": "находятся в государственной собственности"
+   },
+   {
+    "constitution": "k95",
+    "article": "6",
+    "lang": "ru",
+    "day": 20220608,
+    "text": "принадлежат народу. От имени народа право собственности осуществляет государство."
+   }
+  ],
+  "lean": [
+   "AtaZan.Model.land_state",
+   "AtaZan.Model.land_carried",
+   "AtaZan.Model.land1995",
+   "AtaZan.Model.land2022"
+  ],
+  "file": "AtaZan/Model/Other.lean"
+ },
+ {
+  "id": "nine-days",
+  "title": "The 1995 Constitution changed on nine days",
+  "summary": "Every article of the 1995 Constitution, in Russian and in Kazakh, changed only on the nine days on which a redaction began, from 30 August 1995 to 1 January 2023. So any fact checked on those nine days holds on every day the Constitution was in force, which is how the models above speak about every day.",
+  "quotes": [],
+  "lean": [
+   "AtaZan.Model.k95_settled",
+   "AtaZan.Model.on_redaction",
+   "AtaZan.Model.k95_every_day"
+  ],
+  "file": "AtaZan/Model/Basic.lean"
+ }
+]
