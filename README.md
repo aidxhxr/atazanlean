@@ -53,7 +53,7 @@ Inspired by [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), which did
 
 **Russian and Kazakh agree almost everywhere.** Across every article on every redaction day, the numbers, paragraph labels and cross-references of the two texts match. The one difference is article 3(3), which Kazakh splits into two lines from 1998 to 2026.
 
-**Some changes have no act behind them.** 28 of the 445 Russian edits are not found in any amending act. 17 of those change only punctuation, spacing or case. The rest change words. For example, article 91's "выносится" became "вносится" in 1998 and changed back in 2011.
+**Some changes have no act behind them.** 27 of the 445 Russian edits are not found in any amending act. 17 of those change only punctuation, spacing or case. The other 10 change words. For example, article 91's "выносится" became "вносится" in 1998 and changed back in 2011.
 
 ## The text in four charts
 
@@ -128,7 +128,7 @@ def a42 : Article where
       ...
 ```
 
-**Edits checked against their acts.** The edits come from comparing redactions word by word, so they are only as good as that comparison. Each edit is looked up in the amending act that made it: the inserted words, or the restated paragraph, or the deleted words, or a deletion by number. In Russian, 398 edits are found word for word in their own act, 6 are deletions by paragraph number, 13 are found in a different act, and 28 are not found. `Passages.lean` proves 817 of these lookups in Lean, across both languages, each one showing the words both in the article on that day and in the act.
+**Edits checked against their acts.** The edits come from comparing redactions word by word, so they are only as good as that comparison. Each edit is looked up in the amending act that made it: the inserted words, or the restated paragraph, or the deleted words, or a deletion by number. In Russian, 398 edits are found word for word in their own act, 6 are deletions by paragraph number, 13 are found in a different act, one is the removal of article 84, which the 2007 act orders by number, and 27 are not found. `Passages.lean` proves 817 of these lookups in Lean, across both languages, each one showing the words both in the article on that day and in the act.
 
 **Quoting the law.** `cite` fails to compile unless the words are in the article on that day:
 
