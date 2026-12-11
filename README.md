@@ -27,7 +27,7 @@ The 1995 text in all nine of its redactions and the 2026 text that replaced it, 
 
 The texts come from [adilet.zan.kz](https://adilet.zan.kz), the state register of legal acts. Every amendment is replayed letter by letter from the 1995 original, and every change is looked up in the act that made it. Quotations, rules and claims about the text compile only if the quoted words stand in that article on that day.
 
-Inspired by [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), which did this for the Constitution of India. Kazakhstan's case is different. It has two official languages, a text that was rewritten in place nine times, and a brand new constitution in 2026. So the design here is its own.
+Kazakhstan has two official languages, a text that was rewritten in place nine times, and a brand new constitution in 2026. All of it is here.
 
 ## Contents
 
